@@ -18,7 +18,7 @@ imports described below.
 
 ## License
 
-CC BY-SA 4.0 (see [LICENSE-DATA](../LICENSE-DATA)). Credit it as "Drop Tables contributors,
+CC BY-SA 4.0 (see [LICENSE-DATA](../LICENSE-DATA)). Credit it as "Forever Drop Tables contributors,
 https://github.com/valcheffnet/DropTables" and share what you build from it under the same license.
 
 ## shared.json

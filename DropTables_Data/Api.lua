@@ -11,7 +11,7 @@
 -- minLevel, maxLevel, maps (map id -> kills), spots, from (source -> kills) and, for skinnable mobs, skins. The
 -- functions are the stable part; the tables can change from one format to the next.
 --
--- The data is under CC BY-SA 4.0, credited to the Drop Tables contributors,
+-- The data is under CC BY-SA 4.0, credited to the Forever Drop Tables contributors,
 -- https://github.com/valcheffnet/DropTables. Reading it in game needs only that credit; a data file built from it and
 -- passed on has to stay under CC BY-SA 4.0 too. The notices of the imports are at the top of Data.lua.
 

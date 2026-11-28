@@ -729,7 +729,7 @@ def build(submissions, imports=(), quest_items=frozenset(), resets=None, previou
     # The newest counts in it, a share or an import refresh, so the same input gives the same file.
     built = max((s["received"] for s in list(submissions) + list(imports)), default=0)
     database = {"built": built, "submissions": len(submissions), "mobs": mobs, "license": "CC-BY-SA-4.0",
-                "attribution": "Drop Tables contributors, https://github.com/valcheffnet/DropTables"}
+                "attribution": "Forever Drop Tables contributors, https://github.com/valcheffnet/DropTables"}
     if imports:
         database["imports"] = sorted((dict(imp["source"], id=imp["result"]["exporter"]) for imp in imports),
                                      key=lambda s: s["id"])
