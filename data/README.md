@@ -4,6 +4,10 @@ This folder holds the drop counts that Drop Tables players send in. A bot rebuil
 accepted share, and the same data ships as the Forever Drop Tables Data addon (`DropTables_Data/`), which goes to
 CurseForge every day it changes.
 
+Counts get in when players send a `/dt export` from the share page (see
+[Adding your drops to the shared database](../README.md#adding-your-drops-to-the-shared-database)) and through the
+imports described below.
+
 - `shared.json` is the merged database: https://raw.githubusercontent.com/valcheffnet/DropTables/main/data/shared.json
 - `submissions/` keeps every accepted export as it came in, so the database can be rebuilt when the merge rules
   change. Its format is internal and can change at any time.

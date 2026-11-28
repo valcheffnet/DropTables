@@ -2,7 +2,7 @@
 
 Forever Drop Tables is a World of Warcraft: Forever addon that records what drops from the mobs you kill and shows the drop chances in game.
 
-This is an early test build, so expect bugs. At first the tables only know your own kills. If other players run the addon too, they can fill the gaps: when you target a mob you know little about, the addon asks them, and their counts show up in your tables next to yours. You can also copy an export out of the game and send it from a web page. Everything sent there goes into a shared database, which comes along as a second addon, Forever Drop Tables Data, so a new install already has chances for mobs you've never killed.
+This is an early test build, so expect bugs. The addon counts what the mobs you kill drop, so its tables fill up while you play, but at first they only know your own kills. If other players run it too, they fill the gaps: when you target a mob you know little about, the addon asks them, and their counts show up next to yours. To put your counts into the shared database, type `/dt export` and send the text from the share page it links to (more under [Adding your drops to the shared database](#adding-your-drops-to-the-shared-database)). That database comes along as a second addon, Forever Drop Tables Data, so a new install already has chances for mobs you've never killed, and it only grows from what players send in.
 
 ## Download
 
@@ -57,11 +57,13 @@ Commands (`/droptables` works too):
 - `/dt export` opens the window with the text to share (see below)
 - `/dt status` shows how many mobs and kills you have recorded, what other players have sent you and how many of your mobs have new counts to share
 
-## Sharing your tables
+## Adding your drops to the shared database
 
-The shared database only grows when players send their tables in. Type `/dt export`, or click the share card at the bottom of the Loot Finder or the drop table window, then press Select and Ctrl+C in the window. Open the share page under the text, paste it there and press Send. You don't need an account for it. The export holds everything of yours that the shared database doesn't have yet, plus what other players sent you, so if you copy it and forget to send it, it's still there the next time. A big table can come out in several parts, and you send each part by itself. The page files it on GitHub, where a bot checks it and adds it to the shared database, usually within a few minutes. The new counts reach everyone with the next Forever Drop Tables Data.
+There's nothing to set up for the counting. With the addon on, every mob you kill and every corpse you loot or skin gets counted. To send those counts in, type `/dt export`, or click the share card at the bottom of the Loot Finder or the drop table window, then press Select and Ctrl+C in the window. Open the share page under the text, paste it there and press Send. You don't need an account for it. The export holds everything of yours that the shared database doesn't have yet, plus what other players sent you, so if you copy it and forget to send it, it's still there the next time. A big table can come out in several parts, and you send each part by itself. The page files it on GitHub, where a bot checks it and adds it to the shared database, usually within a few minutes. The new counts reach everyone with the next Forever Drop Tables Data.
 
 Every export ends with a key that only your install knows. The share page keeps the key out of the public issue and writes down only a hash of it, and once one of your exports has come in that way, only exports with the same hash count as yours, so nobody else can send counts in your install's name. The share page also turns away an export from an older version of Drop Tables and asks you to update and export again, since the old version may still have bugs the new one fixed.
+
+If you record loot with another addon, the share page can't take it, because it only reads Drop Tables exports. The simplest way in is to run Drop Tables next to it, since it does its own counting. If you have a bigger set of counts that's already published under an open license, open an issue and say where it is. The shared database already pulls in the EG Link and Everloot counts every morning, see [data/README.md](data/README.md#imported-counts).
 
 ## Data from other players
 
