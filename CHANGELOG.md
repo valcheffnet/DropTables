@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+### Changed
+
+- Each ruleset now has a sharing channel of its own. The old channel reached every ruleset, but whispers don't, so answers to players on another ruleset never got to them. Players on an older version stay in the old channel, and you won't hear each other until they update.
+
 ## [0.7.0] - 2026-11-28
 
 ### Added

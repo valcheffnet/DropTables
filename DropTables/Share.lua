@@ -15,7 +15,12 @@ local ADDON, ns = ...
 -- that match across clients, and that isn't confirmed for Forever.
 local Wire = ns.Wire
 local PREFIX = "DropTables"
-local CHANNEL = "DropTablesShare"
+-- Each Forever ruleset gets a channel of its own, named after its game mode record. The channel itself reaches every
+-- ruleset, but whispers and /who don't, so answers to players of another ruleset never arrive. Before 0.7.1 every
+-- ruleset shared the plain name, which is also the fallback when the game gives no record.
+local OLD_CHANNEL = "DropTablesShare"
+local CHANNEL
+local leftOld  -- the old channel was left once this session
 local TICK = 1.1
 local JOIN_DELAY = 6
 local JOIN_RETRY = 15       -- seconds between tries while the player is not in the channel, at first
@@ -583,8 +588,16 @@ end
 
 local BUDGET_KEY = { CHANNEL = "CHANNEL", WHISPER = "WHISPER", PARTY = "GROUP", RAID = "GROUP", INSTANCE_CHAT = "GROUP" }
 
+local function channelName()
+    if not CHANNEL then
+        local record = C_GameRules and C_GameRules.GetCurrentGameModeRecordID and C_GameRules.GetCurrentGameModeRecordID()
+        CHANNEL = type(record) == "number" and record > 0 and OLD_CHANNEL .. record or OLD_CHANNEL
+    end
+    return CHANNEL
+end
+
 local function refreshChannel()
-    local id = GetChannelName(CHANNEL)
+    local id = GetChannelName(channelName())
     channelId = id and id > 0 and id or nil
     return channelId
 end
@@ -843,7 +856,7 @@ local function backOff(reason)
 end
 
 local function leaveChannel()
-    local ok, err = pcall(LeaveChannelByName, CHANNEL)
+    local ok, err = pcall(LeaveChannelByName, channelName())
     if not ok then
         ns.Debug("could not leave the sharing channel: %s", tostring(err))
     end
@@ -860,7 +873,7 @@ local function joinChannel()
     if GetTime() < nextJoin or not channelSafe() or not numberFree() then
         return
     end
-    local ok, err = pcall(JoinTemporaryChannel, CHANNEL)
+    local ok, err = pcall(JoinTemporaryChannel, channelName())
     if not ok then
         backOff(tostring(err))
         return
@@ -874,7 +887,7 @@ local function joinChannel()
             backOff("it took /1")
         else
             joinWait, nextJoin = JOIN_RETRY, 0
-            ns.Debug("joined the sharing channel")
+            ns.Debug("joined the sharing channel %s", channelName())
         end
     end)
 end
@@ -882,6 +895,12 @@ end
 -- Joins the channel while the option is on and leaves it while it's off, which a /reload doesn't do, each once it's
 -- safe to (see channelSafe).
 local function syncChannel()
+    -- A /reload from a version before 0.7.1 leaves the player in the old shared channel until they log out.
+    if not leftOld and channelName() ~= OLD_CHANNEL and (GetChannelName(OLD_CHANNEL) or 0) > 0 and channelSafe() then
+        leftOld = true
+        local ok, err = pcall(LeaveChannelByName, OLD_CHANNEL)
+        ns.Debug(ok and "left the old sharing channel" or "could not leave the old sharing channel: %s", tostring(err))
+    end
     if sharing() then
         joinChannel()
     elseif refreshChannel() and channelSafe() then

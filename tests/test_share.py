@@ -213,6 +213,30 @@ CHANNEL_STUBS = """
 """
 
 
+def ruleset_channels():
+    """Each ruleset has a channel of its own, named after its game mode record, since whispers don't reach players of
+    another ruleset. A /reload from an older version leaves the old shared channel."""
+    stubs = """
+        joined, joins, leaves = { DropTablesShare = 7 }, {}, {}
+        GetChannelName = function(name) if joined[name] then return joined[name], name end return 0 end
+        JoinTemporaryChannel = function(name) table.insert(joins, name) joined[name] = 8 end
+        LeaveChannelByName = function(name) table.insert(leaves, name) joined[name] = nil end
+    """
+    normal = Client("Normal", saved=stubs + "C_GameRules = { GetCurrentGameModeRecordID = function() return 15 end }")
+    normal.advance(9)
+    expect("joins the channel of its ruleset", list(normal.g.joins.values()), ["DropTablesShare15"])
+    expect("and leaves the old one once", list(normal.g.leaves.values()), ["DropTablesShare"])
+    normal.advance(60)
+    expect("nothing more after that", (len(normal.g.joins), len(normal.g.leaves)), (1, 1))
+    pvp = Client("Pvp", saved=stubs + "C_GameRules = { GetCurrentGameModeRecordID = function() return 14 end }")
+    pvp.advance(9)
+    expect("another ruleset, another channel", list(pvp.g.joins.values()), ["DropTablesShare14"])
+    plain = Client("Plain", saved=stubs.replace("{ DropTablesShare = 7 }", "{}"))
+    plain.advance(9)
+    expect("no game mode record keeps the old name", list(plain.g.joins.values()), ["DropTablesShare"])
+    expect("which it doesn't leave", list(plain.g.leaves.values()), [])
+
+
 def sharing_off():
     """With "Share with other players" off nothing goes out or comes in, the channel is left, and turning it on joins
     again at once. Counts already received stay."""
@@ -921,6 +945,7 @@ def main():
     offline_asker()
     sharing_off()
     channel_care()
+    ruleset_channels()
     names_by_language()
     report("sharing")
 
