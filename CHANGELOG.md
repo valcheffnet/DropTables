@@ -1,5 +1,12 @@
 # Changelog
 
+## [Unreleased]
+
+### Added
+
+- The drops in the mob tooltip can show only while you hold Shift, Alt or Ctrl. Pick the key under Show the tooltip drops in /dt options. Pressing it while you point at a mob brings the lines up at once.
+- The icons under the target hide while you're in combat and come back after the fight. To keep them up, turn off Hide the icons in combat in /dt options.
+
 ## [0.7.1] - 2026-11-29
 
 ### Changed

@@ -17,6 +17,7 @@ local buttons = {}
 local skinButtons = {}
 local currentNpc
 local unlocked = false
+local fighting = false  -- between PLAYER_REGEN_DISABLED and PLAYER_REGEN_ENABLED
 
 -- Shown while the strip can be dragged, which is in Blizzard's Edit Mode or after /dt unlock.
 local mover = CreateFrame("Frame", nil, strip)
@@ -234,7 +235,8 @@ local function fillPreview()
 end
 
 local function update()
-    local npc = ns.settings and ns.settings.showStrip and ns.UnitMob("target")
+    local hidden = fighting and ns.settings and ns.settings.stripHideInCombat
+    local npc = ns.settings and ns.settings.showStrip and not hidden and ns.UnitMob("target")
     currentNpc = npc
     if not npc and not unlocked then
         strip:Hide()
@@ -272,6 +274,7 @@ local function applySettings()
 end
 
 ns.On("DT_READY", function()
+    fighting = InCombatLockdown() and true or false
     applySettings()
     EventRegistry:RegisterCallback("EditMode.Enter", function()
         setUnlocked(true)
@@ -282,6 +285,14 @@ ns.On("DT_READY", function()
 end)
 
 ns.On("PLAYER_TARGET_CHANGED", update)
+ns.On("PLAYER_REGEN_DISABLED", function()
+    fighting = true
+    update()
+end)
+ns.On("PLAYER_REGEN_ENABLED", function()
+    fighting = false
+    update()
+end)
 ns.On("DT_SETTINGS_CHANGED", applySettings)
 ns.On("DT_DATA_CHANGED", function(npc)
     if npc == currentNpc then

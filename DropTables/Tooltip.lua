@@ -39,8 +39,15 @@ local function addGoldPerHour(tooltip, npc)
     end
 end
 
+local KEY_DOWN = { shift = "IsShiftKeyDown", alt = "IsAltKeyDown", ctrl = "IsControlKeyDown" }
+
+local function keyHeld()
+    local down = KEY_DOWN[ns.settings.tooltipKey]
+    return not down or _G[down]()
+end
+
 local function addDropLines(tooltip, data)
-    if tooltip ~= GameTooltip or not ns.settings or not ns.settings.showTooltip then
+    if tooltip ~= GameTooltip or not ns.settings or not ns.settings.showTooltip or not keyHeld() then
         return
     end
     local npc = ns.NpcFromGuid(data and data.guid)
@@ -100,3 +107,22 @@ local function addDropLines(tooltip, data)
 end
 
 TooltipDataProcessor.AddTooltipPostCall(Enum.TooltipDataType.Unit, addDropLines)
+
+-- Pressing or letting go of the key redraws an open unit tooltip, so the lines come and go with it. The game names
+-- the key LSHIFT, RCTRL and so on.
+ns.On("MODIFIER_STATE_CHANGED", function(key)
+    local wanted = ns.settings and ns.settings.showTooltip and KEY_DOWN[ns.settings.tooltipKey] and ns.settings.tooltipKey
+    if not wanted or type(key) ~= "string" or ns.IsSecret(key) or not key:lower():find(wanted, 1, true)
+        or not GameTooltip:IsShown() then
+        return
+    end
+    local ok, _, unit = pcall(GameTooltip.GetUnit, GameTooltip)
+    if not ok or not unit or ns.IsSecret(unit) then
+        return
+    end
+    if GameTooltip.RefreshData then
+        GameTooltip:RefreshData()
+    else
+        GameTooltip:SetUnit(unit)
+    end
+end)

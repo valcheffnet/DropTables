@@ -320,6 +320,10 @@ def finder(db):
     expect("a skinner says the skill its lowest level needs", skinner.skill, 40)
 
 
+def rawget_shown(client):
+    return bool(client.lua.eval("rawget(DropTablesStrip, 'shown')"))
+
+
 def interface(db):
     c = Client("Viewer", files=ALL_FILES + ("Style.lua", "Details.lua", "Tooltip.lua", "Finder.lua"), saved=UI,
                data=build_data.lua_file(db))
@@ -339,6 +343,37 @@ def interface(db):
     hook(c.g.GameTooltip, c.lua.table_from({"guid": "Creature-0-1-0-1-30-T"}))
     lines = [str(line) for line in c.g.tipLines.values()]
     expect("a mob with loot and skinning gets the skinning line last", "Skinning" in lines[-1], True)
+
+    # With a key set, the drop lines show only while it's held, and pressing it redraws an open mob tooltip.
+    c.lua.execute("""
+        shiftDown, refreshed, tipShown = false, 0, true
+        IsShiftKeyDown = function() return shiftDown end
+        GameTooltip.IsShown = function() return tipShown end
+        GameTooltip.GetUnit = function() return "Mob", "mouseover" end
+        GameTooltip.RefreshData = function() refreshed = refreshed + 1 end
+    """)
+    c.ns.settings.tooltipKey = "shift"
+
+    def tip_lines():
+        c.lua.execute("tipLines = {}")
+        hook(c.g.GameTooltip, c.lua.table_from({"guid": "Creature-0-1-0-1-30-T"}))
+        return len(c.g.tipLines)
+
+    expect("no drop lines without the key", tip_lines(), 0)
+    c.lua.execute("shiftDown = true")
+    expect("the lines while it's held", tip_lines() > 0, True)
+    c.fire("MODIFIER_STATE_CHANGED", "LSHIFT", 1)
+    c.fire("MODIFIER_STATE_CHANGED", "RSHIFT", 0)
+    c.fire("MODIFIER_STATE_CHANGED", "LCTRL", 1)
+    expect("only that key redraws the tooltip", c.g.refreshed, 2)
+    c.lua.execute("tipShown = false")
+    c.fire("MODIFIER_STATE_CHANGED", "LSHIFT", 1)
+    expect("a closed tooltip isn't touched", c.g.refreshed, 2)
+    c.ns.settings.tooltipKey = "always"
+    c.lua.execute("shiftDown, tipShown = false, true")
+    expect("always shows them without a key", tip_lines() > 0, True)
+    c.fire("MODIFIER_STATE_CHANGED", "LSHIFT", 1)
+    expect("and doesn't redraw on keys", c.g.refreshed, 2)
 
     # The details window and the Loot Finder draw skinning without errors.
     count_calls = c.lua.eval("""function(ns)
@@ -380,6 +415,17 @@ def interface(db):
     expect("a mob with skinning gets a row of skinning icons", skin_row_icons(), 2)
     strip.see(7, "N", 5)
     expect("a mob nobody skinned has none", skin_row_icons(), 0)
+
+    # The icons hide while the player fights, unless the option is off.
+    strip.see(30, "S2", 14)
+    strip.fire("PLAYER_REGEN_DISABLED")
+    expect("hidden in combat by default", rawget_shown(strip), False)
+    strip.fire("PLAYER_REGEN_ENABLED")
+    expect("and back after the fight", (rawget_shown(strip), skin_row_icons()), (True, 2))
+    strip.ns.settings.stripHideInCombat = False
+    strip.fire("PLAYER_REGEN_DISABLED")
+    expect("they stay up with the option off", skin_row_icons(), 2)
+    strip.fire("PLAYER_REGEN_ENABLED")
 
 
 def main():

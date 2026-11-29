@@ -2,9 +2,11 @@ local ADDON, ns = ...
 
 ns.DEFAULTS = {
     showStrip = true,
+    stripHideInCombat = true,
     stripIcons = 6,
     stripScale = 1,
     showTooltip = true,
+    tooltipKey = "always",  -- or "shift", "alt", "ctrl": the drop lines show only while that key is held
     tooltipLines = 5,
     collapseWorldDrops = true,
     minQuality = 0,

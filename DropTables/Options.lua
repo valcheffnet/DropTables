@@ -28,6 +28,19 @@ local function slider(key, name, tooltip, min, max, step, format)
     Settings.CreateSlider(category, register(key, name, Settings.VarType.Number), options, tooltip)
 end
 
+-- A dropdown of { value, label } pairs. Older clients call it CreateDropDown.
+local function dropdown(key, name, tooltip, choices)
+    local function options()
+        local container = Settings.CreateControlTextContainer()
+        for _, choice in ipairs(choices) do
+            container:Add(choice[1], choice[2])
+        end
+        return container:GetData()
+    end
+    local create = Settings.CreateDropdown or Settings.CreateDropDown
+    create(category, register(key, name, Settings.VarType.String), options, tooltip)
+end
+
 local function whole(value)
     return tostring(math.floor(value + 0.5))
 end
@@ -69,7 +82,16 @@ ns.On("DT_READY", function()
     checkbox("showStrip", "Icons under the target", "Show the most likely drops of your target under its frame.")
     slider("stripIcons", "Number of icons", "How many icons the strip shows at most, money included.", 3, 10, 1, whole)
     slider("stripScale", "Icon size", "Scale of the icon strip.", 0.6, 2, 0.1, percent)
+    checkbox("stripHideInCombat", "Hide the icons in combat",
+        "Hide the icons under the target while you're in combat. They come back when the fight is over.")
     checkbox("showTooltip", "Drops in the mob tooltip", "Add the most likely drops to the tooltip of a mob.")
+    dropdown("tooltipKey", "Show the tooltip drops",
+        "Show the drops in the mob tooltip all the time, or only while you hold a key.", {
+            { "always", "Always" },
+            { "shift", "While holding Shift" },
+            { "alt", "While holding Alt" },
+            { "ctrl", "While holding Ctrl" },
+        })
     slider("tooltipLines", "Tooltip lines", "How many lines the tooltip lists, money included.", 1, 15, 1, whole)
     slider("minQuality", "Minimum item quality",
         "Items below this quality stay out of the icons and the tooltip. The /dt table still lists everything.",
