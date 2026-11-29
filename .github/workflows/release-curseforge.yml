@@ -1,7 +1,9 @@
 name: Upload a release to CurseForge
 
 # A published GitHub release goes to CurseForge as Forever Drop Tables, with the data addon as its required dependency.
-# The data addon goes up first when it changed, so the app finds both. The release type comes from the variable
+# The data addon goes up first only when it was never uploaded or more than its counts changed (Api.lua, its toc); new
+# counts wait for the daily upload, so a release doesn't ask players to update the data twice. The dependency is on the
+# data project, not a version of it. The release type comes from the variable
 # CF_RELEASE_TYPE (beta while that is set to beta, otherwise release); a run started by hand names the tag and type.
 on:
   release:
@@ -44,7 +46,7 @@ jobs:
           python-version: "3.12"
 
       - name: Upload the data addon
-        run: python tools/curseforge_upload.py data
+        run: python tools/curseforge_upload.py data --code-only
 
       - name: Upload Forever Drop Tables
         run: |

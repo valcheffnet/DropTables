@@ -131,6 +131,31 @@ def runs(root):
         stopped = True
     expect("a version without a changelog section isn't uploaded", (stopped, len(cf.uploads)), (True, 3))
 
+    # On a release the data goes up only when more than its counts changed.
+    write("DropTables_Data/Data.lua", "-- data 2\n")
+    write("DropTables_Data/DropTables_Data.toc", "## Interface: 16001\n## Version: 2026.11.29.2\n\nApi.lua\nData.lua\n")
+    commit("new counts")
+    curseforge_upload.main(["data", "--code-only"] + args, env=ENV, run=run, send=cf)
+    expect("new counts alone wait for the daily upload", len(cf.uploads), 3)
+    write("DropTables_Data/Api.lua", "-- api\n")
+    commit("new api")
+    curseforge_upload.main(["data", "--code-only"] + args, env=ENV, run=run, send=cf)
+    expect("a change to its code goes up with the release", (len(cf.uploads), cf.uploads[-1][1]["displayName"]),
+           (4, "Forever Drop Tables Data 2026.11.29.2"))
+    write("DropTables_Data/Data.lua", "-- data 3\n")
+    write("DropTables_Data/DropTables_Data.toc", "## Interface: 16001\n## Version: 2026.11.30\n## Notes: x\n\n"
+                                                  "Api.lua\nData.lua\n")
+    commit("new toc line")
+    curseforge_upload.main(["data", "--code-only"] + args, env=ENV, run=run, send=cf)
+    expect("and so does a change to its toc", len(cf.uploads), 5)
+    write("DropTables_Data/Data.lua", "-- data 4\n")
+    write("DropTables_Data/DropTables_Data.toc", "## Interface: 16001\n## Version: 2026.11.30.2\n## Notes: x\n\n"
+                                                  "Api.lua\nData.lua\n")
+    commit("more counts")
+    curseforge_upload.main(["data"] + args, env=ENV, run=run, send=cf)
+    expect("the daily upload still takes new counts", cf.uploads[-1][1]["displayName"],
+           "Forever Drop Tables Data 2026.11.30.2")
+
 
 def main():
     with tempfile.TemporaryDirectory() as folder:

@@ -4,9 +4,11 @@ app matches every folder to one project.
     python tools/curseforge_upload.py addon --ref v0.7.0 [--release-type beta]
         Zips the DropTables folder of that tag and uploads it with its section of CHANGELOG.md, with the data project
         as a required dependency, so the app installs both.
-    python tools/curseforge_upload.py data [--ref HEAD]
+    python tools/curseforge_upload.py data [--ref HEAD] [--code-only]
         Zips DropTables_Data when its version differs from the last one uploaded, with a changelog of what changed
-        since then, and marks the upload with the tag data-<version>. Without a change it uploads nothing.
+        since then, and marks the upload with the tag data-<version>. Without a change it uploads nothing. With
+        --code-only, as on a release, new counts alone aren't enough: something else in the folder has to have changed
+        (Api.lua, the toc apart from its Version line), and the daily upload takes the counts.
 
 Needs CF_API_TOKEN, CF_ADDON_PROJECT and CF_DATA_PROJECT (project ids) and CF_DATA_SLUG (the data project's slug, for
 the dependency) in the environment. The game version is the WoW Forever one whose API version matches the toc's
@@ -56,6 +58,19 @@ def data_changelog(version, before, after, shares, refreshed):
     if refreshed:
         lines.append("- Refreshed counts from %s" % " and ".join(refreshed))
     return "\n".join(lines)
+
+
+def code_changed(git, show, last, ref):
+    """Whether DropTables_Data changed between the tag last and ref in more than its counts: Data.lua and the toc's
+    Version line change with every build."""
+    toc = "DropTables_Data/DropTables_Data.toc"
+
+    def without_version(at):
+        return re.sub(r"^## Version: .*$", "", show(toc, at), flags=re.M)
+
+    changed = git("diff", "--name-only", last, ref, "--", "DropTables_Data").split()
+    return (any(path not in ("DropTables_Data/Data.lua", toc) for path in changed)
+            or without_version(last) != without_version(ref))
 
 
 def multipart(fields, file_name, file_bytes):
@@ -132,6 +147,9 @@ def main(argv, env=None, run=subprocess.run, send=http):
         last = tags[0] if tags else None
         if last == "data-" + version:
             print("Forever Drop Tables Data %s is already on CurseForge." % version)
+            return 0
+        if "--code-only" in argv and last and not code_changed(git, show, last, ref):
+            print("Forever Drop Tables Data %s has only new counts, which go up with the daily upload." % version)
             return 0
         before = json.loads(show("data/shared.json", last)) if last else None
         # Submissions that came in since; an older one a player's new export replaced only goes away.
