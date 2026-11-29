@@ -41,8 +41,8 @@
 -- skinning windows of creatures, without quest items, counted per install and turned into Drop Tables
 -- counts, with names, levels and places from the NPC sightings.
 
-DropTablesData.version = "2026.11.29.2"
-DropTablesData.built = 1795954845
+DropTablesData.version = "2026.11.29.3"
+DropTablesData.built = 1795980462
 
 local mobs = DropTablesData.mobs
 local function add(chunk)
@@ -2095,7 +2095,7 @@ add(function() return {
 [249230]={buckets={[1]={items={[4583]={drops=11,qty=11},[4584]={drops=3,qty=3},[8146]={drops=2,qty=2},[12662]={drops=3,qty=3},[13047]={drops=1,qty=1},[248697]={drops=1,qty=1},[281016]={drops=1,qty=1}},kills=42,lootable=38,money={copper=0,drops=0},opened=24}},from={eglink=42},maps={[2482]=42},maxLevel=59,minLevel=58,name="Defiling Hound",spots={[2482]={[1216]=1,[1217]=2,[1218]=1,[1221]=1,[1265]=2,[1267]=2,[1268]=1,[1271]=1,[1316]=1,[1318]=1,[1320]=2,[1321]=1,[1371]=1,[1418]=2,[1420]=1,[1421]=1,[1463]=2,[1464]=4,[1467]=1,[1468]=2,[1469]=2,[1470]=1,[1471]=1,[1512]=1,[1513]=1,[1514]=1,[1515]=1,[1517]=1,[1519]=1,[1523]=1,[1562]=1,[1563]=2}}},
 [249237]={buckets={[1]={items={[6530]={drops=1,qty=1},[7972]={drops=1,qty=1}},kills=7,lootable=7,money={copper=5888,drops=7},opened=7}},from={eglink=7},maps={[2482]=7},maxLevel=58,minLevel=57,name="Eternal Sentry",spots={[2482]={[575]=1,[628]=1,[676]=2,[677]=1,[678]=1,[680]=1}}},
 [249247]={buckets={[1]={items={[6530]={drops=3,qty=3},[14047]={drops=3,qty=6}},kills=7,lootable=7,money={copper=4492,drops=7},opened=7}},from={eglink=7},maps={[2482]=7},maxLevel=58,minLevel=57,name="Forgotten Soldier",spots={[2482]={[528]=1,[574]=1,[575]=2,[625]=2,[680]=1}}},
-[249490]={buckets={[1]={items={[6826]={drops=2,qty=2},[19933]={drops=1,qty=1}},kills=5,lootable=5,money={copper=0,drops=0},opened=3}},from={eglink=5},maps={[2482]=5},maxLevel=59,minLevel=58,name="Wildbreath Chimaerok",spots={[2482]={[1774]=1,[1818]=1,[1820]=1,[2013]=1,[2014]=1}}},
+[249490]={buckets={[1]={items={[6826]={drops=2,qty=2},[19933]={drops=1,qty=1}},kills=6,lootable=5,money={copper=0,drops=0},opened=3}},from={["8abf3140bc3710c5"]=1,eglink=5},maps={[2482]=6},maxLevel=59,minLevel=58,name="Wildbreath Chimaerok",spots={[2482]={[621]=1,[1774]=1,[1818]=1,[1820]=1,[2013]=1,[2014]=1}}},
 [249491]={buckets={[1]={items={[4590]={drops=1,qty=1},[11419]={drops=2,qty=2},[11420]={drops=1,qty=1},[15420]={drops=3,qty=5}},kills=7,lootable=7,money={copper=0,drops=0},opened=7}},from={eglink=7},maps={[2482]=7},maxLevel=59,minLevel=58,name="Mountain Squallclimber",spots={[2482]={[1711]=2,[1761]=1,[1862]=1,[1863]=1,[1968]=1,[2022]=1,[2070]=1}}},
 [249493]={buckets={[1]={items={[1688]={drops=1,qty=1},[4581]={drops=1,qty=1},[281018]={drops=1,qty=1}},kills=2,lootable=2,money={copper=0,drops=0},opened=2}},from={eglink=2},maps={[2482]=2},maxLevel=59,minLevel=57,name="Nightsaber Guardian",spots={[2482]={[1771]=1,[1812]=1,[1914]=1}}},
 [249551]={buckets={[1]={items={[8952]={drops=1,qty=1},[13823]={drops=1,qty=1},[14047]={drops=5,qty=11}},kills=10,lootable=10,money={copper=4513,drops=10},opened=10}},from={eglink=10},maps={[2482]=10},maxLevel=60,minLevel=60,name="Blackthorne Cultist",spots={[2482]={[1661]=1,[1819]=1,[1820]=1,[1821]=3,[1822]=1,[1869]=1,[1916]=3,[1918]=1}}},
