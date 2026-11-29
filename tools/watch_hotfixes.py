@@ -4,13 +4,15 @@ Blizzard posts the hotfixes as news articles titled "WoW: Forever Hotfixes - <da
 section for each later day. The script reads the World of Warcraft news feed, takes every such article, splits it
 into its dated sections and opens one issue per day that has none yet (label hotfix, open or closed). The issue links
 the article and quotes the lines that mention drops or loot, but it's someone reading the article who decides whether
-data/loot-resets.json needs an entry.
+data/loot-resets.json needs an entry. A hidden note in the issue keeps the lines already seen, so lines Blizzard adds
+to the day later come in as a comment, and a closed issue opens again when one of them mentions drops or loot.
 
     python tools/watch_hotfixes.py --since 2026-11-25 [--dry-run]
 
-Needs GH_TOKEN and GITHUB_REPOSITORY for the issues, unless --dry-run.
+Needs GH_TOKEN and GITHUB_REPOSITORY. A dry run prints what it would do and changes nothing.
 """
 import argparse
+import hashlib
 import html
 import json
 import os
@@ -27,6 +29,7 @@ USER_AGENT = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHT
 LABEL = "hotfix"
 MONTHS = ("January|February|March|April|May|June|July|August|September|October|November|December")
 DATE = re.compile(r"\b(?:%s) \d{1,2}, \d{4}\b" % MONTHS)
+SEEN = re.compile(r"<!-- seen: ([0-9a-f,]*) -->")
 LOOT_WORDS = re.compile(r"\b(drops?|dropped|dropping|loot|looted|lootable)\b", re.I)
 
 
@@ -73,9 +76,28 @@ def title_for(date):
     return "Forever hotfixes: %s" % date
 
 
+def line_key(line):
+    return hashlib.sha1(line.encode("utf-8")).hexdigest()[:10]
+
+
+def marker(lines):
+    """A hidden note of the lines already seen, kept at the end of the issue body."""
+    return "<!-- seen: %s -->" % ",".join(sorted({line_key(line) for line in lines}))
+
+
+def seen_keys(body):
+    """The keys in the body's note, or None for an issue opened before the note existed."""
+    match = SEEN.search(body or "")
+    return set(filter(None, match.group(1).split(","))) if match else None
+
+
+def loot_lines(lines):
+    return [line for line in lines if LOOT_WORDS.search(line)]
+
+
 def body_for(article_id, date, lines):
     url = ARTICLE.format(article_id)
-    loot = [line for line in lines if LOOT_WORDS.search(line)]
+    loot = loot_lines(lines)
     parts = ["Blizzard posted %d hotfix lines for %s: %s" % (len(lines), date, url), ""]
     if loot:
         parts.append("Lines that mention drops or loot:")
@@ -84,21 +106,56 @@ def body_for(article_id, date, lines):
     else:
         parts.append("No line mentions drops or loot, but a loot change can hide under other words.")
     parts.append("")
-    parts.append("If a mob's drops changed, add it to data/loot-resets.json with the date, then close this issue.")
+    parts.append("If a mob's drops changed, add it to data/loot-resets.json with the date, then close this issue. "
+                 "Lines Blizzard adds to this day later come in as comments.")
+    parts.append("")
+    parts.append(marker(lines))
     return "\n".join(parts)
 
 
-def plan(articles, existing_titles, since):
-    """The issues to open, as (title, body), one per day after `since` that has no issue yet."""
-    issues, seen = [], set(existing_titles)
+def comment_for(article_id, date, new):
+    url = ARTICLE.format(article_id)
+    loot = loot_lines(new)
+    other = [line for line in new if line not in loot]
+    parts = ["Blizzard added %d hotfix lines to %s since the last check: %s" % (len(new), date, url), ""]
+    if loot:
+        parts += ["Lines that mention drops or loot:", ""] + ["- " + line for line in loot] + [""]
+    if other:
+        parts += ["Other new lines:" if loot else "None of them mentions drops or loot:", ""]
+        parts += ["- " + line for line in other]
+    return "\n".join(parts).rstrip()
+
+
+def plan(articles, existing, since):
+    """What to do on GitHub, a list of dicts:
+    {"open": title, "body": ...} for a day after `since` without an issue,
+    {"issue": number, "body": ..., "comment": ... or None, "reopen": bool} for a day whose issue lacks some lines.
+    `existing` maps a title to {"number", "body", "state"}. An issue opened before the hidden note existed only gets
+    the note, since there's no telling which of its lines were new."""
+    actions, opened = [], set()
     for article_id, page in articles:
         for date, lines in sections(page):
             title = title_for(date)
-            if title in seen or parse_date(date) < since:
+            issue = existing.get(title)
+            if not issue:
+                if title in opened or parse_date(date) < since:
+                    continue
+                opened.add(title)
+                actions.append({"open": title, "body": body_for(article_id, date, lines)})
                 continue
-            seen.add(title)
-            issues.append((title, body_for(article_id, date, lines)))
-    return issues
+            keys = seen_keys(issue["body"])
+            new = [] if keys is None else [line for line in lines if line_key(line) not in keys]
+            note = marker(lines)
+            if keys is not None and not new:
+                continue
+            body = SEEN.sub(note, issue["body"]) if keys is not None else issue["body"].rstrip() + "\n\n" + note
+            actions.append({
+                "issue": issue["number"],
+                "body": body,
+                "comment": comment_for(article_id, date, new) if new else None,
+                "reopen": bool(loot_lines(new)) and issue["state"].upper() == "CLOSED",
+            })
+    return actions
 
 
 def gh(*args, run=subprocess.run):
@@ -106,10 +163,10 @@ def gh(*args, run=subprocess.run):
     return result.stdout
 
 
-def existing_titles(repo, run=subprocess.run):
+def existing_issues(repo, run=subprocess.run):
     out = gh("issue", "list", "--repo", repo, "--label", LABEL, "--state", "all", "--limit", "500",
-             "--json", "title", run=run)
-    return [issue["title"] for issue in json.loads(out or "[]")]
+             "--json", "number,title,body,state", run=run)
+    return {issue["title"]: issue for issue in json.loads(out or "[]")}
 
 
 def main(argv=None, fetch=fetch, run=subprocess.run):
@@ -124,17 +181,26 @@ def main(argv=None, fetch=fetch, run=subprocess.run):
         sys.exit("no Forever hotfix article in the news feed")
     articles = [(article_id, fetch(ARTICLE.format(article_id))) for article_id in ids]
     repo = os.environ.get("GITHUB_REPOSITORY", "")
-    titles = [] if args.dry_run else existing_titles(repo, run=run)
-    issues = plan(articles, titles, since)
-    for title, body in issues:
+    existing = existing_issues(repo, run=run) if repo else {}
+    actions = plan(articles, existing, since)
+    for action in actions:
         if args.dry_run:
-            print("would open: " + title)
-            print(body)
-            print()
-        else:
-            gh("issue", "create", "--repo", repo, "--title", title, "--body", body, "--label", LABEL, run=run)
-            print("opened: " + title)
-    print("%d hotfix articles, %d new days" % (len(ids), len(issues)))
+            print(json.dumps(action, indent=2))
+            continue
+        if "open" in action:
+            gh("issue", "create", "--repo", repo, "--title", action["open"], "--body", action["body"],
+               "--label", LABEL, run=run)
+            print("opened: " + action["open"])
+            continue
+        number = str(action["issue"])
+        gh("issue", "edit", number, "--repo", repo, "--body", action["body"], run=run)
+        if action["comment"]:
+            gh("issue", "comment", number, "--repo", repo, "--body", action["comment"], run=run)
+        if action["reopen"]:
+            gh("issue", "reopen", number, "--repo", repo, run=run)
+        print("updated #%s%s%s" % (number, ", new lines" if action["comment"] else "",
+                                    ", reopened" if action["reopen"] else ""))
+    print("%d hotfix articles, %d actions" % (len(ids), len(actions)))
 
 
 if __name__ == "__main__":
