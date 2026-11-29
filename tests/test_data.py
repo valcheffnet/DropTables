@@ -109,6 +109,15 @@ def merge_rules():
     db = build_data.build(honest + [liar])
     expect("the empty-kill liar is left out", sorted(db["mobs"]["8"]["from"]), sorted(origin(10 + i) for i in range(3)))
     expect("kills of the honest three", db["mobs"]["8"]["buckets"]["1"]["kills"], 300)
+    # Against a handful of kills, only an install with more empty corpses than them goes.
+    few = submission(22, origin(6), {origin(6): {8: mob({1: bucket(3, 0, 0)})}})
+    full = submission(23, origin(7), {origin(7): {8: mob({1: bucket(42, 42, 42, {100: 21})})}})
+    db = build_data.build([few, full])
+    expect("a full install stays against three empty kills", sorted(db["mobs"]["8"]["from"]),
+           sorted([origin(6), origin(7)]))
+    few_full = submission(24, origin(8), {origin(8): {8: mob({1: bucket(3, 3, 3, {100: 1})})}})
+    db = build_data.build([few_full, liar])
+    expect("an empty-kill liar still goes against three kills", sorted(db["mobs"]["8"]["from"]), [origin(8)])
     item_liar = submission(21, d, {d: {8: mob({1: bucket(100, 90, 90, {100: 0, 101: 1})})}})
     item_liar["result"]["sources"][d]["mobs"]["8"]["buckets"]["1"]["items"].pop("100")
     db = build_data.build(honest + [item_liar])

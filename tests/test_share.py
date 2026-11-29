@@ -743,6 +743,15 @@ def main():
     """ % origin_id(121))
     carol.fire("DT_DATA_CHANGED", 12)
     expect("honest empty kills counted", round(rates_of(12)[100].rate, 3), round(56 / 60 * 28 / 56, 3))
+    # Against a handful of the player's own empty kills, an install that found more loot still counts.
+    carol.lua.execute("""
+        DropTablesDB.mobs[14] = { [1] = { kills = 3, lootable = 0, opened = 0, items = {},
+            money = { drops = 0, copper = 0 } } }
+        DropTablesDB.peers[14] = { ["%s"] = { t = 1, maps = {}, buckets = { [1] = { kills = 42, lootable = 42,
+            opened = 42, items = { [100] = { drops = 21, qty = 21 } }, money = { drops = 0, copper = 0 } } } } }
+    """ % origin_id(140))
+    carol.fire("DT_DATA_CHANGED", 14)
+    expect("a fuller install counts against three empty kills", carol.ns.GetStats(14, "all").kills, 45)
     # Another install counts as at most 300 kills, however few of its corpses it opened.
     hold(carol, 13, {origin_id(130): (3000, [(100, 15)], 30)})
     expect("kills of another install capped", carol.ns.GetStats(13, "all").kills, 300)

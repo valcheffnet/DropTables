@@ -149,7 +149,9 @@ end
 -- The installs whose kills decide how many corpses have loot. Empty kills lower every chance of the mob, so an install
 -- claiming hundreds of them mustn't drag all the chances down, even when it's the only other one. We drop the install
 -- whose share of lootable corpses is furthest from all the others together, one at a time, until the rest fit. The
--- player's own kills, the shared database and installs with fewer than BIG_SOURCE kills always count.
+-- player's own kills, the shared database and installs with fewer than BIG_SOURCE kills always count. Against fewer
+-- than BIG_SOURCE kills of the others, only an install with more empty corpses than them can go, since a handful of
+-- kills says little and only empty corpses pull the chances down. tools/build_data.py does the same.
 local function lootableSources(all)
     local used = {}
     for _, sum in ipairs(all) do
@@ -163,7 +165,9 @@ local function lootableSources(all)
         local worst, worstZ = nil, OUTLIER_Z
         for i, sum in ipairs(used) do
             local restKills = kills - sum.kills
-            if sum.kind == "peer" and sum.kills >= BIG_SOURCE and restKills > 0 then
+            local fewOthers = restKills < BIG_SOURCE
+            local emptier = sum.lootable * restKills < (lootable - sum.lootable) * sum.kills
+            if sum.kind == "peer" and sum.kills >= BIG_SOURCE and restKills > 0 and (emptier or not fewOthers) then
                 local z = zScore(sum.lootable, sum.kills, lootable - sum.lootable, restKills)
                 if z > worstZ then
                     worst, worstZ = i, z

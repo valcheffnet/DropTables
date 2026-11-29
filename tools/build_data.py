@@ -330,7 +330,9 @@ def z_score(seen1, n1, seen2, n2):
 
 def empty_kill_outliers(sums, why=None):
     """lootableSources in the addon. The install whose share of lootable corpses is furthest from the rest goes, one
-    at a time. why, when given, gets origin -> ("empty", its share, the others' share, its kills)."""
+    at a time. Against fewer than BIG_SOURCE kills of the others, only an install with more empty corpses than them
+    can go: a handful of kills says little, and only empty corpses pull the chances down. why, when given, gets
+    origin -> ("empty", its share, the others' share, its kills)."""
     used = dict(sums)
     out = set()
     while True:
@@ -340,6 +342,8 @@ def empty_kill_outliers(sums, why=None):
         for origin, s in sorted(used.items()):
             rest = kills - s["kills"]
             if s["kills"] >= BIG_SOURCE and rest > 0:
+                if rest < BIG_SOURCE and s["lootable"] / s["kills"] >= (lootable - s["lootable"]) / rest:
+                    continue
                 z = z_score(s["lootable"], s["kills"], lootable - s["lootable"], rest)
                 if z > worst_z:
                     worst, worst_z = origin, z
