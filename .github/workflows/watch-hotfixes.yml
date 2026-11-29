@@ -1,0 +1,31 @@
+name: Watch Forever hotfixes
+
+# Opens an issue labelled hotfix for each new day in Blizzard's WoW: Forever hotfix posts, so someone reads it and adds
+# a loot reset when a drop changed. Days before 2026-11-25 were read by hand when the watcher started.
+on:
+  schedule:
+    - cron: "30 6,18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Make sure the label exists
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create hotfix --repo "$GITHUB_REPOSITORY" --color 5319E7 \
+            --description "A day of WoW: Forever hotfixes to read for drop changes" 2>/dev/null || true
+      - name: Open issues for new hotfix days
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python tools/watch_hotfixes.py --since 2026-11-25
