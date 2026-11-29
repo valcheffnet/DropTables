@@ -29,12 +29,16 @@ A build that leaves less than 98% of the mobs, kills, skinned corpses or mob and
 had stops before it writes or deletes anything, since no new export or refresh takes that much away. --allow-shrink
 lets it through when that is on purpose.
 
+Each build writes a report of the installs it left out and why, and of the submissions it dropped, into the run
+summary on GitHub Actions, and to standard output with --report.
+
 Usage:
-    python tools/build_data.py [--root DIR] [--allow-shrink]
+    python tools/build_data.py [--root DIR] [--allow-shrink] [--report]
 """
 import calendar
 import json
 import math
+import os
 import pathlib
 import re
 import sys
@@ -324,9 +328,9 @@ def z_score(seen1, n1, seen2, n2):
     return abs(p1 - p2) / se
 
 
-def empty_kill_outliers(sums):
+def empty_kill_outliers(sums, why=None):
     """lootableSources in the addon. The install whose share of lootable corpses is furthest from the rest goes, one
-    at a time."""
+    at a time. why, when given, gets origin -> ("empty", its share, the others' share, its kills)."""
     used = dict(sums)
     out = set()
     while True:
@@ -341,6 +345,10 @@ def empty_kill_outliers(sums):
                     worst, worst_z = origin, z
         if worst is None:
             return out
+        if why is not None:
+            s = used[worst]
+            rest_kills = kills - s["kills"]
+            why[worst] = ("empty", s["lootable"] / s["kills"], (lootable - s["lootable"]) / rest_kills, s["kills"])
         out.add(worst)
         del used[worst]
 
@@ -360,10 +368,11 @@ def plausible(seen, opened, p):
     return abs(p - center) <= half + 1e-9
 
 
-def item_outliers(sums, moneyless=frozenset(), unchecked=frozenset()):
+def item_outliers(sums, moneyless=frozenset(), unchecked=frozenset(), why=None):
     """usedFor in the addon. With enough big installs, one whose share of an item is far off their median doesn't fit,
     and when none of them fits for an item, nobody gets blamed for it. Partial sources without money of their own are
-    left out of the money comparison, and the items in unchecked aren't compared at all."""
+    left out of the money comparison, and the items in unchecked aren't compared at all. why, when given, gets
+    origin -> ("item", item, its share, the median share, its opened corpses) for the first item it fails on."""
     keys = set()
     for s in sums.values():
         keys.update(s["entries"])
@@ -377,6 +386,9 @@ def item_outliers(sums, moneyless=frozenset(), unchecked=frozenset()):
         failing = {o for o, share in shares.items() if not plausible(share, big[o]["opened"], middle)}
         if len(failing) < len(big):
             out |= failing
+            for o in failing:
+                if why is not None and o not in why:
+                    why[o] = ("item", key, shares[o], middle, big[o]["opened"])
     return out
 
 
@@ -493,13 +505,14 @@ def unnamed(sub):
     return dict(sub, result=dict(result, sources=sources))
 
 
-def shared_mob(chosen):
-    """chosen: origin -> version. Returns the shared record of the mob, or None when no install is left."""
+def shared_mob(chosen, why=None):
+    """chosen: origin -> version. Returns the shared record of the mob, or None when no install is left. why, when
+    given, gets the reason for each install left out (see empty_kill_outliers and item_outliers)."""
     sums = {origin: scaled_sum(v["mob"]) for origin, v in chosen.items()}
     partial = frozenset(o for o, v in chosen.items() if v["partial"])
     moneyless = frozenset(o for o in partial if "money" not in chosen[o]["own"])
-    out = empty_kill_outliers({o: s for o, s in sums.items() if o not in partial})
-    out |= item_outliers({o: s for o, s in sums.items() if o not in out}, moneyless)
+    out = empty_kill_outliers({o: s for o, s in sums.items() if o not in partial}, why)
+    out |= item_outliers({o: s for o, s in sums.items() if o not in out}, moneyless, why=why)
     kept = {o: v for o, v in chosen.items() if o not in out}
     if not kept:
         return None
@@ -628,7 +641,7 @@ def skin_versions(submissions, quest_items=frozenset()):
     return found
 
 
-def shared_skins(chosen):
+def shared_skins(chosen, why=None):
     """What skinning a mob gives, merged from chosen (origin -> skin version) like loot: each install at most PEER_CAP
     skinned corpses, and a big one whose share of an item doesn't fit the others left out, except for the scarce
     materials, which the Bountiful Harvest perk changes from one player to the next. None when nothing is left."""
@@ -638,7 +651,7 @@ def shared_skins(chosen):
         factor = PEER_CAP / skinned if skinned > PEER_CAP else 1
         sums[origin] = {"opened": skinned * factor,
                         "entries": {i: e["drops"] * factor for i, e in v["skins"]["items"].items()}}
-    out = item_outliers(sums, unchecked=SCARCE_SKINS)
+    out = item_outliers(sums, unchecked=SCARCE_SKINS, why=why)
     kept = {o: v for o, v in chosen.items() if o not in out}
     skinned, items = 0.0, {}
     for origin, v in kept.items():
@@ -679,10 +692,11 @@ def skin_only_record(chosen):
     return record
 
 
-def build(submissions, imports=(), quest_items=frozenset(), resets=None, previous_names=None):
+def build(submissions, imports=(), quest_items=frozenset(), resets=None, previous_names=None, report=None):
     """The shared database: {"built": time, "submissions": n, "mobs": {npc: record}}, plus "imports" with the source
     and license of each import that went in. resets: npc -> the day a hotfix changed its loot. previous_names: npc ->
-    the name it had before, for a mob no source names now."""
+    the name it had before, for a mob no source names now. report, when given, is a dict that gets what was left out
+    and why: "loot" and "skins" as npc -> origin -> (reason, version), "unconfirmed" as origin -> (issue, submitter)."""
     everything = trusted(list(submissions)) + list(imports)
     import_names = {}
     for imp in imports:
@@ -697,6 +711,14 @@ def build(submissions, imports=(), quest_items=frozenset(), resets=None, previou
     for key, candidates in skin_found.items():
         either.setdefault(key, []).extend(candidates)
     cut = unconfirmed_cut(either)
+    if report is not None:
+        report.setdefault("loot", {})
+        report.setdefault("skins", {})
+        report["unconfirmed"] = {}
+        for (origin, _npc), candidates in either.items():
+            if origin in cut:
+                first = min((v["issue"], v["submitter"]) for v in candidates)
+                report["unconfirmed"][origin] = min(first, report["unconfirmed"].get(origin, first))
     found, left_out = apply_resets(found, resets, minus_loot, lambda v: bucket_kills(v["mob"]))
     skin_found, skins_left_out = apply_resets(skin_found, resets, minus_skins, lambda v: v["kills"])
     by_npc, skins_by_npc = {}, {}
@@ -706,8 +728,13 @@ def build(submissions, imports=(), quest_items=frozenset(), resets=None, previou
                 into.setdefault(npc, {})[origin] = choose(origin, candidates)
     mobs = {}
     for npc in set(by_npc) | set(skins_by_npc):
-        record = shared_mob(by_npc[npc]) if npc in by_npc else None
-        skins = shared_skins(skins_by_npc[npc]) if npc in skins_by_npc else None
+        why_loot, why_skins = {}, {}
+        record = shared_mob(by_npc[npc], why_loot) if npc in by_npc else None
+        skins = shared_skins(skins_by_npc[npc], why_skins) if npc in skins_by_npc else None
+        if report is not None:
+            for kind, why, chosen in (("loot", why_loot, by_npc), ("skins", why_skins, skins_by_npc)):
+                if why:
+                    report[kind][npc] = {o: (reason, chosen[npc][o]) for o, reason in why.items()}
         if skins:
             record = record or skin_only_record(skins_by_npc[npc])
             record["skins"] = skins
@@ -912,6 +939,76 @@ def write_outputs(root, database, today=None):
     return changed
 
 
+def percent(share):
+    return "%.0f%%" % (100 * share)
+
+
+def install_label(origin, version):
+    """An install as the report names it: the start of its id and the share it came in, or the import."""
+    submitter = version.get("submitter", "")
+    if submitter.startswith("import:"):
+        name = submitter[len("import:"):]
+        return name if origin == name else "%s (%s)" % (origin[:16], name)
+    issue = version.get("issue")
+    return "%s (issue #%s)" % (origin[:8], issue) if issue else origin[:8]
+
+
+def why_text(reason):
+    if reason[0] == "empty":
+        _, share, others, kills = reason
+        return "%s of %.0f kills left loot, the others %s" % (percent(share), kills, percent(others))
+    _, key, share, middle, opened = reason
+    what = "money" if key == "money" else "item %s" % key
+    return "%s in %s of %.0f corpses, the others' median %s" % (what, percent(share), opened, percent(middle))
+
+
+def report_markdown(database, report, gone, imports):
+    """What the build decided, for the run summary on GitHub."""
+    mobs = database["mobs"]
+
+    def mob_label(npc):
+        name = (mobs.get(npc) or {}).get("name")
+        return "%s (%s)" % (name, npc) if name else npc
+
+    lines = ["## Build report", "",
+             "%d submissions, %d imports, %d mobs." % (database["submissions"], len(imports), len(mobs)), ""]
+    for kind, heading in (("loot", "Left out of a mob's loot"), ("skins", "Left out of a mob's skinning")):
+        rows = [(int(npc), npc, origin, reason, version)
+                for npc, outs in report.get(kind, {}).items() for origin, (reason, version) in outs.items()]
+        lines += ["### %s (%d)" % (heading, len(rows)), ""]
+        if not rows:
+            lines += ["None.", ""]
+            continue
+        lines += ["| Mob | Install | Why |", "|---|---|---|"]
+        for _, npc, origin, reason, version in sorted(rows, key=lambda row: (row[0], row[2])):
+            lines.append("| %s | %s | %s |" % (mob_label(npc), install_label(origin, version), why_text(reason)))
+        lines.append("")
+    unconfirmed = report.get("unconfirmed", {})
+    lines += ["### Installs cut as unconfirmed (%d)" % len(unconfirmed), ""]
+    if unconfirmed:
+        lines += ["- %s, first sent in issue #%s by %s" % (origin[:8], issue, submitter)
+                  for origin, (issue, submitter) in sorted(unconfirmed.items(), key=lambda kv: (kv[1], kv[0]))]
+    else:
+        lines.append("None.")
+    lines += ["", "### Submissions dropped because a newer one covers them (%d)" % len(gone), ""]
+    if gone:
+        lines += ["- issue #%d, part %d" % (old["issue"], old["index"])
+                  for old in sorted(gone, key=lambda old: (old["issue"], old["index"]))]
+    else:
+        lines.append("None.")
+    return "\n".join(lines) + "\n"
+
+
+def write_report(text, argv):
+    """Into the run summary on GitHub Actions, and to standard output with --report."""
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        with open(summary, "a", encoding="utf-8") as out:
+            out.write(text)
+    if "--report" in argv:
+        print(text)
+
+
 def main(argv):
     sys.stdout.reconfigure(encoding="utf-8")
     root = pathlib.Path(argv[argv.index("--root") + 1]) if "--root" in argv else ROOT
@@ -922,7 +1019,8 @@ def main(argv):
         submissions.remove(old)
     imports = load_imports(root)
     previous = load_shared(root)
-    database = build(submissions, imports, load_quest_items(root), resets, names_in(previous))
+    report = {}
+    database = build(submissions, imports, load_quest_items(root), resets, names_in(previous), report)
     lost = shrunk(previous, database) if previous and "--allow-shrink" not in argv else []
     if lost:
         for name, before, after in lost:
@@ -933,6 +1031,7 @@ def main(argv):
     for old in gone:
         (root / "data" / "submissions" / ("%d-%d.json" % (old["issue"], old["index"]))).unlink()
     changed = write_outputs(root, database)
+    write_report(report_markdown(database, report, gone, imports), argv)
     print("%d submissions, %d imports, %d mobs%s" % (database["submissions"], len(imports), len(database["mobs"]),
                                                      "" if changed else ", nothing changed"))
     left_out = foreign_names(submissions + imports)

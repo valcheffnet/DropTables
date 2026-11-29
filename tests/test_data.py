@@ -4,6 +4,7 @@ Requires: pip install lupa
 Run: python tests/test_data.py
 """
 import json
+import os
 import pathlib
 import sys
 import tempfile
@@ -346,6 +347,46 @@ def issues_and_game(root):
     dave.see(2, "D2", 5)
     net.run(10)
     expect("not again the same day", net.sent("Dave", "Q|", start), [])
+
+
+def build_report(root):
+    """The build says which installs it left out of which mob and why, which it cut as unconfirmed and which
+    submissions it dropped, in the run summary and with --report."""
+    honest = [submission(10 + i, origin(10 + i), {origin(10 + i): {8: mob({1: bucket(100, 90, 90, {100: 45})})}})
+              for i in range(3)]
+    liar = submission(20, origin(4), {origin(4): {8: mob({1: bucket(1000, 10, 10, {100: 5})})}})
+    item_liar = submission(21, origin(5), {origin(5): {8: mob({1: bucket(100, 90, 90, {101: 1})})}})
+    fakes = {origin(100 + i): {10 + i: mob({1: bucket(5, 5, 5)})} for i in range(52)}
+    spam = submission(40, origin(99), fakes, submitter="spammer")
+    report_data = {}
+    db = build_data.build(honest + [liar, item_liar, spam], report=report_data)
+    loot = report_data["loot"]["8"]
+    expect("both liars are in the report", sorted(loot), [origin(4), origin(5)])
+    expect("the empty-kill one with its share and the others'", loot[origin(4)][0][:3], ("empty", 0.01, 0.9))
+    expect("the item one with the item", loot[origin(5)][0][:2], ("item", "100"))
+    expect("the two cut installs", sorted(report_data["unconfirmed"]), [origin(150), origin(151)])
+    text = build_data.report_markdown(db, report_data, [honest[0]], [])
+    expect("the markdown names the mob, the install and the share",
+           ("| Wolf (8) | %s (issue #20) | 1%% of 300 kills left loot, the others 90%% |" % origin(4)[:8]) in text,
+           True)
+    expect("and the item", "item 100 in 0% of 90 corpses, the others' median 50%" in text, True)
+    expect("and the dropped submission", "- issue #10, part 1" in text, True)
+    empty = build_data.report_markdown(build_data.build(honest), {"loot": {}, "skins": {}}, [], [])
+    expect("an empty section says None", empty.count("None."), 4)
+
+    # main writes it into the run summary.
+    folder = root / "data" / "submissions"
+    folder.mkdir(parents=True)
+    for sub in honest + [liar]:
+        (folder / ("%d-1.json" % sub["issue"])).write_text(json.dumps(sub), encoding="utf-8")
+    summary = root / "summary.md"
+    os.environ["GITHUB_STEP_SUMMARY"] = str(summary)
+    try:
+        build_data.main(["--root", str(root)])
+    finally:
+        del os.environ["GITHUB_STEP_SUMMARY"]
+    written = summary.read_text(encoding="utf-8")
+    expect("the run summary gets the report", ("## Build report" in written, origin(4)[:8] in written), (True, True))
 
 
 def pruning(root):
@@ -752,6 +793,8 @@ def main():
         issue_list(pathlib.Path(folder))
     with tempfile.TemporaryDirectory() as folder:
         pruning(pathlib.Path(folder))
+    with tempfile.TemporaryDirectory() as folder:
+        build_report(pathlib.Path(folder))
     with tempfile.TemporaryDirectory() as folder:
         shrink_guard(pathlib.Path(folder))
     with tempfile.TemporaryDirectory() as folder:
