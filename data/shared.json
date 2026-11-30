@@ -1,6 +1,6 @@
 {
  "attribution": "Forever Drop Tables contributors, https://github.com/valcheffnet/DropTables",
- "built": 1796054447,
+ "built": 1796069025,
  "imports": [
   {
    "collectedUntil": "2026-10-21",
@@ -158155,28 +158155,35 @@
        "qty": 2
       },
       "4603": {
-       "drops": 1,
-       "qty": 3
+       "drops": 3,
+       "max": 2,
+       "min": 1,
+       "qty": 6
       },
       "7973": {
-       "drops": 4,
-       "qty": 4
+       "drops": 7,
+       "max": 1,
+       "min": 1,
+       "qty": 7
       }
      },
-     "kills": 17,
-     "lootable": 11,
+     "kills": 24,
+     "lootable": 18,
      "money": {
-      "copper": 2793,
-      "drops": 11
+      "copper": 4804,
+      "drops": 18,
+      "max": 372,
+      "min": 158
      },
-     "opened": 11
+     "opened": 18
     }
    },
    "from": {
+    "59775989198d2fba": 7,
     "eglink": 17
    },
    "maps": {
-    "1435": 17
+    "1435": 24
    },
    "maxLevel": 43,
    "minLevel": 42,
@@ -158190,7 +158197,13 @@
      "2191": 1,
      "2238": 1,
      "2239": 1,
-     "2325": 1
+     "2284": 2,
+     "2285": 1,
+     "2325": 1,
+     "2329": 1,
+     "2331": 1,
+     "2377": 1,
+     "2380": 1
     }
    }
   },
@@ -158199,12 +158212,16 @@
     "1": {
      "items": {
       "1645": {
-       "drops": 1,
-       "qty": 1
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
       },
       "17058": {
-       "drops": 3,
-       "qty": 3
+       "drops": 6,
+       "max": 1,
+       "min": 1,
+       "qty": 6
       },
       "4018": {
        "drops": 1,
@@ -158215,24 +158232,29 @@
        "qty": 3
       },
       "7973": {
-       "drops": 3,
-       "qty": 3
+       "drops": 6,
+       "max": 1,
+       "min": 1,
+       "qty": 6
       }
      },
-     "kills": 21,
-     "lootable": 12,
+     "kills": 28,
+     "lootable": 19,
      "money": {
-      "copper": 3334,
-      "drops": 12
+      "copper": 4746,
+      "drops": 19,
+      "max": 380,
+      "min": 64
      },
-     "opened": 12
+     "opened": 19
     }
    },
    "from": {
+    "59775989198d2fba": 7,
     "eglink": 21
    },
    "maps": {
-    "1435": 21
+    "1435": 28
    },
    "maxLevel": 44,
    "minLevel": 43,
@@ -158245,9 +158267,59 @@
      "2189": 2,
      "2237": 1,
      "2238": 2,
+     "2283": 1,
      "2286": 1,
      "2289": 1,
-     "2374": 1
+     "2329": 1,
+     "2331": 1,
+     "2332": 1,
+     "2374": 1,
+     "2376": 1,
+     "2377": 1,
+     "2379": 1
+    }
+   }
+  },
+  "752": {
+   "buckets": {
+    "1": {
+     "items": {
+      "17058": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "7973": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 446,
+      "drops": 1,
+      "max": 446,
+      "min": 446
+     },
+     "opened": 1
+    }
+   },
+   "from": {
+    "59775989198d2fba": 1
+   },
+   "maps": {
+    "1435": 1
+   },
+   "maxLevel": 45,
+   "minLevel": 44,
+   "name": "Marsh Oracle",
+   "spots": {
+    "1435": {
+     "2380": 1
     }
    }
   },
@@ -166933,7 +167005,37 @@
      "1021": 1
     }
    }
+  },
+  "9916": {
+   "buckets": {
+    "1": {
+     "items": {},
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 461,
+      "drops": 1,
+      "max": 461,
+      "min": 461
+     },
+     "opened": 1
+    }
+   },
+   "from": {
+    "59775989198d2fba": 1
+   },
+   "maps": {
+    "1435": 1
+   },
+   "maxLevel": 46,
+   "minLevel": 46,
+   "name": "Jarquia",
+   "spots": {
+    "1435": {
+     "2284": 1
+    }
+   }
   }
  },
- "submissions": 17
+ "submissions": 18
 }
