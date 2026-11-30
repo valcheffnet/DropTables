@@ -41,8 +41,8 @@
 -- skinning windows of creatures, without quest items, counted per install and turned into Drop Tables
 -- counts, with names, levels and places from the NPC sightings.
 
-DropTablesData.version = "2026.11.30.4"
-DropTablesData.built = 1796069025
+DropTablesData.version = "2026.11.30.5"
+DropTablesData.built = 1796076212
 
 local mobs = DropTablesData.mobs
 local function add(chunk)
@@ -2565,7 +2565,7 @@ add(function() return {
 [270807]={buckets={[1]={items={},kills=5,lootable=0,money={copper=0,drops=0},opened=0}},from={eglink=5},maps={[1425]=5},maxLevel=46,minLevel=45,name="Hexed Larva",spots={[1425]={[632]=2,[633]=3}}},
 [270892]={buckets={[1]={items={[4553]={drops=1,max=2,min=2,qty=2}},kills=1,lootable=1,money={copper=0,drops=0},opened=1}},from={["everloot-86f7f239"]=1},maps={[1437]=1},maxLevel=32,minLevel=32,name="Goaz Warder",spots={[1437]={[876]=1}}},
 [271080]={buckets={[1]={items={[779]={drops=2,max=1,min=1,qty=2},[805]={drops=1,max=1,min=1,qty=1},[5523]={drops=3,max=1,min=1,qty=3},[5572]={drops=1,max=1,min=1,qty=1},[6303]={drops=2,max=2,min=2,qty=5},[7350]={drops=1,qty=1}},kills=3,lootable=3,money={copper=0,drops=0},opened=3}},from={eglink=1,["everloot-9d1cf70d"]=2},maps={[1420]=3},maxLevel=10,minLevel=10,name="Blightsculler",spots={[1420]={[378]=2,[425]=1,[426]=1}}},
-[271334]={buckets={[1]={items={[3702]={drops=2,max=1,min=1,qty=2},[3730]={drops=3,max=1,min=1,qty=3}},kills=8,lootable=8,money={copper=0,drops=0},opened=8}},from={["everloot-84174d5f"]=1,["everloot-86f7f239"]=7},maps={[1437]=8},maxLevel=26,minLevel=25,name="Maddened Rotclaw",skins={from={["everloot-84174d5f"]=4,["everloot-86f7f239"]=4},items={[2319]={drops=6,max=1,min=1,qty=6},[4234]={drops=2,max=1,min=1,qty=2}},skinned=8},spots={[1437]={[1420]=1,[1463]=1,[1517]=1,[1570]=1}}},
+[271334]={buckets={[1]={items={[3702]={drops=2,max=1,min=1,qty=2},[3730]={drops=3,max=1,min=1,qty=3}},kills=9,lootable=9,money={copper=0,drops=0},opened=8}},from={["5f9efa2bbefb9bd8"]=1,["everloot-84174d5f"]=1,["everloot-86f7f239"]=7},maps={[1437]=9},maxLevel=26,minLevel=25,name="Maddened Rotclaw",skins={from={["everloot-84174d5f"]=4,["everloot-86f7f239"]=4},items={[2319]={drops=6,max=1,min=1,qty=6},[4234]={drops=2,max=1,min=1,qty=2}},skinned=8},spots={[1437]={[1420]=1,[1463]=1,[1517]=1,[1568]=1,[1570]=1}}},
 [271336]={buckets={[1]={items={},kills=2,lootable=2,money={copper=0,drops=0},opened=2}},from={["everloot-86f7f239"]=1,["everloot-bab301d5"]=1},maps={[1437]=2},maxLevel=30,minLevel=30,name="Carnage",spots={[1437]={[1714]=2}}},
 [271346]={buckets={[1]={items={[4306]={drops=1,max=1,min=1,qty=1}},kills=1,lootable=1,money={copper=113,drops=1,max=113,min=113},opened=1}},from={["everloot-bab301d5"]=1},maps={[1437]=1},maxLevel=30,minLevel=30,name="Dragonmaw Infiltrator",spots={[1437]={[1572]=1,[1621]=1}}},
 [271348]={buckets={[1]={items={[2592]={drops=1,max=1,min=1,qty=1}},kills=1,lootable=1,money={copper=70,drops=1,max=70,min=70},opened=1}},from={["everloot-bab301d5"]=1},maps={[1437]=1},maxLevel=30,minLevel=29,name="Dragonmaw Soulbinder"},
