@@ -2,11 +2,18 @@ name: Upload the data addon to CurseForge
 
 # Every morning after the refresh of the imports, Forever Drop Tables Data goes to CurseForge when its version changed
 # since the last upload (the tag data-<version> marks it), with a changelog of what changed. A day without a change
-# uploads nothing. Runs where the CurseForge projects are set up; a fork without them skips it.
+# uploads nothing, and so does a UTC day that already had an upload: GitHub can start the run hours late, and shares
+# that came in meanwhile wait for the next day. A run started by hand with force set uploads anyway. Runs where the
+# CurseForge projects are set up; a fork without them skips it.
 on:
   schedule:
     - cron: "0 5 * * *"
   workflow_dispatch:
+    inputs:
+      force:
+        description: Upload even if the data addon already went up today
+        type: boolean
+        default: false
 
 concurrency:
   group: shared-data
@@ -33,4 +40,5 @@ jobs:
           CF_ADDON_PROJECT: ${{ vars.CF_ADDON_PROJECT }}
           CF_DATA_PROJECT: ${{ vars.CF_DATA_PROJECT }}
           CF_DATA_SLUG: ${{ vars.CF_DATA_SLUG }}
-        run: python tools/curseforge_upload.py data
+          ONCE_A_DAY: ${{ !inputs.force && '--once-a-day' || '' }}
+        run: python tools/curseforge_upload.py data $ONCE_A_DAY

@@ -156,6 +156,28 @@ def runs(root):
     expect("the daily upload still takes new counts", cf.uploads[-1][1]["displayName"],
            "Forever Drop Tables Data 2026.11.30.2")
 
+    # A daily run GitHub starts late doesn't make a second upload on a day that had one; a forced run does.
+    expect("the upload tag is annotated", git("cat-file", "-t", "data-2026.11.30.2").strip(), "tag")
+    uploaded = curseforge_upload.utc_day(int(git("for-each-ref", "--format=%(creatordate:unix)",
+                                                 "refs/tags/data-2026.11.30.2")))
+    write("DropTables_Data/Data.lua", "-- data 5\n")
+    write("DropTables_Data/DropTables_Data.toc", "## Interface: 16001\n## Version: 2026.11.30.3\n## Notes: x\n\n"
+                                                  "Api.lua\nData.lua\n")
+    commit("shares after the upload")
+    count = len(cf.uploads)
+    curseforge_upload.main(["data", "--once-a-day"] + args, env=ENV, run=run, send=cf, today=uploaded)
+    expect("a second upload on the same day waits", len(cf.uploads), count)
+    curseforge_upload.main(["data", "--once-a-day"] + args, env=ENV, run=run, send=cf, today="2999-01-01")
+    expect("and goes up the next day", (len(cf.uploads), cf.uploads[-1][1]["displayName"]),
+           (count + 1, "Forever Drop Tables Data 2026.11.30.3"))
+    write("DropTables_Data/Data.lua", "-- data 6\n")
+    write("DropTables_Data/DropTables_Data.toc", "## Interface: 16001\n## Version: 2026.11.30.4\n## Notes: x\n\n"
+                                                  "Api.lua\nData.lua\n")
+    commit("forced")
+    curseforge_upload.main(["data"] + args, env=ENV, run=run, send=cf, today=uploaded)
+    expect("a forced run uploads on the same day", cf.uploads[-1][1]["displayName"],
+           "Forever Drop Tables Data 2026.11.30.4")
+
 
 def main():
     with tempfile.TemporaryDirectory() as folder:

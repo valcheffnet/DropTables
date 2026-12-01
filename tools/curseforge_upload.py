@@ -4,11 +4,13 @@ app matches every folder to one project.
     python tools/curseforge_upload.py addon --ref v0.7.0 [--release-type beta]
         Zips the DropTables folder of that tag and uploads it with its section of CHANGELOG.md, with the data project
         as a required dependency, so the app installs both.
-    python tools/curseforge_upload.py data [--ref HEAD] [--code-only]
+    python tools/curseforge_upload.py data [--ref HEAD] [--code-only] [--once-a-day]
         Zips DropTables_Data when its version differs from the last one uploaded, with a changelog of what changed
         since then, and marks the upload with the tag data-<version>. Without a change it uploads nothing. With
         --code-only, as on a release, new counts alone aren't enough: something else in the folder has to have changed
-        (Api.lua, the toc apart from its Version line), and the daily upload takes the counts.
+        (Api.lua, the toc apart from its Version line), and the daily upload takes the counts. With --once-a-day, as
+        on the daily upload, nothing goes up on a UTC day that already had an upload (the tag's date tells), so a run
+        GitHub starts hours late doesn't make players update twice in a day.
 
 Needs CF_API_TOKEN, CF_ADDON_PROJECT and CF_DATA_PROJECT (project ids) and CF_DATA_SLUG (the data project's slug, for
 the dependency) in the environment. The game version is the WoW Forever one whose API version matches the toc's
@@ -21,6 +23,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import time
 import urllib.error
 import urllib.request
 import uuid
@@ -58,6 +61,10 @@ def data_changelog(version, before, after, shares, refreshed):
     if refreshed:
         lines.append("- Refreshed counts from %s" % " and ".join(refreshed))
     return "\n".join(lines)
+
+
+def utc_day(timestamp):
+    return time.strftime("%Y-%m-%d", time.gmtime(timestamp))
 
 
 def code_changed(git, show, last, ref):
@@ -116,7 +123,7 @@ class CurseForge:
         return self.request("/api/projects/%s/upload-file" % project, body, content_type)["id"]
 
 
-def main(argv, env=None, run=subprocess.run, send=http):
+def main(argv, env=None, run=subprocess.run, send=http, today=None):
     sys.stdout.reconfigure(encoding="utf-8")
     env = os.environ if env is None else env
     mode = argv[0] if argv and argv[0] in ("addon", "data") else None
@@ -143,13 +150,18 @@ def main(argv, env=None, run=subprocess.run, send=http):
                                                "type": "requiredDependency"}]}}
         project, tag = env["CF_ADDON_PROJECT"], None
     else:
-        tags = [t for t in git("tag", "--list", "data-*", "--sort=-creatordate").split() if t]
+        tags = [t for t in git("tag", "--list", "data-*", "--sort=-v:refname").split() if t]
         last = tags[0] if tags else None
         if last == "data-" + version:
             print("Forever Drop Tables Data %s is already on CurseForge." % version)
             return 0
         if "--code-only" in argv and last and not code_changed(git, show, last, ref):
             print("Forever Drop Tables Data %s has only new counts, which go up with the daily upload." % version)
+            return 0
+        today = today or utc_day(time.time())
+        if "--once-a-day" in argv and last and utc_day(int(git("for-each-ref", "--format=%(creatordate:unix)",
+                                                               "refs/tags/" + last))) == today:
+            print("Forever Drop Tables Data %s waits for tomorrow: %s already went up today." % (version, last[5:]))
             return 0
         before = json.loads(show("data/shared.json", last)) if last else None
         # Submissions that came in since; an older one a player's new export replaced only goes away.
@@ -171,7 +183,9 @@ def main(argv, env=None, run=subprocess.run, send=http):
         file_id = cf.upload(project, metadata, "%s-%s.zip" % (folder, version), archive.read_bytes())
     print("Uploaded %s to CurseForge as file %s (%s)." % (title, file_id, release_type))
     if tag:
-        git("tag", tag, ref)
+        # Annotated, so the tag carries the time of the upload for --once-a-day.
+        git("-c", "user.name=github-actions[bot]", "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com",
+            "tag", "-a", tag, "-m", title, ref)
         git("push", "origin", tag)
     return 0
 
