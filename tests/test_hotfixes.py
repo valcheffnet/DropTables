@@ -5,6 +5,7 @@ Requires: pip install lupa
 Run: python tests/test_hotfixes.py
 """
 import json
+import os
 import pathlib
 import sys
 from datetime import date
@@ -110,7 +111,6 @@ def running():
     def fetch(url):
         return FEED if url == watch_hotfixes.FEED else LATER
 
-    import os
     os.environ["GITHUB_REPOSITORY"] = "owner/repo"
     watch_hotfixes.main(["--since", "2026-11-20"], fetch=fetch, run=run)
     expect("the grown day gets its body, a comment and a reopen",
