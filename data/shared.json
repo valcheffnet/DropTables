@@ -1,6 +1,6 @@
 {
  "attribution": "Forever Drop Tables contributors, https://github.com/valcheffnet/DropTables",
- "built": 1796110697,
+ "built": 1796121542,
  "imports": [
   {
    "collectedUntil": "2026-10-21",
@@ -56957,20 +56957,26 @@
        "qty": 3
       },
       "1081": {
-       "drops": 3,
+       "drops": 4,
        "max": 1,
        "min": 1,
-       "qty": 3
+       "qty": 4
       },
       "2251": {
-       "drops": 8,
+       "drops": 9,
        "max": 1,
        "min": 1,
-       "qty": 8
+       "qty": 9
       },
       "3182": {
        "drops": 2,
        "qty": 2
+      },
+      "4585": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
       },
       "5637": {
        "drops": 1,
@@ -56979,29 +56985,30 @@
        "qty": 1
       },
       "878": {
-       "drops": 4,
+       "drops": 5,
        "max": 1,
        "min": 1,
-       "qty": 4
+       "qty": 5
       }
      },
-     "kills": 13,
-     "lootable": 11,
+     "kills": 14,
+     "lootable": 12,
      "money": {
       "copper": 0,
       "drops": 0
      },
-     "opened": 10
+     "opened": 11
     }
    },
    "from": {
+    "96ec1fb866252146": 1,
     "eglink": 9,
     "everloot-bab301d5": 1,
     "everloot-c8ee0b15": 1,
     "everloot-cde2ce19": 1
    },
    "maps": {
-    "1417": 12
+    "1417": 13
    },
    "maxLevel": 33,
    "minLevel": 32,
@@ -57016,6 +57023,7 @@
      "1229": 1,
      "1267": 1,
      "1268": 1,
+     "1275": 1,
      "1316": 1,
      "1317": 1,
      "1366": 1,
@@ -59276,25 +59284,38 @@
   "2578": {
    "buckets": {
     "1": {
-     "items": {},
-     "kills": 1,
-     "lootable": 1,
+     "items": {
+      "11416": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 2,
+     "lootable": 2,
      "money": {
       "copper": 0,
       "drops": 0
      },
-     "opened": 1
+     "opened": 2
     }
    },
    "from": {
+    "96ec1fb866252146": 1,
     "everloot-c8ee0b15": 1
    },
    "maps": {
-    "1417": 1
+    "1417": 2
    },
    "maxLevel": 32,
    "minLevel": 31,
-   "name": "Young Mesa Buzzard"
+   "name": "Young Mesa Buzzard",
+   "spots": {
+    "1417": {
+     "1273": 1
+    }
+   }
   },
   "257861": {
    "buckets": {
@@ -75029,16 +75050,16 @@
        "qty": 1
       },
       "4480": {
-       "drops": 6,
+       "drops": 18,
        "max": 1,
        "min": 1,
-       "qty": 6
+       "qty": 18
       },
       "7069": {
-       "drops": 4,
+       "drops": 7,
        "max": 1,
        "min": 1,
-       "qty": 4
+       "qty": 7
       },
       "7465": {
        "drops": 1,
@@ -75047,21 +75068,22 @@
        "qty": 1
       }
      },
-     "kills": 57,
-     "lootable": 57,
+     "kills": 150,
+     "lootable": 75,
      "money": {
       "copper": 0,
       "drops": 0
      },
-     "opened": 57
+     "opened": 70
     }
    },
    "from": {
+    "96ec1fb866252146": 29,
     "eglink": 1,
     "everloot-342b2112": 56
    },
    "maps": {
-    "1417": 57
+    "1417": 86
    },
    "maxLevel": 39,
    "minLevel": 38,
@@ -75069,11 +75091,12 @@
    "spots": {
     "1417": {
      "1273": 8,
-     "1274": 4,
-     "1275": 4,
+     "1274": 6,
+     "1275": 15,
+     "1276": 4,
      "1277": 4,
-     "1324": 4,
-     "1325": 7,
+     "1324": 11,
+     "1325": 12,
      "1326": 21,
      "1375": 4,
      "1376": 4
@@ -167467,5 +167490,5 @@
    }
   }
  },
- "submissions": 20
+ "submissions": 21
 }
