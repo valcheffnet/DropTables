@@ -1,6 +1,6 @@
 {
  "attribution": "Forever Drop Tables contributors, https://github.com/valcheffnet/DropTables",
- "built": 1796168721,
+ "built": 1796173647,
  "imports": [
   {
    "collectedUntil": "2026-10-21",
@@ -5372,6 +5372,75 @@
     "1434": {
      "554": 2,
      "604": 1
+    }
+   }
+  },
+  "10659": {
+   "buckets": {
+    "2": {
+     "items": {},
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 0
+    }
+   },
+   "from": {
+    "54335f7186dd3d07": {
+     "2": 1
+    }
+   },
+   "maps": {
+    "1452": 2
+   },
+   "maxLevel": 55,
+   "minLevel": 54,
+   "name": "Cobalt Whelp",
+   "spots": {
+    "1452": {
+     "1425": 2
+    }
+   }
+  },
+  "10660": {
+   "buckets": {
+    "2": {
+     "items": {
+      "4460": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 211,
+      "drops": 1,
+      "max": 211,
+      "min": 211
+     },
+     "opened": 1
+    }
+   },
+   "from": {
+    "54335f7186dd3d07": {
+     "2": 1
+    }
+   },
+   "maps": {
+    "1452": 1
+   },
+   "maxLevel": 56,
+   "minLevel": 55,
+   "name": "Cobalt Broodling",
+   "spots": {
+    "1452": {
+     "1425": 1
     }
    }
   },
@@ -19810,7 +19879,7 @@
    "buckets": {
     "1": {
      "items": {},
-     "kills": 12,
+     "kills": 185,
      "lootable": 0,
      "money": {
       "copper": 0,
@@ -19821,6 +19890,7 @@
    },
    "from": {
     "4db1305ed50a6d8a": 1,
+    "65d81daa4c683c4f": 173,
     "eglink": 11
    },
    "maps": {
@@ -19832,6 +19902,7 @@
     "1435": 1,
     "1440": 1,
     "1443": 1,
+    "1447": 173,
     "1448": 1
    },
    "maxLevel": 54,
@@ -21336,6 +21407,36 @@
    "spots": {
     "1452": {
      "772": 1
+    }
+   }
+  },
+  "14522": {
+   "buckets": {
+    "3": {
+     "items": {},
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 0
+    }
+   },
+   "from": {
+    "54335f7186dd3d07": {
+     "3": 1
+    }
+   },
+   "maps": {
+    "1448": 1
+   },
+   "maxLevel": 54,
+   "minLevel": 54,
+   "name": "Ur'dan",
+   "spots": {
+    "1448": {
+     "922": 1
     }
    }
   },
@@ -163373,6 +163474,36 @@
     }
    }
   },
+  "7112": {
+   "buckets": {
+    "1": {
+     "items": {},
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 347,
+      "drops": 1,
+      "max": 347,
+      "min": 347
+     },
+     "opened": 1
+    }
+   },
+   "from": {
+    "54335f7186dd3d07": 1
+   },
+   "maps": {
+    "1448": 1
+   },
+   "maxLevel": 52,
+   "minLevel": 51,
+   "name": "Jaedenar Cultist",
+   "spots": {
+    "1448": {
+     "880": 1
+    }
+   }
+  },
   "7113": {
    "buckets": {
     "1": {
@@ -163406,6 +163537,93 @@
      "880": 1,
      "930": 3,
      "979": 1
+    }
+   }
+  },
+  "7114": {
+   "buckets": {
+    "1": {
+     "items": {},
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 143,
+      "drops": 1,
+      "max": 143,
+      "min": 143
+     },
+     "opened": 1
+    },
+    "4": {
+     "items": {},
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 0
+    }
+   },
+   "from": {
+    "54335f7186dd3d07": {
+     "1": 1,
+     "4": 1
+    }
+   },
+   "maps": {
+    "1448": 7
+   },
+   "maxLevel": 53,
+   "minLevel": 52,
+   "name": "Jaedenar Enforcer",
+   "spots": {
+    "1448": {
+     "923": 2,
+     "926": 1,
+     "973": 2,
+     "974": 2
+    }
+   }
+  },
+  "7118": {
+   "buckets": {
+    "2": {
+     "items": {
+      "14047": {
+       "drops": 1,
+       "max": 2,
+       "min": 2,
+       "qty": 2
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 285,
+      "drops": 1,
+      "max": 285,
+      "min": 285
+     },
+     "opened": 1
+    }
+   },
+   "from": {
+    "54335f7186dd3d07": {
+     "2": 1
+    }
+   },
+   "maps": {
+    "1448": 6
+   },
+   "maxLevel": 54,
+   "minLevel": 53,
+   "name": "Jaedenar Darkweaver",
+   "spots": {
+    "1448": {
+     "923": 1,
+     "973": 4,
+     "974": 1
     }
    }
   },
@@ -163542,20 +163760,101 @@
       "drops": 0
      },
      "opened": 0
+    },
+    "3": {
+     "items": {
+      "13818": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "14047": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 5,
+     "lootable": 5,
+     "money": {
+      "copper": 1193,
+      "drops": 4,
+      "max": 376,
+      "min": 233
+     },
+     "opened": 4
+    },
+    "4": {
+     "items": {
+      "14047": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 2,
+     "lootable": 2,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
     }
    },
    "from": {
+    "54335f7186dd3d07": {
+     "3": 5,
+     "4": 2
+    },
     "eglink": 1
    },
    "maps": {
-    "1448": 1
+    "1448": 11
    },
    "maxLevel": 54,
-   "minLevel": 54,
+   "minLevel": 53,
    "name": "Jaedenar Warlock",
    "spots": {
     "1448": {
-     "927": 1
+     "923": 4,
+     "927": 1,
+     "973": 4,
+     "974": 2
+    }
+   }
+  },
+  "7126": {
+   "buckets": {
+    "4": {
+     "items": {},
+     "kills": 1,
+     "lootable": 0,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 0
+    }
+   },
+   "from": {
+    "54335f7186dd3d07": {
+     "4": 1
+    }
+   },
+   "maps": {
+    "1448": 5
+   },
+   "maxLevel": 53,
+   "minLevel": 52,
+   "name": "Jaedenar Hunter",
+   "spots": {
+    "1448": {
+     "972": 1,
+     "973": 1,
+     "974": 3
     }
    }
   },
@@ -167168,6 +167467,29 @@
      "1217": 2
     }
    }
+  },
+  "7445": {
+   "buckets": {
+    "1": {
+     "items": {},
+     "kills": 14,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 0
+    }
+   },
+   "from": {
+    "65d81daa4c683c4f": 14
+   },
+   "maps": {
+    "1452": 14
+   },
+   "maxLevel": 58,
+   "minLevel": 57,
+   "name": "Elder Shardtooth"
   },
   "745": {
    "buckets": {
@@ -175004,8 +175326,10 @@
     "1": {
      "items": {
       "11408": {
-       "drops": 3,
-       "qty": 3
+       "drops": 4,
+       "max": 1,
+       "min": 1,
+       "qty": 4
       },
       "11409": {
        "drops": 4,
@@ -175016,24 +175340,27 @@
        "qty": 2
       },
       "11411": {
-       "drops": 1,
-       "qty": 1
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
       }
      },
-     "kills": 14,
-     "lootable": 14,
+     "kills": 16,
+     "lootable": 16,
      "money": {
       "copper": 0,
       "drops": 0
      },
-     "opened": 10
+     "opened": 12
     }
    },
    "from": {
+    "54335f7186dd3d07": 2,
     "eglink": 14
    },
    "maps": {
-    "1448": 14
+    "1448": 16
    },
    "maxLevel": 50,
    "minLevel": 49,
@@ -175047,7 +175374,8 @@
      "925": 1,
      "965": 1,
      "972": 1,
-     "973": 2
+     "973": 2,
+     "976": 2
     }
    }
   },
@@ -175110,8 +175438,10 @@
     "1": {
      "items": {
       "12203": {
-       "drops": 3,
-       "qty": 3
+       "drops": 4,
+       "max": 1,
+       "min": 1,
+       "qty": 4
       },
       "12208": {
        "drops": 3,
@@ -175128,21 +175458,22 @@
        "qty": 1
       }
      },
-     "kills": 8,
-     "lootable": 8,
+     "kills": 9,
+     "lootable": 9,
      "money": {
       "copper": 0,
       "drops": 0
      },
-     "opened": 8
+     "opened": 9
     }
    },
    "from": {
+    "54335f7186dd3d07": 1,
     "eglink": 7,
     "everloot-af45b065": 1
    },
    "maps": {
-    "1448": 7
+    "1448": 8
    },
    "maxLevel": 50,
    "minLevel": 49,
@@ -175153,7 +175484,8 @@
      "1078": 1,
      "1079": 1,
      "1135": 1,
-     "1207": 1
+     "1207": 1,
+     "977": 1
     }
    }
   },
@@ -178973,6 +179305,127 @@
    },
    "maps": {}
   },
+  "9516": {
+   "buckets": {
+    "3": {
+     "items": {
+      "12662": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 2418,
+      "drops": 1,
+      "max": 2418,
+      "min": 2418
+     },
+     "opened": 1
+    }
+   },
+   "from": {
+    "54335f7186dd3d07": {
+     "3": 1
+    }
+   },
+   "maps": {
+    "1448": 1
+   },
+   "maxLevel": 59,
+   "minLevel": 59,
+   "name": "Lord Banehollow",
+   "spots": {
+    "1448": {
+     "872": 1
+    }
+   }
+  },
+  "9517": {
+   "buckets": {
+    "3": {
+     "items": {
+      "14047": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "8952": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
+    }
+   },
+   "from": {
+    "54335f7186dd3d07": {
+     "3": 1
+    }
+   },
+   "maps": {
+    "1448": 1
+   },
+   "maxLevel": 57,
+   "minLevel": 57,
+   "name": "Shadow Lord Fel'dan",
+   "spots": {
+    "1448": {
+     "973": 1
+    }
+   }
+  },
+  "9518": {
+   "buckets": {
+    "4": {
+     "items": {
+      "12662": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 577,
+      "drops": 1,
+      "max": 577,
+      "min": 577
+     },
+     "opened": 1
+    }
+   },
+   "from": {
+    "54335f7186dd3d07": {
+     "4": 1
+    }
+   },
+   "maps": {
+    "1448": 1
+   },
+   "maxLevel": 56,
+   "minLevel": 56,
+   "name": "Rakaiah",
+   "spots": {
+    "1448": {
+     "974": 1
+    }
+   }
+  },
   "9523": {
    "buckets": {
     "1": {
@@ -179852,6 +180305,58 @@
    },
    "maps": {}
   },
+  "9862": {
+   "buckets": {
+    "3": {
+     "items": {
+      "14047": {
+       "drops": 1,
+       "max": 2,
+       "min": 2,
+       "qty": 2
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 657,
+      "drops": 1,
+      "max": 657,
+      "min": 657
+     },
+     "opened": 1
+    },
+    "4": {
+     "items": {},
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 0
+    }
+   },
+   "from": {
+    "54335f7186dd3d07": {
+     "3": 1,
+     "4": 1
+    }
+   },
+   "maps": {
+    "1448": 4
+   },
+   "maxLevel": 55,
+   "minLevel": 55,
+   "name": "Jaedenar Legionnaire",
+   "spots": {
+    "1448": {
+     "922": 1,
+     "923": 2,
+     "974": 1
+    }
+   }
+  },
   "9878": {
    "buckets": {
     "1": {
@@ -180000,5 +180505,5 @@
    "maps": {}
   }
  },
- "submissions": 28
+ "submissions": 29
 }
