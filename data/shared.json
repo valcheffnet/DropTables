@@ -1,6 +1,6 @@
 {
  "attribution": "Forever Drop Tables contributors, https://github.com/valcheffnet/DropTables",
- "built": 1796262009,
+ "built": 1796271917,
  "imports": [
   {
    "collectedUntil": "2026-10-21",
@@ -32,6 +32,34 @@
  ],
  "license": "CC-BY-SA-4.0",
  "mobs": {
+  "10040": {
+   "buckets": {
+    "1": {
+     "items": {},
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 0
+    }
+   },
+   "from": {
+    "4a61332736d33aae": 1
+   },
+   "maps": {
+    "1449": 1
+   },
+   "maxLevel": 54,
+   "minLevel": 54,
+   "name": "Gorishi Hive Guard",
+   "spots": {
+    "1449": {
+     "1090": 1
+    }
+   }
+  },
   "10043": {
    "buckets": {
     "5": {
@@ -2154,8 +2182,8 @@
        "qty": 1
       }
      },
-     "kills": 1,
-     "lootable": 1,
+     "kills": 2,
+     "lootable": 2,
      "money": {
       "copper": 16,
       "drops": 1,
@@ -2163,17 +2191,46 @@
       "min": 16
      },
      "opened": 1
+    },
+    "4": {
+     "items": {
+      "1742": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 3,
+     "lootable": 3,
+     "money": {
+      "copper": 35,
+      "drops": 2,
+      "max": 18,
+      "min": 17
+     },
+     "opened": 2
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "4": 3
+    },
     "everloot-33b01e3c": 1
    },
    "maps": {
-    "1437": 1
+    "1437": 4
    },
    "maxLevel": 21,
    "minLevel": 20,
-   "name": "Black Slime"
+   "name": "Black Slime",
+   "spots": {
+    "1437": {
+     "1380": 1,
+     "1381": 1,
+     "1429": 1
+    }
+   }
   },
   "1031": {
    "buckets": {
@@ -8075,15 +8132,47 @@
       "drops": 0
      },
      "opened": 6
+    },
+    "4": {
+     "items": {
+      "1081": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "2251": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "4428": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 3,
+     "lootable": 3,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 3
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "4": 3
+    },
     "everloot-84174d5f": 1,
     "everloot-86f7f239": 4,
     "everloot-bab301d5": 1
    },
    "maps": {
-    "1437": 6
+    "1437": 9
    },
    "maxLevel": 22,
    "minLevel": 21,
@@ -8091,6 +8180,8 @@
    "spots": {
     "1437": {
      "1331": 1,
+     "1332": 1,
+     "1381": 2,
      "1429": 1,
      "1430": 1
     }
@@ -18306,13 +18397,15 @@
    "buckets": {
     "1": {
      "items": {},
-     "kills": 1,
-     "lootable": 1,
+     "kills": 2,
+     "lootable": 2,
      "money": {
-      "copper": 275,
-      "drops": 1
+      "copper": 867,
+      "drops": 2,
+      "max": 592,
+      "min": 592
      },
-     "opened": 1
+     "opened": 2
     },
     "2": {
      "items": {},
@@ -18329,17 +18422,18 @@
     "48fe5d25ae30950c": {
      "2": 1
     },
+    "4a61332736d33aae": 1,
     "eglink": 1
    },
    "maps": {
-    "1446": 2
+    "1446": 3
    },
    "maxLevel": 49,
    "minLevel": 49,
    "name": "Gor'marok the Ravager",
    "spots": {
     "1446": {
-     "1028": 4
+     "1028": 5
     }
    }
   },
@@ -34542,7 +34636,43 @@
    "buckets": {
     "1": {
      "items": {
+      "10306": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
       "12682": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "13446": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "13819": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "14047": {
+       "drops": 21,
+       "max": 2,
+       "min": 1,
+       "qty": 31
+      },
+      "248699": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "7972": {
        "drops": 1,
        "max": 1,
        "min": 1,
@@ -34553,24 +34683,61 @@
        "max": 1,
        "min": 1,
        "qty": 1
+      },
+      "8766": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "8948": {
+       "drops": 4,
+       "max": 1,
+       "min": 1,
+       "qty": 4
+      },
+      "9296": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
       }
      },
-     "kills": 5,
-     "lootable": 5,
+     "kills": 63,
+     "lootable": 63,
      "money": {
-      "copper": 1367,
-      "drops": 4,
-      "max": 527,
-      "min": 174
+      "copper": 22592,
+      "drops": 62,
+      "max": 632,
+      "min": 137
      },
-     "opened": 5
+     "opened": 63
     }
    },
    "from": {
+    "4a61332736d33aae": 58,
     "everloot-cde2ce19": 5
    },
-   "maps": {},
-   "name": "Skeletal Flayer"
+   "maps": {
+    "1422": 58
+   },
+   "maxLevel": 51,
+   "minLevel": 50,
+   "name": "Skeletal Flayer",
+   "spots": {
+    "1422": {
+     "1191": 1,
+     "1237": 3,
+     "1238": 13,
+     "1239": 2,
+     "1240": 4,
+     "1241": 2,
+     "1287": 11,
+     "1288": 17,
+     "1289": 2,
+     "1290": 3
+    }
+   }
   },
   "1784": {
    "buckets": {
@@ -34600,26 +34767,207 @@
    "maps": {},
    "name": "Skeletal Sorcerer"
   },
-  "1791": {
+  "1787": {
    "buckets": {
     "1": {
-     "items": {},
+     "items": {
+      "14047": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "281015": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "8948": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
      "kills": 2,
      "lootable": 2,
      "money": {
-      "copper": 819,
+      "copper": 976,
       "drops": 2,
-      "max": 476,
-      "min": 343
+      "max": 500,
+      "min": 476
      },
      "opened": 2
     }
    },
    "from": {
+    "4a61332736d33aae": 2
+   },
+   "maps": {
+    "1422": 2
+   },
+   "maxLevel": 55,
+   "minLevel": 54,
+   "name": "Skeletal Executioner",
+   "spots": {
+    "1422": {
+     "1235": 2
+    }
+   }
+  },
+  "1789": {
+   "buckets": {
+    "1": {
+     "items": {
+      "14047": {
+       "drops": 1,
+       "max": 2,
+       "min": 2,
+       "qty": 2
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 535,
+      "drops": 1,
+      "max": 535,
+      "min": 535
+     },
+     "opened": 1
+    }
+   },
+   "from": {
+    "4a61332736d33aae": 1
+   },
+   "maps": {
+    "1422": 1
+   },
+   "maxLevel": 56,
+   "minLevel": 56,
+   "name": "Skeletal Acolyte",
+   "spots": {
+    "1422": {
+     "1235": 1
+    }
+   }
+  },
+  "1791": {
+   "buckets": {
+    "1": {
+     "items": {
+      "14047": {
+       "drops": 7,
+       "max": 2,
+       "min": 1,
+       "qty": 13
+      },
+      "15263": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "4425": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "6530": {
+       "drops": 4,
+       "max": 1,
+       "min": 1,
+       "qty": 4
+      },
+      "7972": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "8766": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "8948": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
+      },
+      "9296": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 27,
+     "lootable": 27,
+     "money": {
+      "copper": 9686,
+      "drops": 27,
+      "max": 616,
+      "min": 105
+     },
+     "opened": 27
+    }
+   },
+   "from": {
+    "4a61332736d33aae": 25,
     "everloot-cde2ce19": 2
    },
-   "maps": {},
-   "name": "Slavering Ghoul"
+   "maps": {
+    "1422": 25
+   },
+   "maxLevel": 52,
+   "minLevel": 50,
+   "name": "Slavering Ghoul",
+   "spots": {
+    "1422": {
+     "1238": 5,
+     "1239": 3,
+     "1240": 3,
+     "1287": 5,
+     "1288": 5,
+     "1289": 2,
+     "1290": 2
+    }
+   }
+  },
+  "1795": {
+   "buckets": {
+    "1": {
+     "items": {},
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 223,
+      "drops": 1,
+      "max": 223,
+      "min": 223
+     },
+     "opened": 1
+    }
+   },
+   "from": {
+    "4a61332736d33aae": 1
+   },
+   "maps": {
+    "1422": 1
+   },
+   "maxLevel": 56,
+   "minLevel": 56,
+   "name": "Searing Ghoul",
+   "spots": {
+    "1422": {
+     "1186": 1
+    }
+   }
   },
   "1797": {
    "buckets": {
@@ -41847,6 +42195,34 @@
    "spots": {
     "1437": {
      "973": 2
+    }
+   }
+  },
+  "2110": {
+   "buckets": {
+    "1": {
+     "items": {},
+     "kills": 1,
+     "lootable": 0,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 0
+    }
+   },
+   "from": {
+    "4a61332736d33aae": 1
+   },
+   "maps": {
+    "1422": 1
+   },
+   "maxLevel": 1,
+   "minLevel": 1,
+   "name": "Black Rat",
+   "spots": {
+    "1422": {
+     "1287": 1
     }
    }
   },
@@ -55119,12 +55495,44 @@
       "drops": 0
      },
      "opened": 1
+    },
+    "4": {
+     "items": {
+      "3167": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "3931": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "818": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 3,
+     "lootable": 3,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 3
     }
    },
    "from": {
     "2750ad299c178787": {
      "1": 1,
      "3": 1
+    },
+    "4a61332736d33aae": {
+     "4": 3
     },
     "everloot-0512e71f": 3,
     "everloot-4518d2cc": 4,
@@ -55433,9 +55841,49 @@
       "min": 8
      },
      "opened": 53
+    },
+    "4": {
+     "items": {
+      "1210": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "2592": {
+       "drops": 1,
+       "max": 2,
+       "min": 2,
+       "qty": 2
+      },
+      "2777": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "286981": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 5,
+     "lootable": 5,
+     "money": {
+      "copper": 133,
+      "drops": 4,
+      "max": 64,
+      "min": 17
+     },
+     "opened": 5
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "4": 5
+    },
     "everloot-0512e71f": 2,
     "everloot-4518d2cc": 9,
     "everloot-c8df3474": 16,
@@ -55470,10 +55918,30 @@
       "drops": 0
      },
      "opened": 1
+    },
+    "4": {
+     "items": {
+      "3167": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
     }
    },
    "from": {
-    "2750ad299c178787": 1
+    "2750ad299c178787": 1,
+    "4a61332736d33aae": {
+     "4": 1
+    }
    },
    "maps": {}
   },
@@ -55501,9 +55969,35 @@
       "drops": 0
      },
      "opened": 3
+    },
+    "4": {
+     "items": {
+      "248703": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "275895": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 2,
+     "lootable": 2,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 2
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "4": 2
+    },
     "everloot-c8df3474": 1,
     "everloot-f8c829b9": 2
    },
@@ -55710,9 +56204,49 @@
       "min": 11
      },
      "opened": 45
+    },
+    "4": {
+     "items": {
+      "1210": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "1789": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "248702": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "2777": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 4,
+     "lootable": 4,
+     "money": {
+      "copper": 190,
+      "drops": 3,
+      "max": 69,
+      "min": 57
+     },
+     "opened": 4
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "4": 4
+    },
     "everloot-0512e71f": 2,
     "everloot-4518d2cc": 6,
     "everloot-c8df3474": 5,
@@ -55750,9 +56284,31 @@
       "min": 12
      },
      "opened": 6
+    },
+    "4": {
+     "items": {
+      "14167": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 2,
+     "lootable": 2,
+     "money": {
+      "copper": 32,
+      "drops": 1,
+      "max": 32,
+      "min": 32
+     },
+     "opened": 2
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "4": 2
+    },
     "everloot-c8df3474": 1,
     "everloot-c8ee0b15": 2,
     "everloot-f8c829b9": 1,
@@ -56028,12 +56584,32 @@
       "drops": 0
      },
      "opened": 3
+    },
+    "4": {
+     "items": {
+      "3167": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
     }
    },
    "from": {
     "2750ad299c178787": {
      "1": 6,
      "3": 3
+    },
+    "4a61332736d33aae": {
+     "4": 1
     },
     "blackthornes-mit": 9,
     "everloot-0512e71f": 1,
@@ -56264,9 +56840,49 @@
       "min": 10
      },
      "opened": 57
+    },
+    "4": {
+     "items": {
+      "1503": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "2589": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "286979": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "6542": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 7,
+     "lootable": 7,
+     "money": {
+      "copper": 173,
+      "drops": 5,
+      "max": 60,
+      "min": 13
+     },
+     "opened": 7
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "4": 7
+    },
     "everloot-0512e71f": 5,
     "everloot-4518d2cc": 13,
     "everloot-c8df3474": 7,
@@ -56388,9 +57004,43 @@
       "min": 14
      },
      "opened": 37
+    },
+    "4": {
+     "items": {
+      "1210": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "4701": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "6378": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 4,
+     "lootable": 4,
+     "money": {
+      "copper": 104,
+      "drops": 2,
+      "max": 58,
+      "min": 46
+     },
+     "opened": 4
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "4": 4
+    },
     "everloot-0512e71f": 5,
     "everloot-4518d2cc": 3,
     "everloot-c8df3474": 6,
@@ -56463,9 +57113,31 @@
       "min": 12
      },
      "opened": 12
+    },
+    "4": {
+     "items": {
+      "4571": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 54,
+      "drops": 1,
+      "max": 54,
+      "min": 54
+     },
+     "opened": 1
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "4": 1
+    },
     "everloot-0512e71f": 1,
     "everloot-4518d2cc": 1,
     "everloot-c8ee0b15": 1,
@@ -56498,9 +57170,29 @@
       "drops": 0
      },
      "opened": 3
+    },
+    "4": {
+     "items": {
+      "271207": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "4": 1
+    },
     "everloot-0512e71f": 1,
     "everloot-c8df3474": 1,
     "everloot-f8c829b9": 1
@@ -56564,9 +57256,29 @@
       "drops": 0
      },
      "opened": 1
+    },
+    "4": {
+     "items": {
+      "6336": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "4": 1
+    },
     "everloot-f8c829b9": 1
    },
    "maps": {},
@@ -56592,9 +57304,24 @@
       "min": 16
      },
      "opened": 3
+    },
+    "4": {
+     "items": {},
+     "kills": 2,
+     "lootable": 2,
+     "money": {
+      "copper": 89,
+      "drops": 2,
+      "max": 54,
+      "min": 35
+     },
+     "opened": 2
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "4": 2
+    },
     "everloot-c8df3474": 1,
     "everloot-c8ee0b15": 1,
     "everloot-f8c829b9": 1
@@ -56634,9 +57361,31 @@
       "min": 23
      },
      "opened": 8
+    },
+    "4": {
+     "items": {
+      "2592": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 55,
+      "drops": 1,
+      "max": 55,
+      "min": 55
+     },
+     "opened": 1
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "4": 1
+    },
     "everloot-c8ee0b15": 1,
     "everloot-f139eb59": 2,
     "everloot-f8c829b9": 5
@@ -56680,9 +57429,29 @@
       "drops": 0
      },
      "opened": 12
+    },
+    "4": {
+     "items": {
+      "271215": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "4": 1
+    },
     "everloot-0512e71f": 1,
     "everloot-4518d2cc": 1,
     "everloot-c8df3474": 1,
@@ -56729,9 +57498,29 @@
       "drops": 0
      },
      "opened": 8
+    },
+    "4": {
+     "items": {
+      "271205": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "4": 1
+    },
     "everloot-0512e71f": 1,
     "everloot-4518d2cc": 1,
     "everloot-c8df3474": 1,
@@ -56769,9 +57558,24 @@
       "min": 84
      },
      "opened": 3
+    },
+    "4": {
+     "items": {},
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 66,
+      "drops": 1,
+      "max": 66,
+      "min": 66
+     },
+     "opened": 1
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "4": 1
+    },
     "everloot-4518d2cc": 1,
     "everloot-c8ee0b15": 1,
     "everloot-f8c829b9": 1
@@ -56815,10 +57619,30 @@
       "drops": 0
      },
      "opened": 11
+    },
+    "4": {
+     "items": {
+      "3167": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
     }
    },
    "from": {
     "2750ad299c178787": 2,
+    "4a61332736d33aae": {
+     "4": 1
+    },
     "blackthornes-mit": 3,
     "everloot-c8df3474": 2,
     "everloot-f8c829b9": 3,
@@ -63024,9 +63848,49 @@
       "min": 14
      },
      "opened": 7
+    },
+    "4": {
+     "items": {
+      "3036": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "3652": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "4605": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "6537": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 3,
+     "lootable": 3,
+     "money": {
+      "copper": 93,
+      "drops": 2,
+      "max": 51,
+      "min": 42
+     },
+     "opened": 3
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "4": 3
+    },
     "everloot-0512e71f": 1,
     "everloot-4518d2cc": 1,
     "everloot-c8df3474": 2,
@@ -64663,8 +65527,8 @@
    "buckets": {
     "1": {
      "items": {},
-     "kills": 1,
-     "lootable": 1,
+     "kills": 10,
+     "lootable": 5,
      "money": {
       "copper": 178,
       "drops": 1,
@@ -64675,10 +65539,72 @@
     }
    },
    "from": {
+    "77c34634e042fdbc": 9,
     "everloot-342b2112": 1
    },
-   "maps": {},
+   "maps": {
+    "2548": 9
+   },
+   "maxLevel": 41,
+   "minLevel": 40,
    "name": "Bolder'ok Magus"
+  },
+  "255850": {
+   "buckets": {
+    "1": {
+     "items": {
+      "4026": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "4306": {
+       "drops": 4,
+       "max": 2,
+       "min": 1,
+       "qty": 5
+      },
+      "4338": {
+       "drops": 6,
+       "max": 2,
+       "min": 1,
+       "qty": 10
+      },
+      "4599": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
+      }
+     },
+     "kills": 22,
+     "lootable": 15,
+     "money": {
+      "copper": 2423,
+      "drops": 15,
+      "max": 266,
+      "min": 60
+     },
+     "opened": 15
+    }
+   },
+   "from": {
+    "4a61332736d33aae": 5,
+    "77c34634e042fdbc": 17
+   },
+   "maps": {
+    "2548": 22
+   },
+   "maxLevel": 44,
+   "minLevel": 42,
+   "name": "Bolder'ok Brute",
+   "spots": {
+    "2548": {
+     "1659": 4,
+     "1660": 1
+    }
+   }
   },
   "255851": {
    "buckets": {
@@ -65312,9 +66238,37 @@
       "min": 15
      },
      "opened": 13
+    },
+    "4": {
+     "items": {
+      "1737": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "1813": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 5,
+     "lootable": 5,
+     "money": {
+      "copper": 250,
+      "drops": 5,
+      "max": 70,
+      "min": 34
+     },
+     "opened": 5
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "4": 5
+    },
     "everloot-0512e71f": 1,
     "everloot-4518d2cc": 3,
     "everloot-c8df3474": 3,
@@ -65549,9 +66503,29 @@
       "drops": 0
      },
      "opened": 5
+    },
+    "4": {
+     "items": {
+      "271218": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "4": 1
+    },
     "everloot-0512e71f": 1,
     "everloot-4518d2cc": 1,
     "everloot-c8df3474": 1,
@@ -65856,9 +66830,29 @@
       "drops": 0
      },
      "opened": 7
+    },
+    "4": {
+     "items": {
+      "271209": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "4": 1
+    },
     "everloot-0512e71f": 1,
     "everloot-4518d2cc": 1,
     "everloot-c8df3474": 1,
@@ -68134,6 +69128,35 @@
     "2548": {
      "1609": 1,
      "1610": 7
+    }
+   }
+  },
+  "257057": {
+   "buckets": {
+    "1": {
+     "items": {},
+     "kills": 4,
+     "lootable": 0,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 0
+    }
+   },
+   "from": {
+    "4a61332736d33aae": 3,
+    "77c34634e042fdbc": 1
+   },
+   "maps": {
+    "2548": 4
+   },
+   "maxLevel": 43,
+   "minLevel": 43,
+   "name": "Glop",
+   "spots": {
+    "2548": {
+     "1659": 3
     }
    }
   },
@@ -73552,9 +74575,29 @@
       "drops": 0
      },
      "opened": 6
+    },
+    "4": {
+     "items": {
+      "273023": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "4": 1
+    },
     "everloot-0512e71f": 1,
     "everloot-83ea498a": 2,
     "everloot-bab301d5": 2,
@@ -73653,6 +74696,23 @@
      },
      "opened": 6
     },
+    "3": {
+     "items": {
+      "273028": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
+    },
     "5": {
      "items": {
       "273029": {
@@ -73672,6 +74732,9 @@
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "3": 1
+    },
     "709d07dc05ee176a": {
      "5": 1
     },
@@ -74373,9 +75436,59 @@
       "drops": 0
      },
      "opened": 8
+    },
+    "3": {
+     "items": {
+      "12037": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "3667": {
+       "drops": 3,
+       "max": 1,
+       "min": 1,
+       "qty": 3
+      },
+      "770": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
+      }
+     },
+     "kills": 3,
+     "lootable": 3,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 3
+    },
+    "4": {
+     "items": {
+      "3667": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "3": 3,
+     "4": 1
+    },
     "everloot-83ea498a": 2,
     "everloot-bab301d5": 2,
     "everloot-c8ee0b15": 4
@@ -74443,9 +75556,29 @@
       "drops": 0
      },
      "opened": 4
+    },
+    "4": {
+     "items": {
+      "3667": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "4": 1
+    },
     "everloot-83ea498a": 1,
     "everloot-bab301d5": 3
    },
@@ -74597,9 +75730,41 @@
       "drops": 0
      },
      "opened": 18
+    },
+    "4": {
+     "items": {
+      "1759": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "3685": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "5635": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 2,
+     "lootable": 2,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 2
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "4": 2
+    },
     "everloot-83ea498a": 3,
     "everloot-bab301d5": 8,
     "everloot-c8df3474": 1,
@@ -74708,9 +75873,47 @@
       "drops": 0
      },
      "opened": 20
+    },
+    "3": {
+     "items": {
+      "9816": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
+    },
+    "4": {
+     "items": {
+      "3048": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "3": 1,
+     "4": 1
+    },
     "everloot-83ea498a": 3,
     "everloot-bab301d5": 5,
     "everloot-c8df3474": 5,
@@ -74818,6 +76021,46 @@
      },
      "opened": 18
     },
+    "3": {
+     "items": {
+      "1697": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
+      }
+     },
+     "kills": 2,
+     "lootable": 2,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 2
+    },
+    "4": {
+     "items": {
+      "1697": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "3685": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
+    },
     "5": {
      "items": {},
      "kills": 3,
@@ -74830,6 +76073,10 @@
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "3": 2,
+     "4": 1
+    },
     "709d07dc05ee176a": {
      "5": 3
     },
@@ -74891,6 +76138,40 @@
      },
      "opened": 2
     },
+    "3": {
+     "items": {
+      "6613": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
+    },
+    "4": {
+     "items": {
+      "3180": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
+    },
     "5": {
      "items": {
       "1697": {
@@ -74910,6 +76191,10 @@
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "3": 1,
+     "4": 1
+    },
     "709d07dc05ee176a": {
      "5": 1
     },
@@ -74982,13 +76267,47 @@
        "qty": 2
       }
      },
-     "kills": 14,
-     "lootable": 14,
+     "kills": 19,
+     "lootable": 19,
      "money": {
       "copper": 0,
       "drops": 0
      },
      "opened": 14
+    },
+    "3": {
+     "items": {
+      "9799": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
+    },
+    "4": {
+     "items": {
+      "1074": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 2,
+     "lootable": 2,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
     },
     "5": {
      "items": {
@@ -75009,6 +76328,10 @@
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "3": 1,
+     "4": 2
+    },
     "709d07dc05ee176a": {
      "5": 1
     },
@@ -75019,16 +76342,16 @@
     "everloot-c8ee0b15": 1
    },
    "maps": {
-    "1437": 14
+    "1437": 17
    },
    "maxLevel": 28,
    "minLevel": 27,
    "name": "Highland Spider",
    "spots": {
     "1437": {
-     "1279": 4,
+     "1279": 6,
      "1280": 3,
-     "1281": 4,
+     "1281": 5,
      "1282": 1,
      "1332": 3
     }
@@ -75095,6 +76418,23 @@
      },
      "opened": 8
     },
+    "3": {
+     "items": {
+      "1074": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
+    },
     "5": {
      "items": {
       "3182": {
@@ -75120,6 +76460,9 @@
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "3": 1
+    },
     "709d07dc05ee176a": {
      "5": 2
     },
@@ -75130,6 +76473,8 @@
     "everloot-c8ee0b15": 2
    },
    "maps": {},
+   "maxLevel": 28,
+   "minLevel": 28,
    "name": "Highland Lurker"
   },
   "260808": {
@@ -75170,21 +76515,53 @@
        "qty": 4
       }
      },
-     "kills": 4,
+     "kills": 6,
      "lootable": 4,
      "money": {
       "copper": 0,
       "drops": 0
      },
      "opened": 4
+    },
+    "4": {
+     "items": {
+      "2786": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "3712": {
+       "drops": 3,
+       "max": 1,
+       "min": 1,
+       "qty": 3
+      },
+      "4555": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
+      }
+     },
+     "kills": 8,
+     "lootable": 5,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 5
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "4": 8
+    },
     "everloot-84174d5f": 3,
     "everloot-c8ee0b15": 1
    },
    "maps": {
-    "1437": 4
+    "1437": 12
    },
    "maxLevel": 26,
    "minLevel": 26,
@@ -75222,8 +76599,8 @@
    },
    "spots": {
     "1437": {
-     "1228": 2,
-     "1279": 2
+     "1228": 8,
+     "1279": 4
     }
    }
   },
@@ -78244,23 +79621,53 @@
   "263749": {
    "buckets": {
     "1": {
-     "items": {},
-     "kills": 1,
-     "lootable": 1,
-     "money": {
-      "copper": 327,
-      "drops": 1,
-      "max": 327,
-      "min": 327
+     "items": {
+      "4306": {
+       "drops": 1,
+       "max": 2,
+       "min": 2,
+       "qty": 2
+      },
+      "4338": {
+       "drops": 4,
+       "max": 2,
+       "min": 1,
+       "qty": 6
+      },
+      "4421": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
      },
-     "opened": 1
+     "kills": 12,
+     "lootable": 12,
+     "money": {
+      "copper": 3048,
+      "drops": 12,
+      "max": 350,
+      "min": 87
+     },
+     "opened": 12
     }
    },
    "from": {
+    "4a61332736d33aae": 10,
+    "77c34634e042fdbc": 1,
     "everloot-342b2112": 1
    },
-   "maps": {},
-   "name": "Gronok the Butcher"
+   "maps": {
+    "2548": 11
+   },
+   "maxLevel": 44,
+   "minLevel": 44,
+   "name": "Gronok the Butcher",
+   "spots": {
+    "2548": {
+     "1659": 10
+    }
+   }
   },
   "263886": {
    "buckets": {
@@ -78968,10 +80375,10 @@
     "1": {
      "items": {
       "1520": {
-       "drops": 9,
+       "drops": 11,
        "max": 1,
        "min": 1,
-       "qty": 9
+       "qty": 11
       },
       "1645": {
        "drops": 1,
@@ -78986,10 +80393,10 @@
        "qty": 3
       },
       "4338": {
-       "drops": 12,
+       "drops": 13,
        "max": 2,
        "min": 1,
-       "qty": 17
+       "qty": 19
       },
       "6149": {
        "drops": 1,
@@ -79008,31 +80415,32 @@
        "qty": 3
       },
       "9259": {
-       "drops": 13,
+       "drops": 14,
        "max": 1,
        "min": 1,
-       "qty": 13
+       "qty": 14
       }
      },
-     "kills": 29,
-     "lootable": 29,
+     "kills": 34,
+     "lootable": 34,
      "money": {
-      "copper": 6120,
-      "drops": 29,
+      "copper": 7172,
+      "drops": 34,
       "max": 358,
       "min": 63
      },
-     "opened": 29
+     "opened": 34
     }
    },
    "from": {
+    "4a61332736d33aae": 5,
     "eglink": 12,
     "everloot-1340189e": 12,
     "everloot-342b2112": 3,
     "everloot-cde2ce19": 2
    },
    "maps": {
-    "1425": 29
+    "1425": 34
    },
    "maxLevel": 41,
    "minLevel": 40,
@@ -79040,12 +80448,12 @@
    "spots": {
     "1425": {
      "527": 1,
-     "528": 5,
-     "577": 1,
-     "578": 7,
+     "528": 6,
+     "577": 2,
+     "578": 9,
      "579": 1,
      "627": 2,
-     "628": 3,
+     "628": 4,
      "629": 8,
      "630": 2
     }
@@ -79068,8 +80476,10 @@
        "qty": 1
       },
       "4306": {
-       "drops": 1,
-       "qty": 1
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
       },
       "4338": {
        "drops": 5,
@@ -79077,38 +80487,45 @@
        "min": 1,
        "qty": 6
       },
-      "8151": {
-       "drops": 4,
+      "4599": {
+       "drops": 1,
        "max": 1,
        "min": 1,
-       "qty": 4
+       "qty": 1
+      },
+      "8151": {
+       "drops": 5,
+       "max": 1,
+       "min": 1,
+       "qty": 5
       },
       "9259": {
-       "drops": 6,
+       "drops": 7,
        "max": 1,
        "min": 1,
-       "qty": 6
+       "qty": 7
       }
      },
-     "kills": 23,
-     "lootable": 20,
+     "kills": 25,
+     "lootable": 23,
      "money": {
-      "copper": 4421,
-      "drops": 20,
+      "copper": 5222,
+      "drops": 23,
       "max": 362,
       "min": 79
      },
-     "opened": 20
+     "opened": 23
     }
    },
    "from": {
+    "4a61332736d33aae": 3,
     "eglink": 8,
     "everloot-1340189e": 10,
     "everloot-342b2112": 2,
     "everloot-cde2ce19": 1
    },
    "maps": {
-    "1425": 21
+    "1425": 24
    },
    "maxLevel": 42,
    "minLevel": 41,
@@ -79116,11 +80533,12 @@
    "spots": {
     "1425": {
      "527": 1,
-     "528": 1,
+     "528": 2,
      "577": 1,
-     "578": 7,
+     "578": 8,
      "579": 3,
      "627": 1,
+     "628": 1,
      "629": 6,
      "630": 1
     }
@@ -80481,10 +81899,10 @@
        "qty": 1
       },
       "12205": {
-       "drops": 16,
+       "drops": 17,
        "max": 1,
        "min": 1,
-       "qty": 16
+       "qty": 17
       },
       "213547": {
        "drops": 1,
@@ -80513,21 +81931,22 @@
        "qty": 1
       }
      },
-     "kills": 43,
-     "lootable": 43,
+     "kills": 44,
+     "lootable": 44,
      "money": {
       "copper": 0,
       "drops": 0
      },
-     "opened": 32
+     "opened": 33
     }
    },
    "from": {
+    "4a61332736d33aae": 1,
     "eglink": 35,
     "everloot-1340189e": 6
    },
    "maps": {
-    "1425": 35
+    "1425": 36
    },
    "maxLevel": 45,
    "minLevel": 44,
@@ -80541,7 +81960,7 @@
      "834": 2,
      "835": 1,
      "836": 5,
-     "881": 2,
+     "881": 3,
      "882": 2,
      "883": 3,
      "884": 6,
@@ -82692,9 +84111,24 @@
       "min": 7
      },
      "opened": 2
+    },
+    "3": {
+     "items": {},
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 4,
+      "drops": 1,
+      "max": 4,
+      "min": 4
+     },
+     "opened": 1
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "3": 1
+    },
     "everloot-83ea498a": 1,
     "everloot-c8ee0b15": 1
    },
@@ -83315,6 +84749,49 @@
     "1423": {
      "333": 2,
      "475": 1
+    }
+   }
+  },
+  "272374": {
+   "buckets": {
+    "2": {
+     "items": {
+      "12206": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "7973": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
+    }
+   },
+   "from": {
+    "4a61332736d33aae": {
+     "2": 1
+    }
+   },
+   "maps": {
+    "1447": 1
+   },
+   "maxLevel": 53,
+   "minLevel": 53,
+   "name": "Enormous Crustacean",
+   "spots": {
+    "1447": {
+     "1436": 1
     }
    }
   },
@@ -84187,9 +85664,29 @@
       "drops": 0
      },
      "opened": 4
+    },
+    "3": {
+     "items": {
+      "6393": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "3": 1
+    },
     "everloot-0512e71f": 1,
     "everloot-bab301d5": 1,
     "everloot-c8df3474": 1,
@@ -84287,6 +85784,25 @@
      },
      "opened": 4
     },
+    "3": {
+     "items": {
+      "4306": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 65,
+      "drops": 1,
+      "max": 65,
+      "min": 65
+     },
+     "opened": 1
+    },
     "5": {
      "items": {
       "2221": {
@@ -84308,6 +85824,9 @@
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "3": 1
+    },
     "709d07dc05ee176a": {
      "5": 1
     },
@@ -86778,39 +88297,94 @@
     "1": {
      "items": {
       "12203": {
+       "drops": 3,
+       "max": 1,
+       "min": 1,
+       "qty": 3
+      },
+      "12208": {
        "drops": 2,
        "max": 1,
        "min": 1,
        "qty": 2
       },
       "4583": {
-       "drops": 1,
+       "drops": 2,
        "max": 1,
        "min": 1,
-       "qty": 1
+       "qty": 2
       }
      },
-     "kills": 2,
-     "lootable": 2,
+     "kills": 5,
+     "lootable": 4,
      "money": {
       "copper": 0,
       "drops": 0
      },
-     "opened": 2
+     "opened": 4
+    },
+    "3": {
+     "items": {
+      "12203": {
+       "drops": 5,
+       "max": 1,
+       "min": 1,
+       "qty": 5
+      },
+      "12208": {
+       "drops": 5,
+       "max": 1,
+       "min": 1,
+       "qty": 5
+      },
+      "248694": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "4584": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
+      }
+     },
+     "kills": 15,
+     "lootable": 9,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 8
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "1": 2,
+     "3": 15
+    },
     "everloot-1340189e": 1,
     "everloot-342b2112": 1
    },
    "maps": {
-    "1425": 2
+    "1425": 19
    },
    "maxLevel": 42,
-   "minLevel": 42,
+   "minLevel": 41,
    "name": "Mangy Silvermane",
    "spots": {
     "1425": {
+     "376": 2,
+     "424": 2,
+     "425": 3,
+     "426": 1,
+     "473": 1,
+     "474": 3,
+     "475": 2,
+     "476": 1,
+     "526": 1,
+     "527": 1,
      "528": 2
     }
    }
@@ -86824,11 +88398,19 @@
        "qty": 2
       },
       "12208": {
-       "drops": 2,
-       "qty": 2
+       "drops": 4,
+       "max": 1,
+       "min": 1,
+       "qty": 4
       },
       "4583": {
        "drops": 1,
+       "qty": 1
+      },
+      "4584": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
        "qty": 1
       },
       "8146": {
@@ -86836,13 +88418,13 @@
        "qty": 1
       }
      },
-     "kills": 5,
-     "lootable": 4,
+     "kills": 8,
+     "lootable": 6,
      "money": {
       "copper": 0,
       "drops": 0
      },
-     "opened": 4
+     "opened": 6
     },
     "3": {
      "items": {},
@@ -86859,10 +88441,11 @@
     "48fe5d25ae30950c": {
      "3": 1
     },
+    "4a61332736d33aae": 3,
     "eglink": 5
    },
    "maps": {
-    "1425": 8
+    "1425": 11
    },
    "maxLevel": 44,
    "minLevel": 43,
@@ -86886,13 +88469,16 @@
    "spots": {
     "1425": {
      "684": 3,
+     "781": 1,
      "825": 1,
      "826": 1,
      "827": 1,
+     "830": 1,
      "874": 1,
      "877": 1,
      "925": 4,
-     "926": 1
+     "926": 1,
+     "930": 1
     }
    }
   },
@@ -87104,31 +88690,53 @@
     "1": {
      "items": {
       "12207": {
-       "drops": 8,
-       "qty": 8
+       "drops": 9,
+       "max": 1,
+       "min": 1,
+       "qty": 9
+      },
+      "1645": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "248693": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
       },
       "5636": {
        "drops": 2,
        "qty": 2
+      },
+      "8146": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
       }
      },
-     "kills": 18,
-     "lootable": 18,
+     "kills": 22,
+     "lootable": 22,
      "money": {
-      "copper": 4465,
-      "drops": 18,
-      "max": 294,
-      "min": 294
+      "copper": 5363,
+      "drops": 22,
+      "max": 387,
+      "min": 109
      },
-     "opened": 18
+     "opened": 22
     }
    },
    "from": {
+    "4a61332736d33aae": 3,
+    "9d2add1cfd46ebf0": 1,
     "eglink": 17,
     "everloot-cde2ce19": 1
    },
    "maps": {
-    "1425": 18
+    "1425": 22
    },
    "maxLevel": 43,
    "minLevel": 42,
@@ -87141,13 +88749,15 @@
      "630": 1,
      "631": 1,
      "677": 1,
-     "678": 2,
+     "678": 3,
+     "679": 1,
      "681": 1,
      "683": 1,
      "684": 1,
      "726": 2,
      "727": 1,
      "777": 1,
+     "781": 1,
      "874": 1,
      "922": 1,
      "926": 1,
@@ -87170,10 +88780,10 @@
        "qty": 1
       },
       "12207": {
-       "drops": 15,
+       "drops": 16,
        "max": 1,
        "min": 1,
-       "qty": 15
+       "qty": 16
       },
       "1645": {
        "drops": 2,
@@ -87214,23 +88824,24 @@
        "qty": 1
       }
      },
-     "kills": 50,
-     "lootable": 47,
+     "kills": 52,
+     "lootable": 49,
      "money": {
-      "copper": 12684,
-      "drops": 47,
+      "copper": 13114,
+      "drops": 49,
       "max": 423,
-      "min": 183
+      "min": 70
      },
-     "opened": 47
+     "opened": 49
     }
    },
    "from": {
+    "4a61332736d33aae": 2,
     "eglink": 37,
     "everloot-1340189e": 12
    },
    "maps": {
-    "1425": 37
+    "1425": 39
    },
    "maxLevel": 45,
    "minLevel": 44,
@@ -87254,11 +88865,13 @@
      "1273": 1,
      "1274": 2,
      "1279": 1,
+     "930": 1,
      "972": 2,
      "973": 4,
      "974": 1,
      "975": 2,
-     "976": 1
+     "976": 1,
+     "980": 1
     }
    }
   },
@@ -133353,6 +134966,43 @@
     }
    }
   },
+  "4391": {
+   "buckets": {
+    "1": {
+     "items": {
+      "3671": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 217,
+      "drops": 1,
+      "max": 217,
+      "min": 217
+     },
+     "opened": 1
+    }
+   },
+   "from": {
+    "4a61332736d33aae": 1
+   },
+   "maps": {
+    "1445": 1
+   },
+   "maxLevel": 39,
+   "minLevel": 37,
+   "name": "Swamp Ooze",
+   "spots": {
+    "1445": {
+     "1127": 1
+    }
+   }
+  },
   "4392": {
    "buckets": {
     "1": {
@@ -148657,11 +150307,28 @@
    }
   },
   "5224": {
-   "buckets": {},
-   "from": {},
+   "buckets": {
+    "5": {
+     "items": {},
+     "kills": 1,
+     "lootable": 0,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 0
+    }
+   },
+   "from": {
+    "4a61332736d33aae": {
+     "5": 1
+    }
+   },
    "maps": {
     "1435": 1
    },
+   "maxLevel": 46,
+   "minLevel": 45,
    "name": "Murk Slitherer",
    "skins": {
     "from": {
@@ -148674,6 +150341,11 @@
      }
     },
     "skinned": 1
+   },
+   "spots": {
+    "1435": {
+     "1871": 1
+    }
    }
   },
   "5225": {
@@ -148748,19 +150420,41 @@
   "5228": {
    "buckets": {
     "5": {
-     "items": {},
-     "kills": 1,
-     "lootable": 1,
+     "items": {
+      "20763": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "20767": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "3676": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 4,
+     "lootable": 4,
      "money": {
-      "copper": 368,
-      "drops": 1,
-      "max": 368,
+      "copper": 3024,
+      "drops": 4,
+      "max": 1134,
       "min": 368
      },
-     "opened": 1
+     "opened": 4
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "5": 3
+    },
     "54d05d4a9fb9a4d0": {
      "5": 1
     }
@@ -150027,6 +151721,41 @@
     }
    }
   },
+  "5256": {
+   "buckets": {
+    "5": {
+     "items": {
+      "1520": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "4338": {
+       "drops": 1,
+       "max": 3,
+       "min": 3,
+       "qty": 3
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 843,
+      "drops": 1,
+      "max": 843,
+      "min": 843
+     },
+     "opened": 1
+    }
+   },
+   "from": {
+    "4a61332736d33aae": {
+     "5": 1
+    }
+   },
+   "maps": {}
+  },
   "5258": {
    "buckets": {
     "1": {
@@ -150110,20 +151839,29 @@
        "max": 1,
        "min": 1,
        "qty": 1
+      },
+      "4338": {
+       "drops": 3,
+       "max": 3,
+       "min": 1,
+       "qty": 5
       }
      },
-     "kills": 2,
-     "lootable": 2,
+     "kills": 8,
+     "lootable": 8,
      "money": {
-      "copper": 2866,
-      "drops": 2,
+      "copper": 9407,
+      "drops": 8,
       "max": 1779,
-      "min": 1087
+      "min": 622
      },
-     "opened": 2
+     "opened": 8
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "5": 6
+    },
     "54d05d4a9fb9a4d0": {
      "5": 2
     },
@@ -150273,6 +152011,12 @@
        "min": 1,
        "qty": 1
       },
+      "4088": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
       "8152": {
        "drops": 2,
        "max": 1,
@@ -150280,18 +152024,21 @@
        "qty": 2
       }
      },
-     "kills": 2,
-     "lootable": 2,
+     "kills": 3,
+     "lootable": 3,
      "money": {
       "copper": 1384,
       "drops": 2,
       "max": 1055,
       "min": 329
      },
-     "opened": 2
+     "opened": 3
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "5": 1
+    },
     "54d05d4a9fb9a4d0": {
      "5": 2
     }
@@ -150393,30 +152140,39 @@
     "5": {
      "items": {
       "1520": {
-       "drops": 1,
+       "drops": 3,
        "max": 1,
        "min": 1,
-       "qty": 1
+       "qty": 3
+      },
+      "3928": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
       },
       "4338": {
-       "drops": 3,
-       "max": 2,
+       "drops": 6,
+       "max": 4,
        "min": 1,
-       "qty": 4
+       "qty": 11
       }
      },
-     "kills": 4,
-     "lootable": 4,
+     "kills": 8,
+     "lootable": 8,
      "money": {
-      "copper": 3354,
-      "drops": 4,
-      "max": 1482,
-      "min": 434
+      "copper": 7166,
+      "drops": 8,
+      "max": 1606,
+      "min": 393
      },
-     "opened": 4
+     "opened": 8
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "5": 4
+    },
     "54d05d4a9fb9a4d0": {
      "5": 4
     },
@@ -150599,6 +152355,12 @@
    "buckets": {
     "5": {
      "items": {
+      "10061": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
       "9948": {
        "drops": 1,
        "max": 1,
@@ -150606,16 +152368,21 @@
        "qty": 1
       }
      },
-     "kills": 1,
-     "lootable": 1,
+     "kills": 3,
+     "lootable": 3,
      "money": {
-      "copper": 0,
-      "drops": 0
+      "copper": 608,
+      "drops": 1,
+      "max": 608,
+      "min": 608
      },
-     "opened": 1
+     "opened": 3
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "5": 2
+    },
     "54d05d4a9fb9a4d0": {
      "5": 1
     }
@@ -150704,18 +152471,21 @@
    "buckets": {
     "5": {
      "items": {},
-     "kills": 2,
-     "lootable": 2,
+     "kills": 3,
+     "lootable": 3,
      "money": {
-      "copper": 1899,
-      "drops": 2,
+      "copper": 2368,
+      "drops": 3,
       "max": 1384,
-      "min": 515
+      "min": 469
      },
-     "opened": 2
+     "opened": 3
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "5": 1
+    },
     "54d05d4a9fb9a4d0": {
      "5": 2
     }
@@ -150743,6 +152513,12 @@
     },
     "5": {
      "items": {
+      "10132": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
       "10207": {
        "drops": 1,
        "max": 1,
@@ -150762,18 +152538,21 @@
        "qty": 1
       }
      },
-     "kills": 4,
-     "lootable": 4,
+     "kills": 8,
+     "lootable": 8,
      "money": {
-      "copper": 2651,
-      "drops": 4,
-      "max": 890,
+      "copper": 6135,
+      "drops": 7,
+      "max": 1432,
       "min": 334
      },
-     "opened": 4
+     "opened": 8
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "5": 4
+    },
     "54d05d4a9fb9a4d0": {
      "5": 4
     },
@@ -151832,8 +153611,8 @@
    "buckets": {
     "1": {
      "items": {},
-     "kills": 9,
-     "lootable": 9,
+     "kills": 12,
+     "lootable": 10,
      "money": {
       "copper": 0,
       "drops": 0
@@ -151842,14 +153621,15 @@
     }
    },
    "from": {
+    "4a61332736d33aae": 3,
     "everloot-1340189e": 2,
     "everloot-cde2ce19": 7
    },
    "maps": {
-    "1444": 9
+    "1444": 12
    },
    "maxLevel": 46,
-   "minLevel": 45,
+   "minLevel": 44,
    "name": "Rogue Vale Screecher",
    "skins": {
     "from": {
@@ -151868,6 +153648,8 @@
    },
    "spots": {
     "1444": {
+     "1068": 1,
+     "1118": 2,
      "1373": 5,
      "1425": 2,
      "1476": 2
@@ -152731,11 +154513,39 @@
    }
   },
   "5419": {
-   "buckets": {},
-   "from": {},
-   "maps": {
-    "1446": 1
+   "buckets": {
+    "1": {
+     "items": {},
+     "kills": 1,
+     "lootable": 0,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 0
+    },
+    "2": {
+     "items": {},
+     "kills": 1,
+     "lootable": 0,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 0
+    }
    },
+   "from": {
+    "4a61332736d33aae": {
+     "1": 1,
+     "2": 1
+    }
+   },
+   "maps": {
+    "1446": 2
+   },
+   "maxLevel": 43,
+   "minLevel": 42,
    "name": "Glasshide Basilisk",
    "skins": {
     "from": {
@@ -152748,6 +154558,12 @@
      }
     },
     "skinned": 1
+   },
+   "spots": {
+    "1446": {
+     "1362": 1,
+     "1511": 1
+    }
    }
   },
   "5420": {
@@ -152771,21 +154587,42 @@
        "qty": 3
       }
      },
-     "kills": 5,
+     "kills": 8,
      "lootable": 5,
      "money": {
       "copper": 0,
       "drops": 0
      },
      "opened": 5
+    },
+    "3": {
+     "items": {
+      "8146": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "1": 1,
+     "3": 1
+    },
     "eglink": 1,
     "everloot-1340189e": 4
    },
    "maps": {
-    "1446": 5
+    "1446": 7
    },
    "maxLevel": 46,
    "minLevel": 45,
@@ -152824,6 +154661,7 @@
      "1124": 2,
      "1172": 2,
      "1424": 1,
+     "1472": 1,
      "1523": 2,
      "1524": 2,
      "1526": 1,
@@ -152832,6 +154670,7 @@
      "1529": 3,
      "1572": 2,
      "1620": 1,
+     "882": 1,
      "973": 4,
      "974": 2
     }
@@ -153171,10 +155010,10 @@
     "1": {
      "items": {
       "12203": {
-       "drops": 1,
+       "drops": 2,
        "max": 1,
        "min": 1,
-       "qty": 1
+       "qty": 2
       },
       "12208": {
        "drops": 2,
@@ -153189,27 +155028,28 @@
        "qty": 1
       },
       "4584": {
-       "drops": 1,
+       "drops": 2,
        "max": 1,
        "min": 1,
-       "qty": 1
+       "qty": 2
       }
      },
-     "kills": 5,
-     "lootable": 5,
+     "kills": 6,
+     "lootable": 6,
      "money": {
       "copper": 0,
       "drops": 0
      },
-     "opened": 5
+     "opened": 6
     }
    },
    "from": {
+    "4a61332736d33aae": 1,
     "eglink": 1,
     "everloot-1340189e": 4
    },
    "maps": {
-    "1446": 5
+    "1446": 6
    },
    "maxLevel": 45,
    "minLevel": 44,
@@ -153245,6 +155085,7 @@
      "1267": 1,
      "1268": 1,
      "1269": 1,
+     "1422": 1,
      "1424": 1,
      "1526": 2,
      "1527": 2,
@@ -153273,8 +155114,8 @@
        "qty": 1
       }
      },
-     "kills": 1,
-     "lootable": 1,
+     "kills": 2,
+     "lootable": 2,
      "money": {
       "copper": 0,
       "drops": 0
@@ -153290,16 +155131,36 @@
       "drops": 0
      },
      "opened": 0
+    },
+    "3": {
+     "items": {
+      "12208": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
     }
    },
    "from": {
     "48fe5d25ae30950c": {
      "2": 1
     },
+    "4a61332736d33aae": {
+     "3": 1
+    },
     "everloot-cde2ce19": 1
    },
    "maps": {
-    "1446": 2
+    "1446": 3
    },
    "maxLevel": 48,
    "minLevel": 47,
@@ -153324,6 +155185,7 @@
     "1446": {
      "1123": 1,
      "1173": 1,
+     "730": 1,
      "982": 1
     }
    }
@@ -154251,15 +156113,30 @@
       "min": 131
      },
      "opened": 7
+    },
+    "3": {
+     "items": {},
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 378,
+      "drops": 1,
+      "max": 378,
+      "min": 378
+     },
+     "opened": 1
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "3": 1
+    },
     "eglink": 2,
     "everloot-1340189e": 4,
     "everloot-cde2ce19": 1
    },
    "maps": {
-    "1446": 2
+    "1446": 3
    },
    "maxLevel": 46,
    "minLevel": 45,
@@ -154267,7 +156144,7 @@
    "spots": {
     "1446": {
      "1035": 1,
-     "1077": 1
+     "1077": 2
     }
    }
   },
@@ -154276,6 +156153,12 @@
     "1": {
      "items": {
       "1645": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "1994": {
        "drops": 1,
        "max": 1,
        "min": 1,
@@ -154292,31 +156175,31 @@
        "qty": 1
       },
       "4338": {
-       "drops": 8,
+       "drops": 15,
        "max": 3,
        "min": 1,
-       "qty": 15
+       "qty": 28
       },
       "4599": {
-       "drops": 2,
+       "drops": 3,
        "max": 1,
        "min": 1,
-       "qty": 2
+       "qty": 3
       },
       "6149": {
        "drops": 1,
        "qty": 1
       }
      },
-     "kills": 34,
-     "lootable": 34,
+     "kills": 40,
+     "lootable": 40,
      "money": {
-      "copper": 7848,
-      "drops": 25,
+      "copper": 10622,
+      "drops": 35,
       "max": 499,
       "min": 79
      },
-     "opened": 25
+     "opened": 35
     },
     "2": {
      "items": {},
@@ -154333,12 +156216,13 @@
     "48fe5d25ae30950c": {
      "2": 7
     },
+    "4a61332736d33aae": 10,
     "eglink": 11,
     "everloot-1340189e": 10,
     "everloot-cde2ce19": 4
    },
    "maps": {
-    "1446": 22
+    "1446": 32
    },
    "maxLevel": 47,
    "minLevel": 46,
@@ -154346,18 +156230,19 @@
    "spots": {
     "1446": {
      "1026": 2,
-     "1027": 1,
+     "1027": 3,
      "1028": 3,
-     "1077": 2,
+     "1037": 1,
+     "1077": 3,
      "1132": 3,
      "1182": 1,
-     "928": 1,
-     "929": 1,
+     "928": 2,
+     "929": 2,
      "975": 3,
-     "976": 6,
+     "976": 7,
      "977": 1,
-     "978": 7,
-     "979": 1
+     "978": 8,
+     "979": 3
     }
    }
   },
@@ -154384,23 +156269,24 @@
        "qty": 1
       }
      },
-     "kills": 12,
-     "lootable": 12,
+     "kills": 13,
+     "lootable": 13,
      "money": {
-      "copper": 4021,
-      "drops": 12,
+      "copper": 4281,
+      "drops": 13,
       "max": 472,
       "min": 244
      },
-     "opened": 12
+     "opened": 13
     }
    },
    "from": {
+    "4a61332736d33aae": 1,
     "eglink": 5,
     "everloot-1340189e": 7
    },
    "maps": {
-    "1446": 5
+    "1446": 6
    },
    "maxLevel": 47,
    "minLevel": 46,
@@ -154409,6 +156295,7 @@
     "1446": {
      "1026": 2,
      "1037": 1,
+     "1077": 1,
      "1132": 1,
      "986": 1
     }
@@ -154422,8 +156309,20 @@
        "drops": 1,
        "qty": 1
       },
+      "264219": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
       "3208": {
        "drops": 1,
+       "qty": 1
+      },
+      "3939": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
        "qty": 1
       },
       "3963": {
@@ -154431,27 +156330,27 @@
        "qty": 1
       },
       "4338": {
-       "drops": 10,
+       "drops": 13,
        "max": 3,
        "min": 1,
-       "qty": 21
+       "qty": 27
       },
       "4599": {
-       "drops": 3,
+       "drops": 4,
        "max": 1,
        "min": 1,
-       "qty": 3
+       "qty": 4
       }
      },
-     "kills": 29,
-     "lootable": 29,
+     "kills": 38,
+     "lootable": 38,
      "money": {
-      "copper": 6413,
-      "drops": 26,
+      "copper": 9463,
+      "drops": 36,
       "max": 533,
       "min": 79
      },
-     "opened": 26
+     "opened": 36
     },
     "2": {
      "items": {},
@@ -154462,18 +156361,41 @@
       "drops": 0
      },
      "opened": 0
+    },
+    "3": {
+     "items": {
+      "4338": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 295,
+      "drops": 1,
+      "max": 295,
+      "min": 295
+     },
+     "opened": 1
     }
    },
    "from": {
     "48fe5d25ae30950c": {
      "2": 3
     },
+    "4a61332736d33aae": {
+     "1": 10,
+     "3": 1
+    },
     "eglink": 13,
     "everloot-1340189e": 9,
     "everloot-cde2ce19": 4
    },
    "maps": {
-    "1446": 23
+    "1446": 34
    },
    "maxLevel": 48,
    "minLevel": 47,
@@ -154482,14 +156404,19 @@
     "1446": {
      "1025": 1,
      "1026": 3,
-     "1028": 7,
+     "1028": 10,
+     "1037": 1,
+     "1076": 1,
+     "1077": 1,
      "1132": 1,
+     "928": 1,
      "929": 1,
      "975": 6,
-     "976": 4,
+     "976": 5,
      "977": 5,
-     "978": 7,
-     "979": 1
+     "978": 8,
+     "979": 1,
+     "987": 2
     }
    }
   },
@@ -154514,8 +156441,8 @@
        "qty": 1
       }
      },
-     "kills": 13,
-     "lootable": 13,
+     "kills": 11,
+     "lootable": 11,
      "money": {
       "copper": 3212,
       "drops": 9,
@@ -154533,17 +156460,39 @@
       "drops": 0
      },
      "opened": 0
+    },
+    "3": {
+     "items": {
+      "4338": {
+       "drops": 1,
+       "max": 3,
+       "min": 3,
+       "qty": 3
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 155,
+      "drops": 1,
+      "max": 155,
+      "min": 155
+     },
+     "opened": 1
     }
    },
    "from": {
     "48fe5d25ae30950c": {
      "2": 1
     },
+    "4a61332736d33aae": {
+     "3": 1
+    },
     "eglink": 2,
     "everloot-1340189e": 7
    },
    "maps": {
-    "1446": 3
+    "1446": 4
    },
    "maxLevel": 48,
    "minLevel": 47,
@@ -154551,6 +156500,7 @@
    "spots": {
     "1446": {
      "1026": 1,
+     "1027": 1,
      "1182": 1,
      "929": 1
     }
@@ -154759,10 +156709,10 @@
        "qty": 1
       },
       "8429": {
-       "drops": 6,
+       "drops": 7,
        "max": 1,
        "min": 1,
-       "qty": 6
+       "qty": 7
       },
       "8430": {
        "drops": 12,
@@ -154771,15 +156721,15 @@
        "qty": 12
       }
      },
-     "kills": 219,
-     "lootable": 219,
+     "kills": 129,
+     "lootable": 129,
      "money": {
-      "copper": 11109,
-      "drops": 34,
-      "max": 519,
+      "copper": 12109,
+      "drops": 36,
+      "max": 528,
       "min": 82
      },
-     "opened": 35
+     "opened": 37
     },
     "2": {
      "items": {},
@@ -154792,6 +156742,25 @@
       "min": 307
      },
      "opened": 1
+    },
+    "3": {
+     "items": {
+      "8429": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 2,
+     "lootable": 2,
+     "money": {
+      "copper": 407,
+      "drops": 2,
+      "max": 255,
+      "min": 152
+     },
+     "opened": 2
     }
    },
    "from": {
@@ -154801,12 +156770,16 @@
     "492a19c11587dae1": {
      "2": 19
     },
+    "4a61332736d33aae": {
+     "1": 2,
+     "3": 2
+    },
     "eglink": 3,
     "everloot-1340189e": 25,
     "everloot-cde2ce19": 7
    },
    "maps": {
-    "1446": 31
+    "1446": 35
    },
    "maxLevel": 48,
    "minLevel": 47,
@@ -154814,13 +156787,13 @@
    "spots": {
     "1446": {
      "683": 1,
-     "731": 7,
+     "731": 8,
      "732": 4,
      "733": 15,
-     "734": 2,
+     "734": 3,
      "781": 3,
      "782": 11,
-     "783": 2
+     "783": 4
     }
    }
   },
@@ -154861,8 +156834,8 @@
        "qty": 1
       }
      },
-     "kills": 98,
-     "lootable": 98,
+     "kills": 32,
+     "lootable": 32,
      "money": {
       "copper": 4387,
       "drops": 14,
@@ -154880,6 +156853,31 @@
       "drops": 0
      },
      "opened": 0
+    },
+    "3": {
+     "items": {
+      "2447": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "8831": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
+      }
+     },
+     "kills": 9,
+     "lootable": 9,
+     "money": {
+      "copper": 2401,
+      "drops": 8,
+      "max": 450,
+      "min": 94
+     },
+     "opened": 8
     }
    },
    "from": {
@@ -154889,26 +156887,29 @@
     "492a19c11587dae1": {
      "2": 10
     },
+    "4a61332736d33aae": {
+     "3": 9
+    },
     "eglink": 2,
     "everloot-1340189e": 11,
     "everloot-cde2ce19": 1
    },
    "maps": {
-    "1446": 21
+    "1446": 30
    },
    "maxLevel": 50,
    "minLevel": 49,
    "name": "Thistleshrub Rootshaper",
    "spots": {
     "1446": {
-     "682": 1,
-     "731": 7,
-     "732": 3,
-     "733": 15,
+     "682": 2,
+     "731": 8,
+     "732": 4,
+     "733": 19,
      "734": 1,
      "780": 1,
      "782": 10,
-     "783": 2
+     "783": 4
     }
    }
   },
@@ -154935,8 +156936,8 @@
        "qty": 1
       }
      },
-     "kills": 71,
-     "lootable": 71,
+     "kills": 23,
+     "lootable": 23,
      "money": {
       "copper": 3686,
       "drops": 11,
@@ -154956,6 +156957,31 @@
       "min": 223
      },
      "opened": 1
+    },
+    "3": {
+     "items": {
+      "10286": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "3820": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 8,
+     "lootable": 8,
+     "money": {
+      "copper": 2656,
+      "drops": 8,
+      "max": 499,
+      "min": 138
+     },
+     "opened": 8
     }
    },
    "from": {
@@ -154965,12 +156991,15 @@
     "492a19c11587dae1": {
      "2": 8
     },
+    "4a61332736d33aae": {
+     "3": 8
+    },
     "eglink": 1,
     "everloot-1340189e": 7,
     "everloot-cde2ce19": 3
    },
    "maps": {
-    "1446": 20
+    "1446": 28
    },
    "maxLevel": 49,
    "minLevel": 48,
@@ -154980,12 +157009,13 @@
      "682": 1,
      "683": 2,
      "730": 2,
-     "731": 4,
-     "732": 7,
-     "733": 13,
+     "731": 6,
+     "732": 8,
+     "733": 15,
      "734": 1,
-     "782": 8,
-     "783": 3
+     "781": 1,
+     "782": 9,
+     "783": 4
     }
    }
   },
@@ -155139,10 +157169,10 @@
        "qty": 2
       },
       "4306": {
-       "drops": 4,
+       "drops": 5,
        "max": 2,
        "min": 2,
-       "qty": 8
+       "qty": 10
       },
       "4338": {
        "drops": 8,
@@ -155150,35 +157180,78 @@
        "min": 1,
        "qty": 14
       },
+      "8196": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
       "8401": {
        "drops": 1,
        "qty": 1
       }
      },
-     "kills": 52,
-     "lootable": 48,
+     "kills": 54,
+     "lootable": 50,
      "money": {
-      "copper": 12276,
-      "drops": 45,
+      "copper": 12672,
+      "drops": 48,
       "max": 407,
-      "min": 83
+      "min": 74
      },
-     "opened": 46
+     "opened": 49
     },
     "2": {
-     "items": {},
-     "kills": 2,
-     "lootable": 2,
-     "money": {
-      "copper": 0,
-      "drops": 0
+     "items": {
+      "248710": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "3187": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "3963": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "4306": {
+       "drops": 1,
+       "max": 2,
+       "min": 2,
+       "qty": 2
+      },
+      "4338": {
+       "drops": 3,
+       "max": 1,
+       "min": 1,
+       "qty": 3
+      }
      },
-     "opened": 0
+     "kills": 14,
+     "lootable": 14,
+     "money": {
+      "copper": 2703,
+      "drops": 12,
+      "max": 348,
+      "min": 96
+     },
+     "opened": 12
     }
    },
    "from": {
     "48fe5d25ae30950c": {
      "2": 2
+    },
+    "4a61332736d33aae": {
+     "1": 3,
+     "2": 12
     },
     "eglink": 24,
     "everloot-1340189e": 12,
@@ -155186,7 +157259,7 @@
     "everloot-cde2ce19": 8
    },
    "maps": {
-    "1446": 56
+    "1446": 71
    },
    "maxLevel": 44,
    "minLevel": 43,
@@ -155197,17 +157270,18 @@
      "1468": 6,
      "1469": 6,
      "1470": 3,
-     "1516": 4,
-     "1517": 9,
-     "1518": 5,
-     "1519": 6,
+     "1516": 6,
+     "1517": 10,
+     "1518": 8,
+     "1519": 7,
      "1520": 1,
      "1566": 2,
      "1567": 2,
-     "1568": 14,
+     "1568": 16,
      "1569": 9,
-     "1618": 19,
-     "1619": 15,
+     "1617": 1,
+     "1618": 20,
+     "1619": 19,
      "1620": 4
     }
    }
@@ -155230,23 +157304,33 @@
        "min": 1,
        "qty": 1
       },
+      "3799": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
       "3927": {
        "drops": 1,
        "qty": 1
       },
       "4018": {
-       "drops": 1,
-       "qty": 1
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
       },
       "4306": {
-       "drops": 4,
-       "qty": 5
-      },
-      "4338": {
-       "drops": 13,
+       "drops": 7,
        "max": 2,
        "min": 1,
-       "qty": 19
+       "qty": 10
+      },
+      "4338": {
+       "drops": 14,
+       "max": 2,
+       "min": 1,
+       "qty": 21
       },
       "6149": {
        "drops": 1,
@@ -155259,15 +157343,15 @@
        "qty": 4
       }
      },
-     "kills": 69,
-     "lootable": 56,
+     "kills": 77,
+     "lootable": 65,
      "money": {
-      "copper": 10097,
-      "drops": 49,
-      "max": 343,
+      "copper": 12423,
+      "drops": 59,
+      "max": 359,
       "min": 111
      },
-     "opened": 52
+     "opened": 62
     },
     "2": {
      "items": {},
@@ -155284,29 +157368,31 @@
     "48fe5d25ae30950c": {
      "2": 7
     },
+    "4a61332736d33aae": 10,
     "eglink": 40,
     "everloot-1340189e": 9,
     "everloot-342b2112": 2,
     "everloot-cde2ce19": 9
    },
    "maps": {
-    "1446": 71
+    "1446": 81
    },
    "maxLevel": 41,
    "minLevel": 40,
    "name": "Wastewander Thief",
    "spots": {
     "1446": {
-     "1461": 5,
-     "1462": 2,
+     "1461": 6,
+     "1462": 3,
      "1511": 8,
      "1512": 7,
      "1564": 11,
-     "1565": 14,
-     "1566": 34,
+     "1565": 16,
+     "1566": 37,
      "1567": 10,
+     "1614": 1,
      "1615": 5,
-     "1616": 15
+     "1616": 17
     }
    }
   },
@@ -155337,8 +157423,10 @@
        "qty": 1
       },
       "4306": {
-       "drops": 1,
-       "qty": 2
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 3
       },
       "4338": {
        "drops": 5,
@@ -155357,32 +157445,67 @@
        "qty": 1
       }
      },
-     "kills": 51,
-     "lootable": 51,
+     "kills": 45,
+     "lootable": 45,
      "money": {
-      "copper": 6861,
-      "drops": 31,
+      "copper": 7134,
+      "drops": 32,
       "max": 377,
       "min": 67
      },
-     "opened": 34
+     "opened": 35
     },
     "2": {
-     "items": {},
-     "kills": 7,
-     "lootable": 7,
-     "money": {
-      "copper": 305,
-      "drops": 1,
-      "max": 305,
-      "min": 305
+     "items": {
+      "1645": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "4022": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "4306": {
+       "drops": 3,
+       "max": 2,
+       "min": 1,
+       "qty": 5
+      },
+      "4338": {
+       "drops": 2,
+       "max": 2,
+       "min": 2,
+       "qty": 4
+      },
+      "8397": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
      },
-     "opened": 1
+     "kills": 17,
+     "lootable": 17,
+     "money": {
+      "copper": 2401,
+      "drops": 10,
+      "max": 405,
+      "min": 68
+     },
+     "opened": 10
     }
    },
    "from": {
     "48fe5d25ae30950c": {
      "2": 7
+    },
+    "4a61332736d33aae": {
+     "1": 1,
+     "2": 10
     },
     "eglink": 8,
     "everloot-1340189e": 14,
@@ -155390,32 +157513,32 @@
     "everloot-cde2ce19": 5
    },
    "maps": {
-    "1446": 43
+    "1446": 54
    },
    "maxLevel": 43,
    "minLevel": 42,
    "name": "Wastewander Shadow Mage",
    "spots": {
     "1446": {
-     "1462": 2,
+     "1462": 3,
      "1468": 8,
      "1469": 8,
      "1511": 4,
      "1512": 2,
-     "1516": 1,
+     "1516": 2,
      "1517": 6,
      "1518": 4,
      "1519": 1,
      "1565": 5,
      "1566": 3,
-     "1567": 3,
-     "1568": 5,
+     "1567": 4,
+     "1568": 6,
      "1569": 11,
      "1570": 1,
      "1616": 5,
-     "1618": 9,
-     "1619": 12,
-     "1620": 1,
+     "1618": 14,
+     "1619": 13,
+     "1620": 2,
      "1667": 3
     }
    }
@@ -155424,6 +157547,12 @@
    "buckets": {
     "1": {
      "items": {
+      "14826": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
       "14900": {
        "drops": 1,
        "qty": 1
@@ -155455,16 +157584,16 @@
        "qty": 1
       },
       "4306": {
-       "drops": 2,
+       "drops": 4,
        "max": 2,
-       "min": 2,
-       "qty": 4
+       "min": 1,
+       "qty": 7
       },
       "4338": {
-       "drops": 13,
+       "drops": 14,
        "max": 1,
        "min": 1,
-       "qty": 20
+       "qty": 21
       },
       "4424": {
        "drops": 1,
@@ -155477,21 +157606,21 @@
        "qty": 1
       },
       "8395": {
-       "drops": 2,
+       "drops": 3,
        "max": 1,
        "min": 1,
-       "qty": 2
+       "qty": 3
       }
      },
-     "kills": 60,
-     "lootable": 52,
+     "kills": 69,
+     "lootable": 62,
      "money": {
-      "copper": 10039,
-      "drops": 49,
+      "copper": 12284,
+      "drops": 59,
       "max": 380,
       "min": 66
      },
-     "opened": 51
+     "opened": 61
     },
     "2": {
      "items": {
@@ -155517,13 +157646,14 @@
     "48fe5d25ae30950c": {
      "2": 4
     },
+    "4a61332736d33aae": 10,
     "eglink": 38,
     "everloot-1340189e": 8,
     "everloot-342b2112": 6,
     "everloot-cde2ce19": 4
    },
    "maps": {
-    "1446": 66
+    "1446": 76
    },
    "maxLevel": 42,
    "minLevel": 41,
@@ -155533,10 +157663,10 @@
      "1461": 5,
      "1462": 5,
      "1511": 10,
-     "1564": 10,
-     "1565": 18,
-     "1566": 40,
-     "1567": 9,
+     "1564": 13,
+     "1565": 21,
+     "1566": 43,
+     "1567": 10,
      "1614": 2,
      "1615": 3,
      "1616": 12
@@ -155609,8 +157739,8 @@
        "qty": 4
       }
      },
-     "kills": 30,
-     "lootable": 30,
+     "kills": 29,
+     "lootable": 29,
      "money": {
       "copper": 7662,
       "drops": 28,
@@ -155622,26 +157752,29 @@
     "2": {
      "items": {
       "8400": {
-       "drops": 1,
+       "drops": 2,
        "max": 1,
        "min": 1,
-       "qty": 1
+       "qty": 2
       }
      },
-     "kills": 4,
-     "lootable": 4,
+     "kills": 10,
+     "lootable": 10,
      "money": {
-      "copper": 347,
-      "drops": 1,
-      "max": 347,
-      "min": 347
+      "copper": 2380,
+      "drops": 7,
+      "max": 438,
+      "min": 183
      },
-     "opened": 2
+     "opened": 8
     }
    },
    "from": {
     "48fe5d25ae30950c": {
      "2": 4
+    },
+    "4a61332736d33aae": {
+     "2": 6
     },
     "eglink": 15,
     "everloot-1340189e": 5,
@@ -155649,7 +157782,7 @@
     "everloot-cde2ce19": 7
    },
    "maps": {
-    "1446": 34
+    "1446": 40
    },
    "maxLevel": 45,
    "minLevel": 44,
@@ -155659,14 +157792,14 @@
      "1467": 1,
      "1468": 7,
      "1469": 4,
-     "1516": 3,
+     "1516": 4,
      "1517": 2,
      "1518": 6,
      "1519": 3,
      "1567": 1,
      "1568": 9,
-     "1569": 12,
-     "1618": 10,
+     "1569": 13,
+     "1618": 14,
      "1619": 14,
      "1620": 1
     }
@@ -155736,13 +157869,50 @@
       "min": 559
      },
      "opened": 1
+    },
+    "5": {
+     "items": {
+      "1520": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "8151": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 1101,
+      "drops": 1,
+      "max": 1101,
+      "min": 1101
+     },
+     "opened": 1
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "5": 1
+    },
     "everloot-1340189e": 1
    },
-   "maps": {},
-   "name": "Sandfury Firecaller"
+   "maps": {
+    "1446": 1
+   },
+   "maxLevel": 44,
+   "minLevel": 43,
+   "name": "Sandfury Firecaller",
+   "spots": {
+    "1446": {
+     "960": 1
+    }
+   }
   },
   "5648": {
    "buckets": {
@@ -155767,27 +157937,66 @@
     },
     "5": {
      "items": {
-      "1520": {
+      "15156": {
        "drops": 1,
        "max": 1,
        "min": 1,
        "qty": 1
+      },
+      "1520": {
+       "drops": 4,
+       "max": 1,
+       "min": 1,
+       "qty": 4
+      },
+      "15215": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "15584": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "4018": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "4021": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "4338": {
+       "drops": 4,
+       "max": 4,
+       "min": 1,
+       "qty": 7
       }
      },
-     "kills": 1,
-     "lootable": 1,
+     "kills": 13,
+     "lootable": 13,
      "money": {
-      "copper": 524,
-      "drops": 1,
-      "max": 524,
-      "min": 524
+      "copper": 8142,
+      "drops": 10,
+      "max": 1109,
+      "min": 320
      },
-     "opened": 1
+     "opened": 13
     }
    },
    "from": {
     "48fe5d25ae30950c": {
      "5": 1
+    },
+    "4a61332736d33aae": {
+     "5": 12
     },
     "everloot-1340189e": 5
    },
@@ -155846,17 +158055,29 @@
     },
     "5": {
      "items": {
+      "14432": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
       "14825": {
        "drops": 1,
        "max": 1,
        "min": 1,
        "qty": 1
       },
-      "1520": {
+      "14910": {
        "drops": 1,
        "max": 1,
        "min": 1,
        "qty": 1
+      },
+      "1520": {
+       "drops": 7,
+       "max": 1,
+       "min": 1,
+       "qty": 7
       },
       "15262": {
        "drops": 1,
@@ -155870,28 +158091,70 @@
        "min": 1,
        "qty": 1
       },
-      "4338": {
-       "drops": 1,
-       "max": 2,
-       "min": 2,
+      "1645": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
        "qty": 2
       },
-      "8151": {
+      "3187": {
        "drops": 1,
        "max": 1,
        "min": 1,
        "qty": 1
+      },
+      "3938": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "3963": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "4002": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "4018": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "4306": {
+       "drops": 6,
+       "max": 4,
+       "min": 1,
+       "qty": 17
+      },
+      "4338": {
+       "drops": 2,
+       "max": 4,
+       "min": 2,
+       "qty": 6
+      },
+      "8151": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
       }
      },
-     "kills": 6,
-     "lootable": 6,
+     "kills": 32,
+     "lootable": 32,
      "money": {
-      "copper": 2005,
-      "drops": 3,
-      "max": 747,
-      "min": 591
+      "copper": 18859,
+      "drops": 23,
+      "max": 1314,
+      "min": 247
      },
-     "opened": 6
+     "opened": 32
     }
    },
    "from": {
@@ -155900,6 +158163,9 @@
     },
     "492a19c11587dae1": {
      "5": 2
+    },
+    "4a61332736d33aae": {
+     "5": 26
     },
     "everloot-1340189e": 19
    },
@@ -156135,28 +158401,100 @@
     },
     "5": {
      "items": {
-      "4338": {
+      "15162": {
        "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "1520": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
+      },
+      "15215": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "1645": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "213545": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "248692": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "248710": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "3208": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "3964": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "4306": {
+       "drops": 3,
        "max": 3,
+       "min": 2,
+       "qty": 7
+      },
+      "4338": {
+       "drops": 2,
+       "max": 4,
        "min": 3,
-       "qty": 3
+       "qty": 7
+      },
+      "6149": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
       },
       "7992": {
        "drops": 1,
        "max": 1,
        "min": 1,
        "qty": 1
+      },
+      "8151": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
       }
      },
-     "kills": 2,
-     "lootable": 2,
+     "kills": 21,
+     "lootable": 21,
      "money": {
-      "copper": 319,
-      "drops": 1,
-      "max": 319,
-      "min": 319
+      "copper": 12126,
+      "drops": 16,
+      "max": 1365,
+      "min": 220
      },
-     "opened": 2
+     "opened": 21
     }
    },
    "from": {
@@ -156165,6 +158503,9 @@
     },
     "492a19c11587dae1": {
      "5": 1
+    },
+    "4a61332736d33aae": {
+     "5": 19
     },
     "everloot-1340189e": 13
    },
@@ -156530,18 +158871,27 @@
        "max": 1,
        "min": 1,
        "qty": 1
+      },
+      "10802": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
       }
      },
-     "kills": 1,
-     "lootable": 1,
+     "kills": 2,
+     "lootable": 2,
      "money": {
       "copper": 0,
       "drops": 0
      },
-     "opened": 1
+     "opened": 2
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "5": 1
+    },
     "54d05d4a9fb9a4d0": {
      "5": 1
     },
@@ -156558,18 +158908,27 @@
        "max": 1,
        "min": 1,
        "qty": 1
+      },
+      "10837": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
       }
      },
-     "kills": 1,
-     "lootable": 1,
+     "kills": 2,
+     "lootable": 2,
      "money": {
       "copper": 0,
       "drops": 0
      },
-     "opened": 1
+     "opened": 2
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "5": 1
+    },
     "54d05d4a9fb9a4d0": {
      "5": 1
     }
@@ -156596,17 +158955,27 @@
      "opened": 1
     },
     "5": {
-     "items": {},
-     "kills": 1,
-     "lootable": 1,
+     "items": {
+      "10808": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 2,
+     "lootable": 2,
      "money": {
       "copper": 0,
       "drops": 0
      },
-     "opened": 1
+     "opened": 2
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "5": 1
+    },
     "54d05d4a9fb9a4d0": {
      "5": 1
     },
@@ -156632,9 +159001,35 @@
       "drops": 0
      },
      "opened": 1
+    },
+    "5": {
+     "items": {
+      "1520": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "3972": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "5": 1
+    },
     "everloot-af45b065": 1
    },
    "maps": {}
@@ -156657,10 +159052,87 @@
       "drops": 0
      },
      "opened": 1
+    },
+    "5": {
+     "items": {
+      "10786": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "5": 1
+    },
     "everloot-af45b065": 1
+   },
+   "maps": {}
+  },
+  "5713": {
+   "buckets": {
+    "5": {
+     "items": {},
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 1457,
+      "drops": 1,
+      "max": 1457,
+      "min": 1457
+     },
+     "opened": 1
+    }
+   },
+   "from": {
+    "4a61332736d33aae": {
+     "5": 1
+    }
+   },
+   "maps": {}
+  },
+  "5714": {
+   "buckets": {
+    "5": {
+     "items": {
+      "10078": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "4338": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 366,
+      "drops": 1,
+      "max": 366,
+      "min": 366
+     },
+     "opened": 1
+    }
+   },
+   "from": {
+    "4a61332736d33aae": {
+     "5": 1
+    }
    },
    "maps": {}
   },
@@ -156682,9 +159154,24 @@
       "drops": 0
      },
      "opened": 1
+    },
+    "5": {
+     "items": {},
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 1019,
+      "drops": 1,
+      "max": 1019,
+      "min": 1019
+     },
+     "opened": 1
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "5": 1
+    },
     "everloot-af45b065": 1
    },
    "maps": {}
@@ -156707,9 +159194,24 @@
       "drops": 0
      },
      "opened": 1
+    },
+    "5": {
+     "items": {},
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 743,
+      "drops": 1,
+      "max": 743,
+      "min": 743
+     },
+     "opened": 1
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "5": 1
+    },
     "everloot-af45b065": 1
    },
    "maps": {}
@@ -156723,18 +159225,29 @@
        "max": 1,
        "min": 1,
        "qty": 1
+      },
+      "1520": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
       }
      },
-     "kills": 1,
-     "lootable": 1,
+     "kills": 2,
+     "lootable": 2,
      "money": {
-      "copper": 0,
-      "drops": 0
+      "copper": 511,
+      "drops": 1,
+      "max": 511,
+      "min": 511
      },
-     "opened": 1
+     "opened": 2
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "5": 1
+    },
     "54d05d4a9fb9a4d0": {
      "5": 1
     }
@@ -156752,18 +159265,21 @@
        "qty": 1
       }
      },
-     "kills": 1,
-     "lootable": 1,
+     "kills": 2,
+     "lootable": 2,
      "money": {
       "copper": 1261,
       "drops": 1,
       "max": 1261,
       "min": 1261
      },
-     "opened": 1
+     "opened": 2
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "5": 1
+    },
     "54d05d4a9fb9a4d0": {
      "5": 1
     }
@@ -156779,18 +159295,29 @@
        "max": 1,
        "min": 1,
        "qty": 1
+      },
+      "12466": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
       }
      },
-     "kills": 1,
-     "lootable": 1,
+     "kills": 2,
+     "lootable": 2,
      "money": {
-      "copper": 0,
-      "drops": 0
+      "copper": 746,
+      "drops": 1,
+      "max": 746,
+      "min": 746
      },
-     "opened": 1
+     "opened": 2
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "5": 1
+    },
     "54d05d4a9fb9a4d0": {
      "5": 1
     }
@@ -156815,9 +159342,22 @@
       "drops": 0
      },
      "opened": 1
+    },
+    "5": {
+     "items": {},
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "5": 1
+    },
     "everloot-af45b065": 1
    },
    "maps": {},
@@ -159980,6 +162520,74 @@
     }
    }
   },
+  "5977": {
+   "buckets": {
+    "1": {
+     "items": {
+      "14047": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 2,
+     "lootable": 2,
+     "money": {
+      "copper": 964,
+      "drops": 2,
+      "max": 739,
+      "min": 225
+     },
+     "opened": 2
+    }
+   },
+   "from": {
+    "4a61332736d33aae": 2
+   },
+   "maps": {
+    "1419": 2
+   },
+   "maxLevel": 54,
+   "minLevel": 53,
+   "name": "Dreadmaul Mauler",
+   "spots": {
+    "1419": {
+     "1170": 2
+    }
+   }
+  },
+  "5978": {
+   "buckets": {
+    "1": {
+     "items": {},
+     "kills": 3,
+     "lootable": 3,
+     "money": {
+      "copper": 1865,
+      "drops": 3,
+      "max": 686,
+      "min": 517
+     },
+     "opened": 3
+    }
+   },
+   "from": {
+    "4a61332736d33aae": 3
+   },
+   "maps": {
+    "1419": 3
+   },
+   "maxLevel": 55,
+   "minLevel": 54,
+   "name": "Dreadmaul Warlock",
+   "spots": {
+    "1419": {
+     "1220": 2,
+     "1221": 1
+    }
+   }
+  },
   "598": {
    "buckets": {
     "1": {
@@ -160059,10 +162667,10 @@
     "1": {
      "items": {
       "12037": {
-       "drops": 4,
+       "drops": 6,
        "max": 1,
        "min": 1,
-       "qty": 4
+       "qty": 6
       },
       "12207": {
        "drops": 3,
@@ -160071,16 +162679,16 @@
        "qty": 3
       },
       "1464": {
-       "drops": 1,
+       "drops": 2,
        "max": 1,
        "min": 1,
-       "qty": 1
+       "qty": 2
       },
       "3404": {
-       "drops": 6,
+       "drops": 7,
        "max": 1,
        "min": 1,
-       "qty": 6
+       "qty": 7
       },
       "8146": {
        "drops": 1,
@@ -160089,26 +162697,36 @@
        "qty": 1
       },
       "8168": {
-       "drops": 5,
+       "drops": 6,
        "max": 1,
        "min": 1,
-       "qty": 5
+       "qty": 6
       }
      },
-     "kills": 9,
-     "lootable": 9,
+     "kills": 11,
+     "lootable": 11,
      "money": {
       "copper": 0,
       "drops": 0
      },
-     "opened": 9
+     "opened": 11
     }
    },
    "from": {
+    "4a61332736d33aae": 2,
     "everloot-cde2ce19": 9
    },
-   "maps": {},
-   "name": "Black Slayer"
+   "maps": {
+    "1419": 2
+   },
+   "maxLevel": 48,
+   "minLevel": 48,
+   "name": "Black Slayer",
+   "spots": {
+    "1419": {
+     "1368": 2
+    }
+   }
   },
   "5984": {
    "buckets": {
@@ -160245,23 +162863,24 @@
        "qty": 1
       }
      },
-     "kills": 16,
-     "lootable": 16,
+     "kills": 17,
+     "lootable": 17,
      "money": {
       "copper": 0,
       "drops": 0
      },
-     "opened": 16
+     "opened": 17
     }
    },
    "from": {
+    "4a61332736d33aae": 1,
     "eglink": 1,
     "everloot-cde2ce19": 15
    },
    "maps": {
-    "1419": 1
+    "1419": 2
    },
-   "maxLevel": 50,
+   "maxLevel": 51,
    "minLevel": 50,
    "name": "Scorpok Stinger",
    "skins": {
@@ -160293,28 +162912,60 @@
    },
    "spots": {
     "1419": {
-     "1264": 1
+     "1264": 1,
+     "1472": 1
     }
    }
   },
   "5990": {
    "buckets": {
     "1": {
-     "items": {},
-     "kills": 2,
-     "lootable": 2,
+     "items": {
+      "11386": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "11387": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "8146": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 5,
+     "lootable": 5,
      "money": {
       "copper": 0,
       "drops": 0
      },
-     "opened": 2
+     "opened": 5
     }
    },
    "from": {
+    "4a61332736d33aae": 3,
     "everloot-cde2ce19": 2
    },
-   "maps": {},
-   "name": "Redstone Basilisk"
+   "maps": {
+    "1419": 3
+   },
+   "maxLevel": 48,
+   "minLevel": 47,
+   "name": "Redstone Basilisk",
+   "spots": {
+    "1419": {
+     "1414": 1,
+     "1415": 1,
+     "1563": 1
+    }
+   }
   },
   "5991": {
    "buckets": {
@@ -160338,22 +162989,23 @@
       }
      },
      "kills": 8,
-     "lootable": 4,
+     "lootable": 5,
      "money": {
       "copper": 0,
       "drops": 0
      },
-     "opened": 4
+     "opened": 5
     }
    },
    "from": {
+    "4a61332736d33aae": 1,
     "eglink": 2,
     "everloot-cde2ce19": 3
    },
    "maps": {
-    "1419": 2
+    "1419": 3
    },
-   "maxLevel": 51,
+   "maxLevel": 52,
    "minLevel": 51,
    "name": "Redstone Crystalhide",
    "skins": {
@@ -160375,6 +163027,7 @@
    "spots": {
     "1419": {
      "1267": 1,
+     "1268": 1,
      "1269": 1,
      "1371": 1
     }
@@ -160383,31 +163036,12 @@
   "5992": {
    "buckets": {
     "1": {
-     "items": {},
-     "kills": 4,
-     "lootable": 4,
-     "money": {
-      "copper": 0,
-      "drops": 0
-     },
-     "opened": 4
-    }
-   },
-   "from": {
-    "everloot-cde2ce19": 4
-   },
-   "maps": {},
-   "name": "Ashmane Boar"
-  },
-  "5993": {
-   "buckets": {
-    "1": {
      "items": {
-      "3403": {
-       "drops": 1,
+      "2295": {
+       "drops": 2,
        "max": 1,
        "min": 1,
-       "qty": 1
+       "qty": 2
       }
      },
      "kills": 7,
@@ -160416,17 +163050,62 @@
       "copper": 0,
       "drops": 0
      },
-     "opened": 6
+     "opened": 7
     }
    },
    "from": {
+    "4a61332736d33aae": 3,
+    "everloot-cde2ce19": 4
+   },
+   "maps": {
+    "1419": 3
+   },
+   "maxLevel": 49,
+   "minLevel": 48,
+   "name": "Ashmane Boar",
+   "spots": {
+    "1419": {
+     "1365": 1,
+     "1414": 1,
+     "1513": 1
+    }
+   }
+  },
+  "5993": {
+   "buckets": {
+    "1": {
+     "items": {
+      "2295": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "3403": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 21,
+     "lootable": 14,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 7
+    }
+   },
+   "from": {
+    "4a61332736d33aae": 2,
     "eglink": 1,
     "everloot-cde2ce19": 6
    },
    "maps": {
-    "1419": 1
+    "1419": 3
    },
-   "maxLevel": 52,
+   "maxLevel": 53,
    "minLevel": 52,
    "name": "Helboar",
    "skins": {
@@ -160455,7 +163134,8 @@
      "1219": 1,
      "1269": 1,
      "1318": 1,
-     "1319": 2,
+     "1319": 3,
+     "1320": 1,
      "1370": 2
     }
    }
@@ -160630,32 +163310,291 @@
   },
   "6004": {
    "buckets": {
-    "2": {
-     "items": {},
-     "kills": 2,
-     "lootable": 2,
-     "money": {
-      "copper": 0,
-      "drops": 0
+    "1": {
+     "items": {
+      "4425": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
      },
-     "opened": 0
+     "kills": 7,
+     "lootable": 7,
+     "money": {
+      "copper": 1783,
+      "drops": 7,
+      "max": 384,
+      "min": 112
+     },
+     "opened": 7
+    },
+    "2": {
+     "items": {
+      "14047": {
+       "drops": 1,
+       "max": 2,
+       "min": 2,
+       "qty": 2
+      },
+      "15280": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 8,
+     "lootable": 8,
+     "money": {
+      "copper": 2623,
+      "drops": 6,
+      "max": 644,
+      "min": 186
+     },
+     "opened": 6
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "1": 7,
+     "2": 6
+    },
     "8abf3140bc3710c5": {
      "2": 2
     }
    },
    "maps": {
-    "1419": 6
+    "1419": 24
    },
    "maxLevel": 52,
    "minLevel": 51,
    "name": "Shadowsworn Cultist",
    "spots": {
     "1419": {
-     "1616": 5,
+     "1565": 1,
+     "1566": 1,
+     "1569": 1,
+     "1570": 2,
+     "1571": 3,
+     "1573": 1,
+     "1574": 1,
+     "1615": 1,
+     "1616": 6,
+     "1617": 2,
+     "1623": 4,
      "1665": 1
+    }
+   }
+  },
+  "6005": {
+   "buckets": {
+    "1": {
+     "items": {},
+     "kills": 2,
+     "lootable": 2,
+     "money": {
+      "copper": 1004,
+      "drops": 2,
+      "max": 508,
+      "min": 496
+     },
+     "opened": 2
+    },
+    "2": {
+     "items": {},
+     "kills": 4,
+     "lootable": 4,
+     "money": {
+      "copper": 1534,
+      "drops": 4,
+      "max": 708,
+      "min": 127
+     },
+     "opened": 4
+    }
+   },
+   "from": {
+    "4a61332736d33aae": {
+     "1": 2,
+     "2": 4
+    }
+   },
+   "maps": {
+    "1419": 7
+   },
+   "maxLevel": 53,
+   "minLevel": 52,
+   "name": "Shadowsworn Thug",
+   "spots": {
+    "1419": {
+     "1520": 1,
+     "1570": 2,
+     "1571": 1,
+     "1572": 1,
+     "1617": 2
+    }
+   }
+  },
+  "6006": {
+   "buckets": {
+    "1": {
+     "items": {
+      "14047": {
+       "drops": 3,
+       "max": 2,
+       "min": 1,
+       "qty": 5
+      }
+     },
+     "kills": 4,
+     "lootable": 4,
+     "money": {
+      "copper": 2056,
+      "drops": 4,
+      "max": 717,
+      "min": 300
+     },
+     "opened": 4
+    },
+    "2": {
+     "items": {
+      "14047": {
+       "drops": 1,
+       "max": 2,
+       "min": 2,
+       "qty": 2
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 238,
+      "drops": 1,
+      "max": 238,
+      "min": 238
+     },
+     "opened": 1
+    }
+   },
+   "from": {
+    "4a61332736d33aae": {
+     "1": 4,
+     "2": 1
+    }
+   },
+   "maps": {
+    "1419": 9
+   },
+   "maxLevel": 53,
+   "minLevel": 52,
+   "name": "Shadowsworn Adept",
+   "spots": {
+    "1419": {
+     "1564": 1,
+     "1566": 1,
+     "1570": 1,
+     "1571": 1,
+     "1572": 1,
+     "1617": 2,
+     "1623": 2
+    }
+   }
+  },
+  "6007": {
+   "buckets": {
+    "1": {
+     "items": {},
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 301,
+      "drops": 1,
+      "max": 301,
+      "min": 301
+     },
+     "opened": 1
+    }
+   },
+   "from": {
+    "4a61332736d33aae": 1
+   },
+   "maps": {
+    "1419": 1
+   },
+   "maxLevel": 53,
+   "minLevel": 53,
+   "name": "Shadowsworn Enforcer",
+   "spots": {
+    "1419": {
+     "1120": 1
+    }
+   }
+  },
+  "6008": {
+   "buckets": {
+    "1": {
+     "items": {},
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 586,
+      "drops": 1,
+      "max": 586,
+      "min": 586
+     },
+     "opened": 1
+    }
+   },
+   "from": {
+    "4a61332736d33aae": 1
+   },
+   "maps": {
+    "1419": 1
+   },
+   "maxLevel": 54,
+   "minLevel": 53,
+   "name": "Shadowsworn Warlock",
+   "spots": {
+    "1419": {
+     "1120": 1
+    }
+   }
+  },
+  "6009": {
+   "buckets": {
+    "1": {
+     "items": {
+      "14047": {
+       "drops": 1,
+       "max": 2,
+       "min": 2,
+       "qty": 2
+      }
+     },
+     "kills": 2,
+     "lootable": 2,
+     "money": {
+      "copper": 989,
+      "drops": 2,
+      "max": 609,
+      "min": 380
+     },
+     "opened": 2
+    }
+   },
+   "from": {
+    "4a61332736d33aae": 2
+   },
+   "maps": {
+    "1419": 2
+   },
+   "maxLevel": 55,
+   "minLevel": 54,
+   "name": "Shadowsworn Dreadweaver",
+   "spots": {
+    "1419": {
+     "1119": 2
     }
    }
   },
@@ -161432,27 +164371,32 @@
        "qty": 1
       }
      },
-     "kills": 2,
-     "lootable": 2,
+     "kills": 5,
+     "lootable": 3,
      "money": {
-      "copper": 0,
-      "drops": 0
+      "copper": 302,
+      "drops": 1,
+      "max": 302,
+      "min": 302
      },
-     "opened": 1
+     "opened": 2
     }
    },
    "from": {
+    "4a61332736d33aae": 3,
     "df39cd67c5f68f1a": 2
    },
    "maps": {
-    "1447": 2
+    "1447": 5
    },
    "maxLevel": 54,
    "minLevel": 53,
    "name": "Arkkoran Clacker",
    "spots": {
     "1447": {
-     "1916": 2
+     "1818": 1,
+     "1916": 2,
+     "2017": 2
     }
    }
   },
@@ -161465,29 +164409,90 @@
        "max": 1,
        "min": 1,
        "qty": 1
+      },
+      "8959": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
       }
      },
-     "kills": 1,
-     "lootable": 1,
+     "kills": 2,
+     "lootable": 2,
      "money": {
-      "copper": 0,
-      "drops": 0
+      "copper": 175,
+      "drops": 1,
+      "max": 175,
+      "min": 175
      },
-     "opened": 1
+     "opened": 2
     }
    },
    "from": {
+    "4a61332736d33aae": 1,
     "df39cd67c5f68f1a": 1
    },
    "maps": {
-    "1447": 1
+    "1447": 2
    },
    "maxLevel": 54,
    "minLevel": 53,
    "name": "Arkkoran Muckdweller",
    "spots": {
     "1447": {
+     "1818": 1,
      "1865": 1
+    }
+   }
+  },
+  "6144": {
+   "buckets": {
+    "2": {
+     "items": {
+      "13819": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "7973": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "8959": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 1069,
+      "drops": 1,
+      "max": 1069,
+      "min": 1069
+     },
+     "opened": 1
+    }
+   },
+   "from": {
+    "4a61332736d33aae": {
+     "2": 1
+    }
+   },
+   "maps": {
+    "1447": 1
+   },
+   "maxLevel": 55,
+   "minLevel": 54,
+   "name": "Son of Arkkoroc",
+   "spots": {
+    "1447": {
+     "1330": 1
     }
    }
   },
@@ -161815,13 +164820,37 @@
       "min": 206
      },
      "opened": 3
+    },
+    "2": {
+     "items": {},
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 215,
+      "drops": 1,
+      "max": 215,
+      "min": 215
+     },
+     "opened": 1
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "2": 1
+    },
     "everloot-cde2ce19": 3
    },
-   "maps": {},
-   "name": "Spitelash Warrior"
+   "maps": {
+    "1447": 1
+   },
+   "maxLevel": 47,
+   "minLevel": 47,
+   "name": "Spitelash Warrior",
+   "spots": {
+    "1447": {
+     "830": 1
+    }
+   }
   },
   "6193": {
    "buckets": {
@@ -163949,28 +166978,54 @@
        "qty": 3
       }
      },
-     "kills": 6,
+     "kills": 9,
      "lootable": 6,
      "money": {
       "copper": 0,
       "drops": 0
      },
      "opened": 6
+    },
+    "2": {
+     "items": {
+      "5569": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
+      }
+     },
+     "kills": 2,
+     "lootable": 2,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 2
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "1": 3,
+     "2": 2
+    },
     "df39cd67c5f68f1a": 6
    },
    "maps": {
-    "1447": 6
+    "1447": 12
    },
    "maxLevel": 53,
    "minLevel": 52,
    "name": "Wavethrasher",
    "spots": {
     "1447": {
+     "1321": 1,
+     "1616": 1,
+     "1767": 2,
+     "1817": 1,
      "2064": 1,
      "2115": 1,
+     "2116": 1,
      "2165": 1,
      "2210": 1,
      "2212": 1,
@@ -164063,13 +167118,35 @@
       "drops": 0
      },
      "opened": 4
+    },
+    "2": {
+     "items": {
+      "7973": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 176,
+      "drops": 1,
+      "max": 176,
+      "min": 176
+     },
+     "opened": 1
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "2": 1
+    },
     "df39cd67c5f68f1a": 6
    },
    "maps": {
-    "1447": 6
+    "1447": 7
    },
    "maxLevel": 55,
    "minLevel": 54,
@@ -164077,6 +167154,7 @@
    "spots": {
     "1447": {
      "1146": 1,
+     "1333": 1,
      "1437": 1,
      "1536": 1,
      "1592": 1,
@@ -164103,19 +167181,42 @@
       "drops": 0
      },
      "opened": 2
+    },
+    "2": {
+     "items": {
+      "7973": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 595,
+      "drops": 1,
+      "max": 595,
+      "min": 595
+     },
+     "opened": 1
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "2": 1
+    },
     "df39cd67c5f68f1a": 2
    },
    "maps": {
-    "1447": 2
+    "1447": 3
    },
    "maxLevel": 55,
    "minLevel": 54,
    "name": "Storm Bay Oracle",
    "spots": {
     "1447": {
+     "1333": 1,
      "1548": 1,
      "1589": 1
     }
@@ -164190,26 +167291,30 @@
        "qty": 1
       }
      },
-     "kills": 3,
-     "lootable": 3,
+     "kills": 4,
+     "lootable": 4,
      "money": {
-      "copper": 0,
-      "drops": 0
+      "copper": 398,
+      "drops": 1,
+      "max": 398,
+      "min": 398
      },
-     "opened": 1
+     "opened": 2
     }
    },
    "from": {
+    "4a61332736d33aae": 1,
     "df39cd67c5f68f1a": 3
    },
    "maps": {
-    "1447": 3
+    "1447": 4
    },
    "maxLevel": 52,
    "minLevel": 50,
    "name": "Storm Bay Warrior",
    "spots": {
     "1447": {
+     "1418": 1,
      "2056": 1,
      "2211": 1,
      "2213": 1
@@ -165770,15 +168875,21 @@
       "4099": {
        "drops": 3,
        "qty": 3
+      },
+      "4558": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
       }
      },
-     "kills": 12,
+     "kills": 14,
      "lootable": 12,
      "money": {
       "copper": 0,
       "drops": 0
      },
-     "opened": 8
+     "opened": 9
     },
     "2": {
      "items": {},
@@ -165795,11 +168906,12 @@
     "492a19c11587dae1": {
      "2": 9
     },
+    "4a61332736d33aae": 2,
     "eglink": 9,
     "everloot-af45b065": 1
    },
    "maps": {
-    "1449": 22
+    "1449": 24
    },
    "maxLevel": 52,
    "minLevel": 51,
@@ -165826,10 +168938,10 @@
    },
    "spots": {
     "1449": {
-     "1558": 6,
+     "1558": 7,
      "1559": 1,
      "1607": 5,
-     "1608": 7,
+     "1608": 8,
      "1610": 1,
      "1656": 1,
      "1657": 1,
@@ -165848,7 +168960,7 @@
        "qty": 2
       }
      },
-     "kills": 14,
+     "kills": 16,
      "lootable": 13,
      "money": {
       "copper": 0,
@@ -165871,11 +168983,12 @@
     "492a19c11587dae1": {
      "2": 10
     },
+    "4a61332736d33aae": 1,
     "eglink": 6,
     "everloot-af45b065": 2
    },
    "maps": {
-    "1449": 21
+    "1449": 22
    },
    "maxLevel": 51,
    "minLevel": 50,
@@ -165899,7 +169012,7 @@
      "1508": 4,
      "1558": 3,
      "1607": 3,
-     "1608": 1,
+     "1608": 2,
      "1657": 1,
      "1658": 2,
      "1707": 4,
@@ -165922,17 +169035,17 @@
        "qty": 1
       }
      },
-     "kills": 15,
-     "lootable": 13,
+     "kills": 17,
+     "lootable": 14,
      "money": {
       "copper": 0,
       "drops": 0
      },
-     "opened": 10
+     "opened": 11
     },
     "2": {
      "items": {},
-     "kills": 13,
+     "kills": 14,
      "lootable": 12,
      "money": {
       "copper": 0,
@@ -165945,11 +169058,15 @@
     "492a19c11587dae1": {
      "2": 13
     },
+    "4a61332736d33aae": {
+     "1": 2,
+     "2": 1
+    },
     "eglink": 9,
     "everloot-af45b065": 2
    },
    "maps": {
-    "1449": 26
+    "1449": 29
    },
    "maxLevel": 53,
    "minLevel": 52,
@@ -165973,9 +169090,9 @@
      "1558": 3,
      "1559": 1,
      "1607": 5,
-     "1608": 3,
+     "1608": 4,
      "1657": 4,
-     "1658": 4,
+     "1658": 6,
      "1707": 3,
      "1708": 1
     }
@@ -165985,6 +169102,12 @@
    "buckets": {
     "1": {
      "items": {
+      "10286": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
+      },
       "4608": {
        "drops": 1,
        "max": 1,
@@ -165992,34 +169115,55 @@
        "qty": 1
       }
      },
-     "kills": 8,
-     "lootable": 8,
+     "kills": 13,
+     "lootable": 13,
      "money": {
-      "copper": 1363,
-      "drops": 5
+      "copper": 3824,
+      "drops": 11,
+      "max": 621,
+      "min": 165
      },
-     "opened": 6
+     "opened": 12
     },
     "2": {
-     "items": {},
-     "kills": 9,
-     "lootable": 9,
-     "money": {
-      "copper": 0,
-      "drops": 0
+     "items": {
+      "248712": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "3820": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
      },
-     "opened": 0
+     "kills": 12,
+     "lootable": 12,
+     "money": {
+      "copper": 851,
+      "drops": 3,
+      "max": 372,
+      "min": 166
+     },
+     "opened": 3
     }
    },
    "from": {
     "492a19c11587dae1": {
      "2": 9
     },
+    "4a61332736d33aae": {
+     "2": 3
+    },
+    "9d2add1cfd46ebf0": 6,
     "eglink": 5,
     "everloot-af45b065": 1
    },
    "maps": {
-    "1449": 17
+    "1449": 26
    },
    "maxLevel": 51,
    "minLevel": 50,
@@ -166028,8 +169172,8 @@
     "1449": {
      "1166": 3,
      "1167": 1,
-     "1215": 3,
-     "1216": 2,
+     "1215": 4,
+     "1216": 4,
      "1264": 1,
      "1464": 1,
      "1512": 1,
@@ -166043,35 +169187,79 @@
    "buckets": {
     "1": {
      "items": {
+      "10286": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
       "12803": {
        "drops": 1,
        "qty": 1
-      }
-     },
-     "kills": 2,
-     "lootable": 2,
-     "money": {
-      "copper": 676,
-      "drops": 2
-     },
-     "opened": 2
-    },
-    "2": {
-     "items": {
-      "10286": {
+      },
+      "13816": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "785": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "8948": {
        "drops": 1,
        "max": 1,
        "min": 1,
        "qty": 1
       }
      },
-     "kills": 33,
-     "lootable": 33,
+     "kills": 22,
+     "lootable": 22,
      "money": {
-      "copper": 127,
-      "drops": 1,
-      "max": 127,
+      "copper": 9096,
+      "drops": 22,
+      "max": 715,
+      "min": 105
+     },
+     "opened": 22
+    },
+    "2": {
+     "items": {
+      "10286": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
+      },
+      "3998": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 36,
+     "lootable": 36,
+     "money": {
+      "copper": 1297,
+      "drops": 4,
+      "max": 452,
       "min": 127
+     },
+     "opened": 4
+    },
+    "3": {
+     "items": {},
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 494,
+      "drops": 1,
+      "max": 494,
+      "min": 494
      },
      "opened": 1
     }
@@ -166080,10 +169268,16 @@
     "492a19c11587dae1": {
      "2": 33
     },
+    "4a61332736d33aae": {
+     "1": 8,
+     "2": 3,
+     "3": 1
+    },
+    "9d2add1cfd46ebf0": 12,
     "eglink": 2
    },
    "maps": {
-    "1449": 36
+    "1449": 60
    },
    "maxLevel": 54,
    "minLevel": 52,
@@ -166097,16 +169291,21 @@
      "1061": 2,
      "1107": 6,
      "1108": 1,
-     "1109": 1,
+     "1109": 4,
      "1110": 1,
-     "1157": 1,
+     "1157": 3,
      "1158": 2,
      "1159": 4,
-     "1208": 1,
+     "1160": 1,
+     "1208": 2,
+     "1209": 1,
      "1210": 4,
+     "1211": 2,
+     "1213": 1,
      "1215": 1,
      "1261": 3,
      "1262": 3,
+     "1263": 1,
      "1264": 1,
      "1312": 3,
      "1313": 4
@@ -166118,41 +169317,95 @@
     "1": {
      "items": {
       "10286": {
-       "drops": 2,
-       "qty": 2
+       "drops": 5,
+       "max": 1,
+       "min": 1,
+       "qty": 5
+      },
+      "12803": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "13446": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "13818": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "3820": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "8836": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
       },
       "8948": {
        "drops": 1,
        "qty": 1
       }
      },
-     "kills": 3,
-     "lootable": 3,
+     "kills": 30,
+     "lootable": 30,
      "money": {
-      "copper": 1465,
-      "drops": 3
+      "copper": 14438,
+      "drops": 30,
+      "max": 713,
+      "min": 144
      },
-     "opened": 3
+     "opened": 30
     },
     "2": {
-     "items": {},
-     "kills": 24,
-     "lootable": 24,
-     "money": {
-      "copper": 0,
-      "drops": 0
+     "items": {
+      "10286": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "12803": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
+      }
      },
-     "opened": 0
+     "kills": 27,
+     "lootable": 27,
+     "money": {
+      "copper": 1209,
+      "drops": 3,
+      "max": 578,
+      "min": 293
+     },
+     "opened": 3
     }
    },
    "from": {
     "492a19c11587dae1": {
      "2": 24
     },
+    "4a61332736d33aae": {
+     "1": 8,
+     "2": 3
+    },
+    "9d2add1cfd46ebf0": 19,
     "eglink": 3
    },
    "maps": {
-    "1449": 27
+    "1449": 57
    },
    "maxLevel": 54,
    "minLevel": 53,
@@ -166160,17 +169413,22 @@
    "spots": {
     "1449": {
      "1058": 1,
-     "1059": 1,
+     "1059": 3,
      "1060": 1,
-     "1061": 1,
+     "1061": 2,
      "1108": 4,
      "1109": 2,
+     "1110": 1,
      "1158": 3,
      "1159": 3,
-     "1208": 1,
+     "1160": 1,
+     "1161": 2,
+     "1208": 2,
+     "1209": 1,
      "1210": 3,
      "1261": 4,
-     "1262": 5,
+     "1262": 6,
+     "1310": 1,
      "1312": 1,
      "1313": 2
     }
@@ -166197,7 +169455,7 @@
        "qty": 1
       }
      },
-     "kills": 12,
+     "kills": 14,
      "lootable": 12,
      "money": {
       "copper": 0,
@@ -166207,11 +169465,12 @@
     }
    },
    "from": {
+    "4a61332736d33aae": 1,
     "eglink": 6,
     "everloot-af45b065": 6
    },
    "maps": {
-    "1449": 12
+    "1449": 14
    },
    "maxLevel": 54,
    "minLevel": 53,
@@ -166223,9 +169482,11 @@
      "1173": 1,
      "1223": 1,
      "1224": 2,
+     "1226": 1,
      "1273": 1,
      "1274": 1,
-     "1325": 2
+     "1325": 2,
+     "1374": 1
     }
    }
   },
@@ -166394,6 +169655,34 @@
    "maps": {},
    "name": "Suffering Victim"
   },
+  "6549": {
+   "buckets": {
+    "1": {
+     "items": {},
+     "kills": 1,
+     "lootable": 0,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 0
+    }
+   },
+   "from": {
+    "4a61332736d33aae": 1
+   },
+   "maps": {
+    "1445": 1
+   },
+   "maxLevel": 40,
+   "minLevel": 40,
+   "name": "Demon of the Orb",
+   "spots": {
+    "1445": {
+     "1128": 1
+    }
+   }
+  },
   "6551": {
    "buckets": {
     "1": {
@@ -166451,7 +169740,7 @@
        "qty": 1
       }
      },
-     "kills": 3,
+     "kills": 4,
      "lootable": 2,
      "money": {
       "copper": 0,
@@ -166461,17 +169750,19 @@
     }
    },
    "from": {
+    "4a61332736d33aae": 1,
     "eglink": 2,
     "everloot-af45b065": 1
    },
    "maps": {
-    "1449": 3
+    "1449": 4
    },
    "maxLevel": 52,
    "minLevel": 51,
    "name": "Gorishi Worker",
    "spots": {
     "1449": {
+     "1240": 1,
      "1441": 1,
      "1442": 1
     }
@@ -166482,31 +169773,37 @@
     "1": {
      "items": {
       "6302": {
-       "drops": 1,
-       "qty": 1
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
       }
      },
-     "kills": 10,
+     "kills": 11,
      "lootable": 10,
      "money": {
       "copper": 0,
       "drops": 0
      },
-     "opened": 2
+     "opened": 5
     }
    },
    "from": {
+    "4a61332736d33aae": 4,
     "eglink": 5,
     "everloot-af45b065": 1
    },
    "maps": {
-    "1449": 6
+    "1449": 10
    },
    "maxLevel": 53,
    "minLevel": 51,
    "name": "Gorishi Reaver",
    "spots": {
     "1449": {
+     "1140": 1,
+     "1191": 2,
+     "1192": 1,
      "1241": 1,
      "1242": 1,
      "1288": 1,
@@ -166537,7 +169834,7 @@
        "qty": 2
       }
      },
-     "kills": 12,
+     "kills": 20,
      "lootable": 12,
      "money": {
       "copper": 0,
@@ -166547,18 +169844,20 @@
     }
    },
    "from": {
+    "4a61332736d33aae": 2,
     "eglink": 3,
     "everloot-af45b065": 6
    },
    "maps": {
-    "1449": 9
+    "1449": 11
    },
    "maxLevel": 53,
    "minLevel": 52,
    "name": "Gorishi Stinger",
    "spots": {
     "1449": {
-     "1240": 1,
+     "1191": 1,
+     "1240": 2,
      "1241": 2,
      "1242": 2,
      "1289": 1,
@@ -166576,6 +169875,12 @@
        "min": 1,
        "qty": 1
       },
+      "6300": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
       "6302": {
        "drops": 1,
        "max": 1,
@@ -166583,21 +169888,22 @@
        "qty": 1
       }
      },
-     "kills": 8,
+     "kills": 10,
      "lootable": 8,
      "money": {
       "copper": 0,
       "drops": 0
      },
-     "opened": 4
+     "opened": 5
     }
    },
    "from": {
+    "4a61332736d33aae": 2,
     "eglink": 2,
     "everloot-af45b065": 3
    },
    "maps": {
-    "1449": 5
+    "1449": 7
    },
    "maxLevel": 53,
    "minLevel": 52,
@@ -166605,8 +169911,9 @@
    "spots": {
     "1449": {
      "1191": 1,
+     "1192": 1,
      "1240": 1,
-     "1242": 1,
+     "1242": 2,
      "1289": 1
     }
    }
@@ -169898,6 +173205,70 @@
    },
    "maps": {}
   },
+  "7025": {
+   "buckets": {
+    "1": {
+     "items": {},
+     "kills": 2,
+     "lootable": 2,
+     "money": {
+      "copper": 1160,
+      "drops": 2,
+      "max": 679,
+      "min": 481
+     },
+     "opened": 2
+    }
+   },
+   "from": {
+    "4a61332736d33aae": 2
+   },
+   "maps": {
+    "1428": 2
+   },
+   "maxLevel": 56,
+   "minLevel": 55,
+   "name": "Blackrock Soldier",
+   "spots": {
+    "1428": {
+     "1425": 1,
+     "1426": 1
+    }
+   }
+  },
+  "7027": {
+   "buckets": {
+    "3": {
+     "items": {},
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 254,
+      "drops": 1,
+      "max": 254,
+      "min": 254
+     },
+     "opened": 1
+    }
+   },
+   "from": {
+    "4a61332736d33aae": {
+     "3": 1
+    }
+   },
+   "maps": {
+    "1428": 2
+   },
+   "maxLevel": 57,
+   "minLevel": 56,
+   "name": "Blackrock Slayer",
+   "spots": {
+    "1428": {
+     "1028": 1,
+     "978": 1
+    }
+   }
+  },
   "703": {
    "buckets": {
     "1": {
@@ -169956,30 +173327,80 @@
    },
    "maps": {}
   },
-  "7032": {
+  "7031": {
    "buckets": {
     "1": {
-     "items": {},
+     "items": {
+      "4784": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "7912": {
+       "drops": 1,
+       "max": 2,
+       "min": 2,
+       "qty": 2
+      }
+     },
      "kills": 1,
-     "lootable": 0,
+     "lootable": 1,
      "money": {
       "copper": 0,
       "drops": 0
      },
-     "opened": 0
+     "opened": 1
     }
    },
    "from": {
-    "8abf3140bc3710c5": 1
+    "4a61332736d33aae": 1
    },
    "maps": {
     "1428": 1
+   },
+   "maxLevel": 51,
+   "minLevel": 51,
+   "name": "Obsidian Elemental",
+   "spots": {
+    "1428": {
+     "1478": 1
+    }
+   }
+  },
+  "7032": {
+   "buckets": {
+    "1": {
+     "items": {
+      "4784": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 2,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
+    }
+   },
+   "from": {
+    "4a61332736d33aae": 1,
+    "8abf3140bc3710c5": 1
+   },
+   "maps": {
+    "1428": 2
    },
    "maxLevel": 57,
    "minLevel": 55,
    "name": "Greater Obsidian Elemental",
    "spots": {
     "1428": {
+     "1374": 1,
      "1615": 1
     }
    }
@@ -170016,21 +173437,42 @@
       "min": 105
      },
      "opened": 7
+    },
+    "4": {
+     "items": {},
+     "kills": 2,
+     "lootable": 2,
+     "money": {
+      "copper": 237,
+      "drops": 1,
+      "max": 237,
+      "min": 237
+     },
+     "opened": 1
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "4": 2
+    },
     "54d05d4a9fb9a4d0": 6,
     "everloot-cde2ce19": 1
    },
    "maps": {
-    "1428": 6
+    "1428": 13
    },
    "maxLevel": 51,
    "minLevel": 50,
    "name": "Firegut Ogre",
    "spots": {
     "1428": {
-     "1878": 6
+     "1876": 1,
+     "1878": 6,
+     "2021": 2,
+     "2023": 1,
+     "2073": 1,
+     "2173": 1,
+     "2174": 1
     }
    }
   },
@@ -170054,13 +173496,52 @@
       "min": 211
      },
      "opened": 2
+    },
+    "4": {
+     "items": {
+      "14047": {
+       "drops": 1,
+       "max": 2,
+       "min": 2,
+       "qty": 2
+      }
+     },
+     "kills": 2,
+     "lootable": 2,
+     "money": {
+      "copper": 283,
+      "drops": 2,
+      "max": 152,
+      "min": 131
+     },
+     "opened": 2
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "4": 2
+    },
     "everloot-cde2ce19": 2
    },
-   "maps": {},
-   "name": "Firegut Ogre Mage"
+   "maps": {
+    "1428": 13
+   },
+   "maxLevel": 52,
+   "minLevel": 51,
+   "name": "Firegut Ogre Mage",
+   "spots": {
+    "1428": {
+     "1922": 4,
+     "1969": 1,
+     "1971": 1,
+     "2022": 2,
+     "2068": 1,
+     "2069": 1,
+     "2071": 1,
+     "2122": 1,
+     "2174": 1
+    }
+   }
   },
   "7035": {
    "buckets": {
@@ -170073,8 +173554,8 @@
        "qty": 1
       }
      },
-     "kills": 3,
-     "lootable": 3,
+     "kills": 4,
+     "lootable": 4,
      "money": {
       "copper": 833,
       "drops": 3,
@@ -170082,12 +173563,85 @@
       "min": 184
      },
      "opened": 3
+    },
+    "4": {
+     "items": {
+      "10238": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "14047": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "8315": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "8766": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "8952": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 9,
+     "lootable": 9,
+     "money": {
+      "copper": 2448,
+      "drops": 6,
+      "max": 609,
+      "min": 243
+     },
+     "opened": 7
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "4": 9
+    },
     "everloot-cde2ce19": 3
    },
-   "maps": {}
+   "maps": {
+    "1428": 27
+   },
+   "maxLevel": 53,
+   "minLevel": 52,
+   "name": "Firegut Brute",
+   "spots": {
+    "1428": {
+     "1922": 1,
+     "1969": 1,
+     "1970": 1,
+     "1971": 2,
+     "1972": 1,
+     "2019": 1,
+     "2020": 2,
+     "2021": 3,
+     "2022": 1,
+     "2023": 3,
+     "2024": 2,
+     "2069": 1,
+     "2070": 1,
+     "2072": 1,
+     "2073": 2,
+     "2074": 2,
+     "2123": 1,
+     "2125": 1
+    }
+   }
   },
   "7038": {
    "buckets": {
@@ -170208,13 +173762,35 @@
       "min": 1163
      },
      "opened": 2
+    },
+    "5": {
+     "items": {
+      "13825": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 4,
+     "lootable": 4,
+     "money": {
+      "copper": 2153,
+      "drops": 2,
+      "max": 1101,
+      "min": 1052
+     },
+     "opened": 2
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "5": 4
+    },
     "54d05d4a9fb9a4d0": 2
    },
    "maps": {
-    "1428": 2
+    "1428": 12
    },
    "maxLevel": 53,
    "minLevel": 52,
@@ -170222,7 +173798,15 @@
    "spots": {
     "1428": {
      "1930": 1,
-     "1932": 1
+     "1932": 1,
+     "2113": 1,
+     "2114": 2,
+     "2218": 2,
+     "2220": 1,
+     "2270": 1,
+     "2275": 1,
+     "2277": 1,
+     "2328": 1
     }
    }
   },
@@ -170239,13 +173823,26 @@
       "min": 1887
      },
      "opened": 2
+    },
+    "5": {
+     "items": {},
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 0
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "5": 1
+    },
     "54d05d4a9fb9a4d0": 2
    },
    "maps": {
-    "1428": 2
+    "1428": 10
    },
    "maxLevel": 54,
    "minLevel": 53,
@@ -170253,7 +173850,79 @@
    "spots": {
     "1428": {
      "1930": 1,
-     "1931": 1
+     "1931": 1,
+     "2113": 1,
+     "2164": 1,
+     "2170": 1,
+     "2218": 1,
+     "2219": 1,
+     "2269": 1,
+     "2275": 1,
+     "2276": 1
+    }
+   }
+  },
+  "7047": {
+   "buckets": {
+    "4": {
+     "items": {
+      "4460": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 2,
+     "lootable": 2,
+     "money": {
+      "copper": 880,
+      "drops": 2,
+      "max": 470,
+      "min": 410
+     },
+     "opened": 2
+    },
+    "5": {
+     "items": {},
+     "kills": 3,
+     "lootable": 3,
+     "money": {
+      "copper": 676,
+      "drops": 1,
+      "max": 676,
+      "min": 676
+     },
+     "opened": 1
+    }
+   },
+   "from": {
+    "4a61332736d33aae": {
+     "4": 2,
+     "5": 3
+    }
+   },
+   "maps": {
+    "1428": 15
+   },
+   "maxLevel": 52,
+   "minLevel": 51,
+   "name": "Black Broodling",
+   "spots": {
+    "1428": {
+     "2013": 1,
+     "2015": 1,
+     "2115": 1,
+     "2130": 1,
+     "2165": 1,
+     "2180": 1,
+     "2215": 2,
+     "2220": 1,
+     "2223": 1,
+     "2228": 1,
+     "2229": 1,
+     "2268": 2,
+     "2275": 1
     }
    }
   },
@@ -172294,27 +175963,57 @@
        "qty": 1
       },
       "1520": {
+       "drops": 4,
+       "max": 1,
+       "min": 1,
+       "qty": 4
+      },
+      "3928": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
+      },
+      "4004": {
        "drops": 1,
        "max": 1,
        "min": 1,
        "qty": 1
       },
-      "3928": {
+      "4306": {
+       "drops": 2,
+       "max": 3,
+       "min": 2,
+       "qty": 5
+      },
+      "4338": {
+       "drops": 4,
+       "max": 4,
+       "min": 2,
+       "qty": 10
+      },
+      "4599": {
+       "drops": 5,
+       "max": 1,
+       "min": 1,
+       "qty": 5
+      },
+      "9243": {
        "drops": 1,
        "max": 1,
        "min": 1,
        "qty": 1
       }
      },
-     "kills": 4,
-     "lootable": 4,
+     "kills": 16,
+     "lootable": 16,
      "money": {
-      "copper": 1115,
-      "drops": 1,
-      "max": 1115,
-      "min": 1115
+      "copper": 9897,
+      "drops": 12,
+      "max": 1175,
+      "min": 398
      },
-     "opened": 4
+     "opened": 16
     }
    },
    "from": {
@@ -172323,6 +176022,9 @@
     },
     "492a19c11587dae1": {
      "5": 2
+    },
+    "4a61332736d33aae": {
+     "5": 12
     },
     "everloot-1340189e": 16
    },
@@ -172356,21 +176058,37 @@
      "opened": 1
     },
     "5": {
-     "items": {},
-     "kills": 1,
-     "lootable": 1,
-     "money": {
-      "copper": 1337,
-      "drops": 1,
-      "max": 1337,
-      "min": 1337
+     "items": {
+      "1520": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "8151": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
      },
-     "opened": 1
+     "kills": 3,
+     "lootable": 3,
+     "money": {
+      "copper": 2491,
+      "drops": 3,
+      "max": 1337,
+      "min": 221
+     },
+     "opened": 3
     }
    },
    "from": {
     "492a19c11587dae1": {
      "5": 1
+    },
+    "4a61332736d33aae": {
+     "5": 2
     },
     "everloot-1340189e": 1
    },
@@ -172422,8 +176140,30 @@
    "maps": {}
   },
   "7268": {
-   "buckets": {},
-   "from": {},
+   "buckets": {
+    "5": {
+     "items": {
+      "6826": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
+      }
+     },
+     "kills": 2,
+     "lootable": 2,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 2
+    }
+   },
+   "from": {
+    "4a61332736d33aae": {
+     "5": 2
+    }
+   },
    "maps": {},
    "skins": {
     "from": {
@@ -172470,9 +176210,47 @@
       "drops": 0
      },
      "opened": 9
+    },
+    "5": {
+     "items": {
+      "15380": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "15617": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "6300": {
+       "drops": 3,
+       "max": 1,
+       "min": 1,
+       "qty": 3
+      },
+      "6302": {
+       "drops": 3,
+       "max": 1,
+       "min": 1,
+       "qty": 3
+      }
+     },
+     "kills": 12,
+     "lootable": 12,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 12
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "5": 12
+    },
     "everloot-1340189e": 9
    },
    "maps": {}
@@ -172505,20 +176283,37 @@
        "max": 1,
        "min": 1,
        "qty": 1
+      },
+      "254106": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "274642": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
       }
      },
-     "kills": 1,
-     "lootable": 1,
+     "kills": 4,
+     "lootable": 4,
      "money": {
-      "copper": 0,
-      "drops": 0
+      "copper": 963,
+      "drops": 1,
+      "max": 963,
+      "min": 963
      },
-     "opened": 1
+     "opened": 4
     }
    },
    "from": {
     "48fe5d25ae30950c": {
      "5": 1
+    },
+    "4a61332736d33aae": {
+     "5": 3
     },
     "everloot-1340189e": 1
    },
@@ -172545,25 +176340,34 @@
     },
     "5": {
      "items": {
-      "274639": {
+      "274638": {
        "drops": 1,
        "max": 1,
        "min": 1,
        "qty": 1
+      },
+      "274639": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
       }
      },
-     "kills": 1,
-     "lootable": 1,
+     "kills": 3,
+     "lootable": 3,
      "money": {
       "copper": 0,
       "drops": 0
      },
-     "opened": 1
+     "opened": 3
     }
    },
    "from": {
     "492a19c11587dae1": {
      "5": 1
+    },
+    "4a61332736d33aae": {
+     "5": 2
     },
     "everloot-1340189e": 1
    },
@@ -172590,6 +176394,18 @@
     },
     "5": {
      "items": {
+      "252920": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "2608": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
       "274657": {
        "drops": 2,
        "max": 1,
@@ -172607,15 +176423,21 @@
        "max": 1,
        "min": 1,
        "qty": 1
+      },
+      "9469": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
       }
      },
-     "kills": 2,
-     "lootable": 2,
+     "kills": 4,
+     "lootable": 4,
      "money": {
       "copper": 0,
       "drops": 0
      },
-     "opened": 2
+     "opened": 4
     }
    },
    "from": {
@@ -172624,6 +176446,9 @@
     },
     "492a19c11587dae1": {
      "5": 1
+    },
+    "4a61332736d33aae": {
+     "5": 2
     },
     "everloot-1340189e": 1
    },
@@ -172659,9 +176484,43 @@
       "drops": 0
      },
      "opened": 1
+    },
+    "5": {
+     "items": {
+      "252871": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "9470": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "9475": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 2,
+     "lootable": 2,
+     "money": {
+      "copper": 1812,
+      "drops": 2,
+      "max": 1393,
+      "min": 419
+     },
+     "opened": 2
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "5": 2
+    },
     "everloot-1340189e": 1
    },
    "maps": {}
@@ -172677,9 +176536,29 @@
       "drops": 0
      },
      "opened": 1
+    },
+    "4": {
+     "items": {
+      "9928": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "4": 1
+    },
     "everloot-1340189e": 1
    },
    "maps": {}
@@ -172781,9 +176660,57 @@
       "min": 12
      },
      "opened": 6
+    },
+    "4": {
+     "items": {
+      "1520": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
+      },
+      "3928": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 2,
+     "lootable": 2,
+     "money": {
+      "copper": 44,
+      "drops": 2,
+      "max": 30,
+      "min": 14
+     },
+     "opened": 2
+    },
+    "5": {
+     "items": {
+      "1520": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 4,
+     "lootable": 4,
+     "money": {
+      "copper": 115,
+      "drops": 4,
+      "max": 42,
+      "min": 16
+     },
+     "opened": 4
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "4": 2,
+     "5": 4
+    },
     "everloot-1340189e": 6
    },
    "maps": {}
@@ -176989,25 +180916,36 @@
        "min": 1,
        "qty": 1
       },
-      "274648": {
+      "274647": {
        "drops": 1,
        "max": 1,
        "min": 1,
        "qty": 1
+      },
+      "274648": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
       }
      },
-     "kills": 1,
-     "lootable": 1,
+     "kills": 4,
+     "lootable": 4,
      "money": {
-      "copper": 0,
-      "drops": 0
+      "copper": 812,
+      "drops": 1,
+      "max": 812,
+      "min": 812
      },
-     "opened": 1
+     "opened": 4
     }
    },
    "from": {
     "492a19c11587dae1": {
      "5": 1
+    },
+    "4a61332736d33aae": {
+     "5": 3
     },
     "everloot-1340189e": 1
    },
@@ -177043,17 +180981,22 @@
        "qty": 1
       }
      },
-     "kills": 1,
-     "lootable": 1,
+     "kills": 2,
+     "lootable": 2,
      "money": {
-      "copper": 0,
-      "drops": 0
+      "copper": 1037,
+      "drops": 1,
+      "max": 1037,
+      "min": 1037
      },
-     "opened": 1
+     "opened": 2
     }
    },
    "from": {
     "48fe5d25ae30950c": {
+     "5": 1
+    },
+    "4a61332736d33aae": {
      "5": 1
     },
     "everloot-1340189e": 1
@@ -177244,6 +181187,67 @@
      "1320": 3,
      "1368": 2,
      "929": 2
+    }
+   }
+  },
+  "7670": {
+   "buckets": {
+    "1": {
+     "items": {
+      "14047": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 297,
+      "drops": 1,
+      "max": 297,
+      "min": 297
+     },
+     "opened": 1
+    },
+    "2": {
+     "items": {
+      "3972": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 484,
+      "drops": 1,
+      "max": 484,
+      "min": 484
+     },
+     "opened": 1
+    }
+   },
+   "from": {
+    "4a61332736d33aae": {
+     "1": 1,
+     "2": 1
+    }
+   },
+   "maps": {
+    "1419": 3
+   },
+   "maxLevel": 55,
+   "minLevel": 54,
+   "name": "Servant of Allistarj",
+   "spots": {
+    "1419": {
+     "1567": 1,
+     "1570": 1,
+     "1623": 1
     }
    }
   },
@@ -177619,7 +181623,7 @@
    "buckets": {
     "1": {
      "items": {},
-     "kills": 43,
+     "kills": 45,
      "lootable": 0,
      "money": {
       "copper": 0,
@@ -177629,10 +181633,11 @@
     }
    },
    "from": {
+    "4a61332736d33aae": 2,
     "eglink": 43
    },
    "maps": {
-    "1425": 43
+    "1425": 45
    },
    "maxLevel": 25,
    "minLevel": 25,
@@ -177646,7 +181651,7 @@
      "834": 1,
      "835": 2,
      "836": 5,
-     "881": 2,
+     "881": 4,
      "882": 2,
      "883": 4,
      "884": 5,
@@ -177715,20 +181720,28 @@
        "min": 1,
        "qty": 1
       },
-      "274652": {
+      "274651": {
        "drops": 1,
        "max": 1,
        "min": 1,
        "qty": 1
+      },
+      "274652": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
       }
      },
-     "kills": 2,
-     "lootable": 2,
+     "kills": 4,
+     "lootable": 4,
      "money": {
-      "copper": 0,
-      "drops": 0
+      "copper": 983,
+      "drops": 1,
+      "max": 983,
+      "min": 983
      },
-     "opened": 2
+     "opened": 4
     }
    },
    "from": {
@@ -177737,6 +181750,9 @@
     },
     "492a19c11587dae1": {
      "5": 1
+    },
+    "4a61332736d33aae": {
+     "5": 2
     },
     "everloot-1340189e": 1
    },
@@ -177763,6 +181779,12 @@
     },
     "5": {
      "items": {
+      "274643": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
       "274644": {
        "drops": 1,
        "max": 1,
@@ -177770,17 +181792,22 @@
        "qty": 1
       }
      },
-     "kills": 1,
-     "lootable": 1,
+     "kills": 2,
+     "lootable": 2,
      "money": {
-      "copper": 0,
-      "drops": 0
+      "copper": 616,
+      "drops": 1,
+      "max": 616,
+      "min": 616
      },
-     "opened": 1
+     "opened": 2
     }
    },
    "from": {
     "492a19c11587dae1": {
+     "5": 1
+    },
+    "4a61332736d33aae": {
      "5": 1
     },
     "everloot-1340189e": 1
@@ -177804,19 +181831,21 @@
        "qty": 1
       },
       "274655": {
-       "drops": 1,
+       "drops": 3,
        "max": 1,
        "min": 1,
-       "qty": 1
+       "qty": 3
       }
      },
-     "kills": 2,
-     "lootable": 2,
+     "kills": 4,
+     "lootable": 4,
      "money": {
-      "copper": 0,
-      "drops": 0
+      "copper": 324,
+      "drops": 1,
+      "max": 324,
+      "min": 324
      },
-     "opened": 2
+     "opened": 4
     }
    },
    "from": {
@@ -177825,6 +181854,9 @@
     },
     "492a19c11587dae1": {
      "5": 1
+    },
+    "4a61332736d33aae": {
+     "5": 2
     }
    },
    "maps": {}
@@ -178461,24 +182493,25 @@
        "qty": 1
       }
      },
-     "kills": 3,
-     "lootable": 3,
+     "kills": 4,
+     "lootable": 4,
      "money": {
-      "copper": 884,
-      "drops": 3,
+      "copper": 1082,
+      "drops": 4,
       "max": 304,
       "min": 160
      },
-     "opened": 3
+     "opened": 4
     }
    },
    "from": {
+    "4a61332736d33aae": 1,
     "eglink": 1,
     "everloot-1340189e": 1,
     "everloot-cde2ce19": 1
    },
    "maps": {
-    "1446": 3
+    "1446": 4
    },
    "maxLevel": 46,
    "minLevel": 46,
@@ -178486,7 +182519,7 @@
    "spots": {
     "1446": {
      "1469": 4,
-     "1518": 2,
+     "1518": 3,
      "1519": 1,
      "1566": 1,
      "1567": 1
@@ -178695,8 +182728,8 @@
        "qty": 2
       }
      },
-     "kills": 76,
-     "lootable": 76,
+     "kills": 66,
+     "lootable": 66,
      "money": {
       "copper": 15340,
       "drops": 54,
@@ -178706,21 +182739,87 @@
      "opened": 56
     },
     "2": {
-     "items": {},
-     "kills": 10,
-     "lootable": 10,
-     "money": {
-      "copper": 346,
-      "drops": 1,
-      "max": 346,
-      "min": 346
+     "items": {
+      "14910": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "1645": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "3927": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
+      },
+      "4306": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "4338": {
+       "drops": 4,
+       "max": 2,
+       "min": 1,
+       "qty": 5
+      },
+      "9260": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
      },
-     "opened": 1
+     "kills": 24,
+     "lootable": 24,
+     "money": {
+      "copper": 4406,
+      "drops": 14,
+      "max": 438,
+      "min": 83
+     },
+     "opened": 14
+    },
+    "3": {
+     "items": {
+      "4419": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "9276": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 7,
+     "lootable": 7,
+     "money": {
+      "copper": 2121,
+      "drops": 7,
+      "max": 441,
+      "min": 171
+     },
+     "opened": 7
     }
    },
    "from": {
     "48fe5d25ae30950c": {
      "2": 10
+    },
+    "4a61332736d33aae": {
+     "2": 14,
+     "3": 7
     },
     "eglink": 17,
     "everloot-1340189e": 31,
@@ -178729,20 +182828,20 @@
     "everloot-cde2ce19": 6
    },
    "maps": {
-    "1446": 68
+    "1446": 93
    },
    "maxLevel": 45,
    "minLevel": 44,
    "name": "Southsea Pirate",
    "spots": {
     "1446": {
-     "1771": 17,
-     "1772": 10,
+     "1771": 22,
+     "1772": 11,
      "1773": 6,
-     "1822": 17,
-     "1823": 37,
-     "1824": 6,
-     "1873": 3
+     "1822": 22,
+     "1823": 44,
+     "1824": 12,
+     "1873": 4
     }
    }
   },
@@ -178801,10 +182900,10 @@
        "qty": 15
       },
       "4338": {
-       "drops": 12,
+       "drops": 13,
        "max": 2,
        "min": 1,
-       "qty": 17
+       "qty": 18
       },
       "4637": {
        "drops": 1,
@@ -178823,32 +182922,93 @@
        "qty": 4
       }
      },
-     "kills": 119,
-     "lootable": 119,
+     "kills": 94,
+     "lootable": 94,
      "money": {
-      "copper": 14338,
-      "drops": 56,
+      "copper": 14812,
+      "drops": 58,
       "max": 452,
       "min": 68
      },
-     "opened": 66
+     "opened": 68
     },
     "2": {
-     "items": {},
-     "kills": 22,
-     "lootable": 22,
-     "money": {
-      "copper": 423,
-      "drops": 1,
-      "max": 423,
-      "min": 423
+     "items": {
+      "3927": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "4306": {
+       "drops": 2,
+       "max": 2,
+       "min": 2,
+       "qty": 4
+      },
+      "9260": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
+      }
      },
-     "opened": 1
+     "kills": 27,
+     "lootable": 27,
+     "money": {
+      "copper": 1413,
+      "drops": 5,
+      "max": 428,
+      "min": 89
+     },
+     "opened": 6
+    },
+    "3": {
+     "items": {
+      "1645": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "4003": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "4306": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "4338": {
+       "drops": 2,
+       "max": 2,
+       "min": 1,
+       "qty": 3
+      }
+     },
+     "kills": 13,
+     "lootable": 13,
+     "money": {
+      "copper": 3174,
+      "drops": 13,
+      "max": 402,
+      "min": 88
+     },
+     "opened": 13
     }
    },
    "from": {
     "48fe5d25ae30950c": {
      "2": 22
+    },
+    "4a61332736d33aae": {
+     "1": 2,
+     "2": 5,
+     "3": 13
     },
     "eglink": 18,
     "everloot-1340189e": 29,
@@ -178856,22 +183016,22 @@
     "everloot-cde2ce19": 12
    },
    "maps": {
-    "1446": 95
+    "1446": 120
    },
    "maxLevel": 45,
    "minLevel": 43,
    "name": "Southsea Freebooter",
    "spots": {
     "1446": {
-     "1771": 20,
+     "1771": 21,
      "1772": 6,
      "1773": 6,
-     "1822": 13,
-     "1823": 23,
-     "1824": 5,
-     "1872": 22,
-     "1873": 12,
-     "1922": 29
+     "1822": 15,
+     "1823": 28,
+     "1824": 12,
+     "1872": 27,
+     "1873": 15,
+     "1922": 31
     }
    }
   },
@@ -178922,10 +183082,10 @@
        "qty": 1
       },
       "4306": {
-       "drops": 7,
+       "drops": 8,
        "max": 2,
        "min": 1,
-       "qty": 11
+       "qty": 13
       },
       "4338": {
        "drops": 13,
@@ -178944,39 +183104,135 @@
        "qty": 2
       }
      },
-     "kills": 65,
-     "lootable": 65,
+     "kills": 59,
+     "lootable": 59,
      "money": {
-      "copper": 12881,
-      "drops": 49,
+      "copper": 13029,
+      "drops": 50,
       "max": 433,
       "min": 77
      },
-     "opened": 52
+     "opened": 53
     },
     "2": {
      "items": {
-      "4338": {
+      "1645": {
        "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "248697": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "3927": {
+       "drops": 3,
+       "max": 1,
+       "min": 1,
+       "qty": 3
+      },
+      "3928": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "3939": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "4306": {
+       "drops": 3,
        "max": 2,
        "min": 2,
-       "qty": 2
+       "qty": 6
+      },
+      "4338": {
+       "drops": 5,
+       "max": 2,
+       "min": 1,
+       "qty": 8
+      },
+      "9260": {
+       "drops": 4,
+       "max": 1,
+       "min": 1,
+       "qty": 4
       }
      },
-     "kills": 19,
-     "lootable": 19,
+     "kills": 44,
+     "lootable": 44,
      "money": {
-      "copper": 426,
-      "drops": 1,
-      "max": 426,
-      "min": 426
+      "copper": 6135,
+      "drops": 25,
+      "max": 430,
+      "min": 69
      },
-     "opened": 1
+     "opened": 26
+    },
+    "3": {
+     "items": {
+      "1645": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "3927": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "4306": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
+      },
+      "4338": {
+       "drops": 6,
+       "max": 2,
+       "min": 1,
+       "qty": 7
+      },
+      "9260": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "9276": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 12,
+     "lootable": 12,
+     "money": {
+      "copper": 3400,
+      "drops": 12,
+      "max": 419,
+      "min": 167
+     },
+     "opened": 12
     }
    },
    "from": {
     "48fe5d25ae30950c": {
      "2": 19
+    },
+    "4a61332736d33aae": {
+     "1": 1,
+     "2": 25,
+     "3": 12
     },
     "eglink": 30,
     "everloot-1340189e": 14,
@@ -178984,17 +183240,17 @@
     "everloot-cde2ce19": 4
    },
    "maps": {
-    "1446": 85
+    "1446": 129
    },
    "maxLevel": 45,
    "minLevel": 44,
    "name": "Southsea Dock Worker",
    "spots": {
     "1446": {
-     "1823": 46,
-     "1824": 5,
-     "1873": 51,
-     "1874": 11
+     "1823": 54,
+     "1824": 7,
+     "1873": 78,
+     "1874": 18
     }
    }
   },
@@ -179053,8 +183309,8 @@
        "qty": 2
       }
      },
-     "kills": 54,
-     "lootable": 54,
+     "kills": 46,
+     "lootable": 46,
      "money": {
       "copper": 8362,
       "drops": 33,
@@ -179064,19 +183320,99 @@
      "opened": 41
     },
     "2": {
-     "items": {},
-     "kills": 12,
-     "lootable": 12,
-     "money": {
-      "copper": 0,
-      "drops": 0
+     "items": {
+      "4026": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "4306": {
+       "drops": 3,
+       "max": 2,
+       "min": 1,
+       "qty": 5
+      },
+      "4338": {
+       "drops": 5,
+       "max": 2,
+       "min": 1,
+       "qty": 8
+      },
+      "9260": {
+       "drops": 3,
+       "max": 1,
+       "min": 1,
+       "qty": 3
+      },
+      "9276": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
      },
-     "opened": 0
+     "kills": 31,
+     "lootable": 31,
+     "money": {
+      "copper": 3443,
+      "drops": 16,
+      "max": 360,
+      "min": 75
+     },
+     "opened": 17
+    },
+    "3": {
+     "items": {
+      "248691": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "3927": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "4306": {
+       "drops": 2,
+       "max": 2,
+       "min": 2,
+       "qty": 4
+      },
+      "4338": {
+       "drops": 3,
+       "max": 2,
+       "min": 1,
+       "qty": 4
+      },
+      "6149": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 17,
+     "lootable": 17,
+     "money": {
+      "copper": 5090,
+      "drops": 17,
+      "max": 441,
+      "min": 100
+     },
+     "opened": 17
     }
    },
    "from": {
     "48fe5d25ae30950c": {
      "2": 12
+    },
+    "4a61332736d33aae": {
+     "2": 19,
+     "3": 17
     },
     "eglink": 20,
     "everloot-1340189e": 10,
@@ -179084,18 +183420,18 @@
     "everloot-cde2ce19": 6
    },
    "maps": {
-    "1446": 63
+    "1446": 107
    },
    "maxLevel": 45,
    "minLevel": 44,
    "name": "Southsea Swashbuckler",
    "spots": {
     "1446": {
-     "1823": 18,
-     "1824": 1,
-     "1872": 29,
-     "1873": 17,
-     "1922": 23
+     "1823": 27,
+     "1824": 4,
+     "1872": 52,
+     "1873": 23,
+     "1922": 26
     }
    }
   },
@@ -179473,30 +183809,63 @@
        "qty": 1
       }
      },
-     "kills": 9,
-     "lootable": 9,
+     "kills": 7,
+     "lootable": 7,
      "money": {
-      "copper": 1087,
-      "drops": 3,
+      "copper": 1437,
+      "drops": 4,
       "max": 406,
       "min": 200
      },
-     "opened": 5
+     "opened": 6
     },
     "2": {
-     "items": {},
+     "items": {
+      "262890": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 2,
+     "lootable": 2,
+     "money": {
+      "copper": 244,
+      "drops": 1,
+      "max": 244,
+      "min": 244
+     },
+     "opened": 1
+    },
+    "3": {
+     "items": {
+      "3927": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
      "kills": 1,
      "lootable": 1,
      "money": {
-      "copper": 0,
-      "drops": 0
+      "copper": 366,
+      "drops": 1,
+      "max": 366,
+      "min": 366
      },
-     "opened": 0
+     "opened": 1
     }
    },
    "from": {
     "48fe5d25ae30950c": {
      "2": 1
+    },
+    "4a61332736d33aae": {
+     "1": 1,
+     "2": 1,
+     "3": 1
     },
     "eglink": 1,
     "everloot-1340189e": 2,
@@ -179504,14 +183873,14 @@
     "everloot-cde2ce19": 1
    },
    "maps": {
-    "1446": 6
+    "1446": 9
    },
    "maxLevel": 45,
    "minLevel": 45,
    "name": "Andre Firebeard",
    "spots": {
     "1446": {
-     "1823": 11
+     "1823": 14
     }
    }
   },
@@ -180050,9 +184419,35 @@
       "drops": 0
      },
      "opened": 2
+    },
+    "5": {
+     "items": {
+      "1702": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
+      },
+      "4092": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 2,
+     "lootable": 2,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 2
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "5": 2
+    },
     "everloot-1340189e": 2
    },
    "maps": {},
@@ -180117,25 +184512,42 @@
     },
     "5": {
      "items": {
+      "252921": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
       "9640": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "9641": {
        "drops": 1,
        "max": 1,
        "min": 1,
        "qty": 1
       }
      },
-     "kills": 1,
-     "lootable": 1,
+     "kills": 3,
+     "lootable": 3,
      "money": {
-      "copper": 0,
-      "drops": 0
+      "copper": 473,
+      "drops": 1,
+      "max": 473,
+      "min": 473
      },
-     "opened": 1
+     "opened": 3
     }
    },
    "from": {
     "48fe5d25ae30950c": {
      "5": 1
+    },
+    "4a61332736d33aae": {
+     "5": 2
     },
     "everloot-1340189e": 1
    },
@@ -180450,20 +184862,35 @@
        "max": 1,
        "min": 1,
        "qty": 1
+      },
+      "4338": {
+       "drops": 2,
+       "max": 2,
+       "min": 1,
+       "qty": 3
+      },
+      "6149": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
       }
      },
-     "kills": 1,
-     "lootable": 1,
+     "kills": 5,
+     "lootable": 5,
      "money": {
-      "copper": 93,
-      "drops": 1,
-      "max": 93,
+      "copper": 1264,
+      "drops": 5,
+      "max": 413,
       "min": 93
      },
-     "opened": 1
+     "opened": 5
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "5": 4
+    },
     "54d05d4a9fb9a4d0": {
      "5": 1
     },
@@ -180491,19 +184918,29 @@
      "opened": 1
     },
     "5": {
-     "items": {},
-     "kills": 4,
-     "lootable": 4,
+     "items": {
+      "4599": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 14,
+     "lootable": 14,
      "money": {
-      "copper": 1292,
-      "drops": 4,
-      "max": 569,
+      "copper": 4507,
+      "drops": 14,
+      "max": 599,
       "min": 114
      },
-     "opened": 4
+     "opened": 14
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "5": 10
+    },
     "54d05d4a9fb9a4d0": {
      "5": 4
     },
@@ -181849,18 +186286,35 @@
        "max": 1,
        "min": 1,
        "qty": 1
+      },
+      "10800": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "251405": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
       }
      },
-     "kills": 1,
-     "lootable": 1,
+     "kills": 2,
+     "lootable": 2,
      "money": {
-      "copper": 0,
-      "drops": 0
+      "copper": 823,
+      "drops": 1,
+      "max": 823,
+      "min": 823
      },
-     "opened": 1
+     "opened": 2
     }
    },
    "from": {
+    "4a61332736d33aae": {
+     "5": 1
+    },
     "54d05d4a9fb9a4d0": {
      "5": 1
     },
@@ -182350,31 +186804,34 @@
        "qty": 1
       },
       "4583": {
-       "drops": 1,
-       "qty": 1
-      },
-      "4584": {
-       "drops": 1,
+       "drops": 4,
        "max": 1,
        "min": 1,
-       "qty": 1
+       "qty": 4
+      },
+      "4584": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
       }
      },
-     "kills": 27,
-     "lootable": 18,
+     "kills": 26,
+     "lootable": 17,
      "money": {
       "copper": 0,
       "drops": 0
      },
-     "opened": 9
+     "opened": 13
     }
    },
    "from": {
+    "4a61332736d33aae": 6,
     "eglink": 6,
     "everloot-cde2ce19": 7
    },
    "maps": {
-    "1419": 6
+    "1419": 12
    },
    "maxLevel": 51,
    "minLevel": 50,
@@ -182402,14 +186859,19 @@
    },
    "spots": {
     "1419": {
+     "1169": 1,
+     "1170": 1,
+     "1219": 1,
      "1267": 2,
      "1317": 1,
      "1318": 1,
-     "1319": 1,
+     "1319": 2,
      "1368": 1,
      "1369": 1,
      "1370": 1,
-     "1473": 1
+     "1467": 1,
+     "1473": 1,
+     "1517": 1
     }
    }
   },
@@ -184741,7 +189203,7 @@
    "buckets": {
     "1": {
      "items": {},
-     "kills": 45,
+     "kills": 46,
      "lootable": 0,
      "money": {
       "copper": 0,
@@ -184752,6 +189214,7 @@
    },
    "from": {
     "27155a946be562c1": 18,
+    "4a61332736d33aae": 1,
     "4db1305ed50a6d8a": 3,
     "6b05637e02d9a0a8": 1,
     "eglink": 23
@@ -184762,7 +189225,7 @@
     "1421": 1,
     "1425": 1,
     "1440": 5,
-    "1446": 30
+    "1446": 40
    },
    "maxLevel": 43,
    "minLevel": 10,
@@ -184804,21 +189267,22 @@
     },
     "1446": {
      "1461": 1,
-     "1462": 1,
+     "1462": 2,
      "1468": 11,
      "1469": 2,
-     "1516": 3,
+     "1516": 4,
      "1517": 3,
      "1518": 4,
      "1564": 1,
      "1565": 2,
      "1566": 1,
+     "1567": 1,
      "1569": 7,
      "1570": 1,
      "1616": 1,
-     "1618": 1,
-     "1619": 8,
-     "1620": 1
+     "1618": 6,
+     "1619": 9,
+     "1620": 2
     }
    }
   },
@@ -185724,7 +190188,7 @@
        "qty": 1
       }
      },
-     "kills": 16,
+     "kills": 17,
      "lootable": 16,
      "money": {
       "copper": 0,
@@ -185734,7 +190198,7 @@
     },
     "2": {
      "items": {},
-     "kills": 8,
+     "kills": 9,
      "lootable": 8,
      "money": {
       "copper": 0,
@@ -185747,11 +190211,14 @@
     "492a19c11587dae1": {
      "2": 8
     },
+    "4a61332736d33aae": {
+     "2": 1
+    },
     "eglink": 4,
     "everloot-af45b065": 4
    },
    "maps": {
-    "1449": 19
+    "1449": 20
    },
    "maxLevel": 52,
    "minLevel": 51,
@@ -185762,7 +190229,7 @@
      "1181": 1,
      "1209": 1,
      "1231": 2,
-     "1259": 1,
+     "1259": 2,
      "1313": 1,
      "1329": 1,
      "1359": 1,
@@ -185784,48 +190251,81 @@
        "qty": 1
       },
       "5128": {
-       "drops": 3,
-       "qty": 3
+       "drops": 4,
+       "max": 1,
+       "min": 1,
+       "qty": 4
       },
       "5133": {
-       "drops": 6,
-       "qty": 6
+       "drops": 8,
+       "max": 1,
+       "min": 1,
+       "qty": 8
+      },
+      "7909": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
       }
      },
-     "kills": 19,
-     "lootable": 19,
+     "kills": 28,
+     "lootable": 23,
      "money": {
       "copper": 0,
       "drops": 0
      },
-     "opened": 13
+     "opened": 20
     },
     "2": {
-     "items": {},
-     "kills": 7,
-     "lootable": 6,
+     "items": {
+      "5128": {
+       "drops": 6,
+       "max": 1,
+       "min": 1,
+       "qty": 6
+      },
+      "5133": {
+       "drops": 7,
+       "max": 1,
+       "min": 1,
+       "qty": 7
+      }
+     },
+     "kills": 27,
+     "lootable": 23,
      "money": {
       "copper": 0,
       "drops": 0
      },
-     "opened": 0
+     "opened": 17
     }
    },
    "from": {
     "492a19c11587dae1": {
      "2": 7
     },
+    "4a61332736d33aae": {
+     "1": 11,
+     "2": 20
+    },
     "eglink": 11,
     "everloot-af45b065": 4
    },
    "maps": {
-    "1449": 22
+    "1449": 53
    },
    "maxLevel": 55,
    "minLevel": 54,
    "name": "Elder Diemetradon",
    "spots": {
     "1449": {
+     "1014": 1,
+     "1015": 2,
+     "1016": 3,
+     "1017": 4,
+     "1018": 1,
+     "1020": 2,
      "679": 1,
      "680": 1,
      "681": 1,
@@ -185833,10 +190333,24 @@
      "728": 1,
      "731": 1,
      "735": 1,
+     "767": 1,
+     "768": 1,
      "783": 2,
+     "817": 1,
+     "819": 1,
      "834": 1,
+     "868": 1,
+     "872": 1,
+     "873": 1,
      "882": 2,
+     "914": 2,
+     "919": 3,
+     "921": 1,
+     "922": 1,
      "934": 1,
+     "961": 1,
+     "968": 1,
+     "969": 2,
      "981": 2,
      "983": 3
     }
@@ -185908,27 +190422,31 @@
        "qty": 1
       },
       "5128": {
-       "drops": 1,
-       "qty": 1
-      },
-      "5133": {
-       "drops": 3,
-       "qty": 3
-      },
-      "8146": {
        "drops": 2,
        "max": 1,
        "min": 1,
        "qty": 2
+      },
+      "5133": {
+       "drops": 8,
+       "max": 1,
+       "min": 1,
+       "qty": 8
+      },
+      "8146": {
+       "drops": 3,
+       "max": 1,
+       "min": 1,
+       "qty": 3
       }
      },
-     "kills": 17,
-     "lootable": 16,
+     "kills": 26,
+     "lootable": 22,
      "money": {
       "copper": 0,
       "drops": 0
      },
-     "opened": 10
+     "opened": 18
     },
     "2": {
      "items": {},
@@ -185945,11 +190463,12 @@
     "492a19c11587dae1": {
      "2": 1
     },
+    "4a61332736d33aae": 10,
     "eglink": 10,
     "everloot-af45b065": 4
    },
    "maps": {
-    "1449": 16
+    "1449": 26
    },
    "maxLevel": 52,
    "minLevel": 50,
@@ -185972,13 +190491,15 @@
     "1449": {
      "1182": 1,
      "1393": 1,
-     "1394": 1,
+     "1394": 2,
      "1403": 1,
-     "1404": 1,
-     "1405": 1,
-     "1443": 1,
+     "1404": 2,
+     "1405": 2,
+     "1406": 1,
+     "1443": 3,
      "1444": 2,
-     "1445": 5,
+     "1445": 8,
+     "1446": 1,
      "1618": 1,
      "1619": 1
     }
@@ -185990,6 +190511,12 @@
      "items": {
       "14855": {
        "drops": 1,
+       "qty": 1
+      },
+      "15291": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
        "qty": 1
       },
       "248698": {
@@ -186011,51 +190538,87 @@
        "qty": 1
       },
       "5128": {
-       "drops": 5,
+       "drops": 8,
        "max": 1,
        "min": 1,
-       "qty": 5
+       "qty": 8
       },
       "5133": {
-       "drops": 5,
-       "qty": 5
+       "drops": 13,
+       "max": 1,
+       "min": 1,
+       "qty": 13
+      },
+      "8146": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
       }
      },
-     "kills": 23,
-     "lootable": 22,
+     "kills": 43,
+     "lootable": 33,
      "money": {
       "copper": 0,
       "drops": 0
      },
-     "opened": 17
+     "opened": 29
     },
     "2": {
-     "items": {},
-     "kills": 4,
-     "lootable": 4,
+     "items": {
+      "5128": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
+      },
+      "5133": {
+       "drops": 11,
+       "max": 1,
+       "min": 1,
+       "qty": 11
+      },
+      "8146": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 26,
+     "lootable": 20,
      "money": {
       "copper": 0,
       "drops": 0
      },
-     "opened": 0
+     "opened": 16
     }
    },
    "from": {
     "492a19c11587dae1": {
      "2": 4
     },
+    "4a61332736d33aae": {
+     "1": 20,
+     "2": 22
+    },
     "eglink": 18,
     "everloot-af45b065": 3
    },
    "maps": {
-    "1449": 25
+    "1449": 67
    },
    "maxLevel": 54,
    "minLevel": 52,
    "name": "Frenzied Pterrordax",
    "spots": {
     "1449": {
-     "1018": 1,
+     "1015": 2,
+     "1017": 2,
+     "1018": 3,
+     "1019": 2,
+     "1020": 2,
+     "1068": 3,
      "530": 3,
      "579": 1,
      "580": 2,
@@ -186066,14 +190629,62 @@
      "773": 1,
      "783": 1,
      "785": 1,
+     "813": 1,
+     "815": 1,
+     "818": 1,
+     "821": 1,
      "833": 1,
+     "864": 1,
+     "866": 1,
+     "867": 1,
+     "868": 2,
      "871": 1,
      "872": 1,
      "882": 3,
+     "916": 2,
+     "917": 4,
+     "918": 1,
+     "919": 1,
+     "920": 1,
+     "921": 1,
      "922": 1,
-     "968": 1,
-     "973": 1,
-     "983": 1
+     "960": 1,
+     "964": 2,
+     "966": 1,
+     "968": 3,
+     "969": 1
+    }
+   }
+  },
+  "9176": {
+   "buckets": {
+    "3": {
+     "items": {},
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 706,
+      "drops": 1,
+      "max": 706,
+      "min": 706
+     },
+     "opened": 1
+    }
+   },
+   "from": {
+    "4a61332736d33aae": {
+     "3": 1
+    }
+   },
+   "maps": {
+    "1428": 1
+   },
+   "maxLevel": 54,
+   "minLevel": 54,
+   "name": "Gor'tesh",
+   "spots": {
+    "1428": {
+     "978": 1
     }
    }
   },
@@ -189122,6 +193733,37 @@
     }
    }
   },
+  "9690": {
+   "buckets": {
+    "3": {
+     "items": {},
+     "kills": 1,
+     "lootable": 0,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 0
+    }
+   },
+   "from": {
+    "4a61332736d33aae": {
+     "3": 1
+    }
+   },
+   "maps": {
+    "1428": 2
+   },
+   "maxLevel": 52,
+   "minLevel": 51,
+   "name": "Ember Worg",
+   "spots": {
+    "1428": {
+     "2175": 1,
+     "2226": 1
+    }
+   }
+  },
   "9692": {
    "buckets": {
     "6": {
@@ -189727,5 +194369,5 @@
    "maps": {}
   }
  },
- "submissions": 30
+ "submissions": 31
 }
