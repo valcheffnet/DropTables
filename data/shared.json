@@ -1,6 +1,6 @@
 {
  "attribution": "Forever Drop Tables contributors, https://github.com/valcheffnet/DropTables",
- "built": 1796418539,
+ "built": 1796419796,
  "imports": [
   {
    "collectedUntil": "2026-10-21",
@@ -199150,22 +199150,22 @@
     "1": {
      "items": {
       "12662": {
+       "drops": 5,
+       "max": 1,
+       "min": 1,
+       "qty": 5
+      },
+      "14047": {
        "drops": 3,
        "max": 1,
        "min": 1,
        "qty": 3
       },
-      "14047": {
-       "drops": 1,
-       "max": 1,
-       "min": 1,
-       "qty": 1
-      },
       "14256": {
-       "drops": 1,
+       "drops": 3,
        "max": 3,
-       "min": 3,
-       "qty": 3
+       "min": 2,
+       "qty": 8
       },
       "248699": {
        "drops": 1,
@@ -199178,33 +199178,43 @@
        "max": 1,
        "min": 1,
        "qty": 1
+      },
+      "8952": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
       }
      },
-     "kills": 11,
-     "lootable": 11,
+     "kills": 18,
+     "lootable": 18,
      "money": {
-      "copper": 591,
-      "drops": 2,
-      "max": 481,
+      "copper": 4029,
+      "drops": 11,
+      "max": 694,
       "min": 110
      },
-     "opened": 8
+     "opened": 17
     }
    },
    "from": {
+    "0f4db067ed67a360": 9,
     "df39cd67c5f68f1a": 4,
     "everloot-cde2ce19": 5
    },
    "maps": {
-    "1448": 4
+    "1448": 13
    },
    "maxLevel": 53,
    "minLevel": 52,
    "name": "Jadefire Trickster",
    "spots": {
     "1448": {
+     "1057": 2,
+     "1058": 1,
+     "1059": 1,
      "1106": 1,
-     "1107": 1,
+     "1107": 6,
      "1156": 1,
      "1157": 1
     }
@@ -199221,10 +199231,10 @@
        "qty": 1
       },
       "14047": {
-       "drops": 1,
+       "drops": 6,
        "max": 2,
-       "min": 2,
-       "qty": 2
+       "min": 1,
+       "qty": 9
       },
       "14256": {
        "drops": 1,
@@ -199239,30 +199249,34 @@
        "qty": 1
       }
      },
-     "kills": 5,
-     "lootable": 5,
+     "kills": 13,
+     "lootable": 13,
      "money": {
-      "copper": 868,
-      "drops": 2,
-      "max": 511,
-      "min": 357
+      "copper": 4363,
+      "drops": 10,
+      "max": 707,
+      "min": 196
      },
-     "opened": 5
+     "opened": 13
     }
    },
    "from": {
+    "0f4db067ed67a360": 8,
     "df39cd67c5f68f1a": 1,
     "everloot-cde2ce19": 4
    },
    "maps": {
-    "1448": 1
+    "1448": 9
    },
    "maxLevel": 53,
    "minLevel": 52,
    "name": "Jadefire Betrayer",
    "spots": {
     "1448": {
-     "1106": 1
+     "1057": 4,
+     "1058": 1,
+     "1106": 2,
+     "1107": 2
     }
    }
   },
@@ -199447,16 +199461,16 @@
     "1": {
      "items": {
       "12662": {
-       "drops": 3,
+       "drops": 7,
        "max": 1,
        "min": 1,
-       "qty": 3
+       "qty": 7
       },
       "14047": {
-       "drops": 1,
+       "drops": 3,
        "max": 2,
        "min": 2,
-       "qty": 2
+       "qty": 6
       },
       "3971": {
        "drops": 1,
@@ -199465,29 +199479,30 @@
        "qty": 1
       },
       "8766": {
-       "drops": 1,
+       "drops": 2,
        "max": 1,
        "min": 1,
-       "qty": 1
+       "qty": 2
       }
      },
-     "kills": 12,
-     "lootable": 12,
+     "kills": 15,
+     "lootable": 15,
      "money": {
-      "copper": 646,
-      "drops": 1,
+      "copper": 3178,
+      "drops": 8,
       "max": 646,
-      "min": 646
+      "min": 136
      },
-     "opened": 6
+     "opened": 13
     }
    },
    "from": {
+    "0f4db067ed67a360": 7,
     "df39cd67c5f68f1a": 2,
     "everloot-cde2ce19": 5
    },
    "maps": {
-    "1448": 2
+    "1448": 9
    },
    "maxLevel": 54,
    "minLevel": 53,
@@ -199495,6 +199510,7 @@
    "spots": {
     "1448": {
      "1056": 1,
+     "1057": 7,
      "1107": 1
     }
    }
@@ -225012,5 +225028,5 @@
    "maps": {}
   }
  },
- "submissions": 46
+ "submissions": 47
 }
