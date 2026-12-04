@@ -1,6 +1,6 @@
 {
  "attribution": "Forever Drop Tables contributors, https://github.com/valcheffnet/DropTables",
- "built": 1796390599,
+ "built": 1796396145,
  "imports": [
   {
    "collectedUntil": "2026-10-21",
@@ -149989,24 +149989,183 @@
     }
    }
   },
+  "4388": {
+   "buckets": {
+    "2": {
+     "items": {},
+     "kills": 1,
+     "lootable": 0,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 0
+    }
+   },
+   "from": {
+    "9a6dc806f3db64ee": {
+     "2": 1
+    }
+   },
+   "maps": {
+    "1445": 1
+   },
+   "maxLevel": 41,
+   "minLevel": 39,
+   "name": "Young Murk Thresher",
+   "skins": {
+    "from": {
+     "9a6dc806f3db64ee": 1
+    },
+    "items": {
+     "4234": {
+      "drops": 1,
+      "max": 1,
+      "min": 1,
+      "qty": 1
+     }
+    },
+    "skinned": 1
+   },
+   "spots": {
+    "1445": {
+     "1425": 1
+    }
+   }
+  },
   "4389": {
    "buckets": {
     "1": {
      "items": {},
-     "kills": 1,
+     "kills": 2,
      "lootable": 1,
      "money": {
       "copper": 0,
       "drops": 0
      },
      "opened": 1
+    },
+    "2": {
+     "items": {
+      "14234": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "15359": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "2608": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "4304": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "5516": {
+       "drops": 5,
+       "max": 1,
+       "min": 1,
+       "qty": 5
+      },
+      "5637": {
+       "drops": 3,
+       "max": 1,
+       "min": 1,
+       "qty": 3
+      },
+      "7973": {
+       "drops": 8,
+       "max": 1,
+       "min": 1,
+       "qty": 8
+      }
+     },
+     "kills": 21,
+     "lootable": 16,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 16
     }
    },
    "from": {
+    "9a6dc806f3db64ee": {
+     "1": 1,
+     "2": 21
+    },
     "everloot-0512e71f": 1
    },
-   "maps": {},
-   "name": "Murk Thresher"
+   "maps": {
+    "1445": 38
+   },
+   "maxLevel": 43,
+   "minLevel": 41,
+   "name": "Murk Thresher",
+   "skins": {
+    "from": {
+     "9a6dc806f3db64ee": 43
+    },
+    "items": {
+     "249428": {
+      "drops": 1,
+      "max": 3,
+      "min": 3,
+      "qty": 3
+     },
+     "4234": {
+      "drops": 16,
+      "max": 1,
+      "min": 1,
+      "qty": 16
+     },
+     "4235": {
+      "drops": 2,
+      "max": 1,
+      "min": 1,
+      "qty": 2
+     },
+     "4304": {
+      "drops": 23,
+      "max": 1,
+      "min": 1,
+      "qty": 23
+     },
+     "8169": {
+      "drops": 1,
+      "max": 1,
+      "min": 1,
+      "qty": 1
+     }
+    },
+    "skinned": 43
+   },
+   "spots": {
+    "1445": {
+     "1425": 1,
+     "1475": 1,
+     "1476": 2,
+     "1477": 1,
+     "1478": 2,
+     "1480": 2,
+     "1481": 15,
+     "1526": 4,
+     "1527": 3,
+     "1528": 2,
+     "1530": 3,
+     "1531": 2
+    }
+   }
   },
   "4390": {
    "buckets": {
@@ -150038,19 +150197,55 @@
       "drops": 0
      },
      "opened": 4
+    },
+    "2": {
+     "items": {
+      "7973": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 2,
+     "lootable": 1,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 1
     }
    },
    "from": {
+    "9a6dc806f3db64ee": {
+     "2": 2
+    },
     "df39cd67c5f68f1a": 6
    },
    "maps": {
-    "1445": 6
+    "1445": 8
    },
    "maxLevel": 45,
    "minLevel": 43,
    "name": "Elder Murk Thresher",
+   "skins": {
+    "from": {
+     "9a6dc806f3db64ee": 2
+    },
+    "items": {
+     "4304": {
+      "drops": 2,
+      "max": 1,
+      "min": 1,
+      "qty": 2
+     }
+    },
+    "skinned": 2
+   },
    "spots": {
     "1445": {
+     "1578": 1,
+     "1630": 1,
      "1658": 5,
      "1707": 1
     }
@@ -150244,6 +150439,117 @@
     }
    }
   },
+  "4399": {
+   "buckets": {
+    "2": {
+     "items": {
+      "3712": {
+       "drops": 7,
+       "max": 1,
+       "min": 1,
+       "qty": 7
+      },
+      "4234": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "4555": {
+       "drops": 7,
+       "max": 1,
+       "min": 1,
+       "qty": 7
+      },
+      "4556": {
+       "drops": 4,
+       "max": 1,
+       "min": 1,
+       "qty": 4
+      },
+      "4603": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "7973": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "8167": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 13,
+     "lootable": 12,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 12
+    }
+   },
+   "from": {
+    "9a6dc806f3db64ee": {
+     "2": 13
+    }
+   },
+   "maps": {
+    "1445": 17
+   },
+   "maxLevel": 43,
+   "minLevel": 42,
+   "name": "Mudrock Borer",
+   "skins": {
+    "from": {
+     "9a6dc806f3db64ee": 20
+    },
+    "items": {
+     "4234": {
+      "drops": 8,
+      "max": 1,
+      "min": 1,
+      "qty": 8
+     },
+     "4235": {
+      "drops": 1,
+      "max": 1,
+      "min": 1,
+      "qty": 1
+     },
+     "4304": {
+      "drops": 11,
+      "max": 1,
+      "min": 1,
+      "qty": 11
+     },
+     "8167": {
+      "drops": 13,
+      "max": 1,
+      "min": 1,
+      "qty": 13
+     }
+    },
+    "skinned": 20
+   },
+   "spots": {
+    "1445": {
+     "1477": 1,
+     "1481": 5,
+     "1482": 2,
+     "1526": 1,
+     "1528": 1,
+     "1529": 1,
+     "1531": 6
+    }
+   }
+  },
   "440": {
    "buckets": {
     "1": {
@@ -150310,6 +150616,145 @@
      "867": 1,
      "868": 1,
      "869": 3
+    }
+   }
+  },
+  "4400": {
+   "buckets": {
+    "2": {
+     "items": {
+      "15244": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "3712": {
+       "drops": 7,
+       "max": 1,
+       "min": 1,
+       "qty": 7
+      },
+      "4555": {
+       "drops": 8,
+       "max": 1,
+       "min": 1,
+       "qty": 8
+      },
+      "4556": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
+      },
+      "4603": {
+       "drops": 3,
+       "max": 1,
+       "min": 1,
+       "qty": 3
+      }
+     },
+     "kills": 14,
+     "lootable": 11,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 11
+    }
+   },
+   "from": {
+    "9a6dc806f3db64ee": {
+     "2": 14
+    }
+   },
+   "maps": {
+    "1445": 22
+   },
+   "maxLevel": 42,
+   "minLevel": 41,
+   "name": "Mudrock Snapjaw",
+   "skins": {
+    "from": {
+     "9a6dc806f3db64ee": 23
+    },
+    "items": {
+     "4234": {
+      "drops": 13,
+      "max": 1,
+      "min": 1,
+      "qty": 13
+     },
+     "4235": {
+      "drops": 1,
+      "max": 1,
+      "min": 1,
+      "qty": 1
+     },
+     "4304": {
+      "drops": 8,
+      "max": 1,
+      "min": 1,
+      "qty": 8
+     },
+     "8167": {
+      "drops": 11,
+      "max": 1,
+      "min": 1,
+      "qty": 11
+     },
+     "8169": {
+      "drops": 1,
+      "max": 1,
+      "min": 1,
+      "qty": 1
+     }
+    },
+    "skinned": 23
+   },
+   "spots": {
+    "1445": {
+     "1478": 2,
+     "1480": 1,
+     "1481": 4,
+     "1527": 4,
+     "1528": 3,
+     "1529": 2,
+     "1530": 2,
+     "1531": 1,
+     "1532": 3
+    }
+   }
+  },
+  "4401": {
+   "buckets": {
+    "2": {
+     "items": {},
+     "kills": 1,
+     "lootable": 1,
+     "money": {
+      "copper": 256,
+      "drops": 1,
+      "max": 256,
+      "min": 256
+     },
+     "opened": 1
+    }
+   },
+   "from": {
+    "9a6dc806f3db64ee": {
+     "2": 1
+    }
+   },
+   "maps": {
+    "1445": 1
+   },
+   "maxLevel": 40,
+   "minLevel": 39,
+   "name": "Muckshell Clacker",
+   "spots": {
+    "1445": {
+     "1475": 1
     }
    }
   },
@@ -219610,5 +220055,5 @@
    "maps": {}
   }
  },
- "submissions": 42
+ "submissions": 43
 }
