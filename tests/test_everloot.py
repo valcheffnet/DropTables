@@ -4,10 +4,13 @@ data/imports/everloot.json, and tools/build_data.py merges it as a partial sourc
 Requires: pip install lupa
 Run: python tests/test_everloot.py
 """
+import io
 import json
 import pathlib
 import sys
 import tempfile
+import urllib.error
+import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tests"))
@@ -221,7 +224,34 @@ def next_page_elsewhere(folder):
     expect("and the key never goes there", [url for url, _ in calls if "elsewhere" in url], [])
 
 
+def server_errors():
+    """A 503 gets two more tries with longer waits; a 4xx, or a third 503, stops the download."""
+    def run(codes):
+        answers, waits = list(codes), []
+
+        def fake_open(request, timeout):
+            code = answers.pop(0)
+            if code != 200:
+                raise urllib.error.HTTPError(request.full_url, code, "error", {}, None)
+            return io.BytesIO(b"page")
+
+        real_open, real_sleep = import_everloot.urllib.request.urlopen, import_everloot.time.sleep
+        import_everloot.urllib.request.urlopen, import_everloot.time.sleep = fake_open, waits.append
+        try:
+            body = import_everloot.download(urllib.request.Request("https://everloot.app/api/items"))
+        except urllib.error.HTTPError as error:
+            body = error.code
+        finally:
+            import_everloot.urllib.request.urlopen, import_everloot.time.sleep = real_open, real_sleep
+        return body, waits
+
+    expect("two 503s and then the page", run([503, 503, 200]), (b"page", [30, 60]))
+    expect("a third 503 stops it", run([503, 503, 503]), (503, [30, 60]))
+    expect("a 401 isn't tried again", run([401]), (401, []))
+
+
 def main():
+    server_errors()
     with tempfile.TemporaryDirectory() as folder:
         folder = pathlib.Path(folder)
         fake_corpus(folder)

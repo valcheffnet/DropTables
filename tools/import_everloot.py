@@ -33,6 +33,7 @@ import os
 import pathlib
 import sys
 import time
+import urllib.error
 import urllib.request
 
 from build_data import load_resets
@@ -50,6 +51,24 @@ NOTICE = ("Data from Everloot (https://everloot.app), CC BY-SA 4.0. Drop Tables 
           "counts, with names, levels and places from the NPC sightings.")
 
 
+def download(request, tries=3, wait=30):
+    """The body of one page. Everloot answers 503 now and then for a minute or so, so a server error or a dropped
+    connection gets two more tries, 30 and 60 seconds later; an error of the request itself (4xx) stops at once."""
+    for attempt in range(1, tries + 1):
+        try:
+            with urllib.request.urlopen(request, timeout=120) as response:
+                return response.read()
+        except urllib.error.HTTPError as error:
+            if error.code < 500 or attempt == tries:
+                raise
+            print("Everloot answered %d, trying again in %d seconds." % (error.code, wait * attempt))
+        except (urllib.error.URLError, TimeoutError) as error:
+            if attempt == tries:
+                raise
+            print("Everloot didn't answer (%s), trying again in %d seconds." % (error, wait * attempt))
+        time.sleep(wait * attempt)
+
+
 def fetch(folder, key):
     """Every page of the three datasets, saved as they came: loot-00.json, sightings-00.json, items-00.json, ..."""
     folder.mkdir(parents=True, exist_ok=True)
@@ -59,8 +78,7 @@ def fetch(folder, key):
         while url:
             request = urllib.request.Request(url, headers={"Authorization": "Bearer " + key,
                                                            "User-Agent": "DropTables-import"})
-            with urllib.request.urlopen(request, timeout=120) as response:
-                body = response.read()
+            body = download(request)
             (folder / ("%s-%02d.json" % (name, page))).write_bytes(body)
             data = json.loads(body)
             url = data.get("next")
