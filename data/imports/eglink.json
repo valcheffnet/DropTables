@@ -69,8 +69,10 @@
   "1029": "Bluegill Oracle",
   "103": "Garrick Padfoot",
   "1030": "Black Slime",
+  "10300": "Ranshalla",
   "10302": "Krakle",
   "10303": "Storm Shadowhoof",
+  "10304": "Aurora Skycaller",
   "10305": "Umi Rumplesnicker",
   "10306": "Trull Failbane",
   "10307": "Witch Doctor Mau'ari",
@@ -138,6 +140,8 @@
   "10646": "Lakota Windsong",
   "1065": "Riverpaw Shaman",
   "10658": "Corrupted Cat",
+  "10659": "Cobalt Whelp",
+  "10660": "Cobalt Broodling",
   "10665": "Junior Apothecary Holland",
   "10666": "Gordo",
   "10668": "Beaten Corpse",
@@ -170,6 +174,7 @@
   "10801": "Jabbering Ghoul",
   "10802": "Hitah'ya the Keeper",
   "10806": "Ursius",
+  "10807": "Brumeran",
   "10816": "Wandering Skeleton",
   "1082": "Sawtooth Crocolisk",
   "1083": "Murloc Shorestriker",
@@ -234,6 +239,7 @@
   "11035": "Betina Bigglezink",
   "11036": "Leonid Barthalomew the Revered",
   "11037": "Jenna Lemkenilli",
+  "11038": "Caretaker Alen",
   "11039": "Duke Nicholas Zverenhoff",
   "11040": "Watcher Brownell",
   "11041": "Milla Fairancora",
@@ -248,6 +254,7 @@
   "11055": "Shadow Priestess Vandis",
   "11057": "Apothecary Dithers",
   "11063": "Carlin Redpath",
+  "11064": "Darrowshire Spirit",
   "11066": "Jhag",
   "11067": "Malcomb Wynn",
   "11068": "Betty Quin",
@@ -277,6 +284,7 @@
   "11118": "Innkeeper Vizzie",
   "11119": "Azzleby",
   "11137": "Xai'ander",
+  "11138": "Maethrya",
   "11139": "Yugrek",
   "1114": "Jungle Thunderer",
   "11141": "Spirit of Trey Lightforge",
@@ -299,7 +307,9 @@
   "11188": "Evie Whirlbrew",
   "11189": "Qia",
   "11190": "Everlook Bruiser",
+  "11191": "Lilith the Lithe",
   "11192": "Kilram",
+  "11193": "Seril Scourgebane",
   "11194": "Argent Defender",
   "11198": "Draenei Exile",
   "1120": "Frostmane Troll",
@@ -310,11 +320,14 @@
   "1123": "Frostmane Headhunter",
   "1124": "Frostmane Shadowcaster",
   "1125": "Crag Boar",
+  "11256": "Manifestation of Water",
   "11259": "Nataka Longhorn",
   "1126": "Large Crag Boar",
   "11260": "Northshire Peasant",
   "1127": "Elder Crag Boar",
   "1128": "Young Black Bear",
+  "11290": "Mossflayer Zombie",
+  "11291": "Unliving Mossflayer",
   "113": "Stonetusk Boar",
   "1131": "Winter Wolf",
   "11317": "Jinar'Zillen",
@@ -391,18 +404,29 @@
   "11688": "Cursed Centaur",
   "1169": "Dark Iron Insurgent",
   "11697": "Mannoroc Lasher",
+  "11698": "Hive'Ashi Stinger",
   "117": "Riverpaw Gnoll",
   "11700": "Sarin Starlight",
   "11701": "Mor'vek",
   "11703": "Graw Cornerstone",
+  "11704": "Kriss Goldenlight",
   "11705": "Rayan Dawnrisen",
+  "11706": "Adon",
   "11707": "Joy Ar'nareth",
   "11708": "Coral Moongale",
   "11716": "Celes Earthborne",
   "1172": "Tunnel Rat Vermin",
   "11720": "Loruk Foreststrider",
+  "11721": "Hive'Ashi Worker",
+  "11722": "Hive'Ashi Defender",
+  "11723": "Hive'Ashi Sandstalker",
+  "11724": "Hive'Ashi Swarmer",
   "1173": "Tunnel Rat Scout",
+  "11735": "Stonelash Scorpid",
+  "11738": "Sand Skitterer",
   "1174": "Tunnel Rat Geomancer",
+  "11740": "Dredge Striker",
+  "11744": "Dust Stormer",
   "11748": "Samantha Swifthoof",
   "11749": "Feran Strongwind",
   "1175": "Tunnel Rat Digger",
@@ -435,6 +459,7 @@
   "11800": "Silva Fil'naveth",
   "11801": "Rabine Saturna",
   "11802": "Dendrite Starblaze",
+  "11805": "Jarund Stoutstrider",
   "1181": "Mo'grosh Shaman",
   "11814": "Kali Remik",
   "11818": "Orik'ando",
@@ -471,8 +496,12 @@
   "11874": "Masat T'andr",
   "11876": "Demon Spirit",
   "11877": "Roon Wildmane",
+  "11878": "Nathanos Blightcaller",
   "1188": "Grizzled Black Bear",
+  "11881": "Twilight Geolord",
+  "11885": "Blighthound",
   "1189": "Black Bear Patriarch",
+  "11896": "Borelgore",
   "11899": "Shardi",
   "119": "Longsnout",
   "1190": "Mountain Boar",
@@ -545,6 +574,8 @@
   "1216": "Shore Crawler",
   "12160": "Shadowglen Sentinel",
   "1217": "Glorin Steelbrow",
+  "12178": "Tortured Druid",
+  "12179": "Tortured Sentinel",
   "12196": "Innkeeper Kaylisk",
   "12198": "Martin Lindsey",
   "122": "Defias Highwayman",
@@ -555,6 +586,8 @@
   "12241": "Magra",
   "12245": "Vendor-Tron 1000",
   "12246": "Super-Seller 680",
+  "12250": "Zaeldarr the Outcast",
+  "12261": "Infected Mossflayer",
   "12277": "Melizza Brimbuzzle",
   "1229": "Granis Swiftaxe",
   "12296": "Sickly Gazelle",
@@ -564,6 +597,7 @@
   "12319": "Burning Blade Toxicologist",
   "1232": "Azar Stronghammer",
   "12320": "Burning Blade Crusher",
+  "12322": "Quel'Lithien Protector",
   "12338": "Shadowprey Guardian",
   "12340": "Drulzegar Skraghook",
   "12347": "Enraged Reef Crawler",
@@ -577,6 +611,7 @@
   "1242": "Karl Boran",
   "12423": "Guard Roberts",
   "12425": "Flint Shadowmore",
+  "12428": "Deathguard Kel",
   "12430": "Grunt Kor'ja",
   "12431": "Gorefang",
   "12432": "Old Vicejaw",
@@ -595,10 +630,12 @@
   "1256": "Quarrymaster Thesten",
   "1257": "Keldric Boucher",
   "12576": "Grish Longrunner",
+  "12577": "Jarrodenus",
   "12579": "Bloodfury Ripper",
   "1258": "Black Ravager Mastiff",
   "12580": "Reginald Windsor",
   "12581": "Mercutio",
+  "1259": "Gobbler",
   "126": "Murloc Coastrunner",
   "12616": "Vhulgra",
   "12617": "Khaelyn Steelwing",
@@ -631,6 +668,14 @@
   "12759": "Tideress",
   "1276": "Mountaineer Brokk",
   "12776": "Hraug",
+  "12788": "Legionnaire Teena",
+  "12789": "Blood Guard Hini'wana",
+  "12791": "Chieftain Earthbind",
+  "12792": "Lady Palanseer",
+  "12793": "Brave Stonehide",
+  "12794": "Stone Guard Zarg",
+  "12795": "First Sergeant Hola'mahi",
+  "12796": "Raider Bork",
   "12799": "Sergeant Ba'sha",
   "1280": "Mountaineer Droken",
   "12807": "Greshka",
@@ -675,6 +720,7 @@
   "12941": "Jase Farlane",
   "12943": "Werg Thickblade",
   "1295": "Lara Moore",
+  "12956": "Zannok Hidepiercer",
   "12959": "Nergal",
   "12961": "Kil'Hiwana",
   "12962": "Wik'Tar",
@@ -692,6 +738,7 @@
   "1309": "Wynne Larson",
   "1310": "Evan Larson",
   "1313": "Maria Lumere",
+  "13136": "Hive'Ashi Drone",
   "1314": "Duncan Cullen",
   "13155": "Deathstalker Agent",
   "13157": "Makasgar",
@@ -704,6 +751,7 @@
   "1321": "Alyssa Griffith",
   "13217": "Thanthaldis Snowgleam",
   "13219": "Jekyll Flandring",
+  "13220": "Layo Starstrike",
   "1323": "Osric Strang",
   "1325": "Jasper Fel",
   "1327": "Reese Langston",
@@ -830,6 +878,7 @@
   "14498": "Tosamina",
   "14499": "Horde Orphan",
   "1451": "Camerick Jongleur",
+  "1452": "Gruham Rumdnul",
   "14527": "Simone the Inconspicuous",
   "14528": "Precious",
   "1453": "Dewin Shimmerdawn",
@@ -838,6 +887,7 @@
   "14567": "Derotain Mudsipper",
   "1457": "Samor Festivus",
   "1458": "Telurinon Moonshadow",
+  "14581": "Sergeant Thunderhorn",
   "1459": "Naela Trance",
   "1461": "Murndan Derth",
   "1462": "Edwina Monzor",
@@ -895,6 +945,7 @@
   "14833": "Chronos",
   "14841": "Rinling",
   "14842": "Melnan Darkstone",
+  "14843": "Kruban Darkblade",
   "14844": "Sylannia",
   "14845": "Stamp Thunderhorn",
   "14846": "Lhara",
@@ -980,10 +1031,18 @@
   "1515": "Executor Zygand",
   "1516": "Konda",
   "15165": "Haughty Modiste",
+  "15174": "Calandrath",
+  "15175": "Khur Hornstriker",
+  "15176": "Vargus",
+  "15178": "Runk Windtamer",
+  "15179": "Mishta",
   "1518": "Apothecary Johaan",
+  "15183": "Geologist Larksbane",
+  "15184": "Cenarion Hold Infantry",
   "15187": "Cenarion Emissary Jademoon",
   "15188": "Cenarion Emissary Blackhoof",
   "1519": "Deathguard Simmer",
+  "15191": "Windcaller Proudhorn",
   "152": "Brother Danil",
   "1520": "Rattlecage Soldier",
   "1521": "Gretchen Dedmar",
@@ -992,10 +1051,13 @@
   "1525": "Rotting Dead",
   "1526": "Ravaged Corpse",
   "1527": "Hungering Dead",
+  "15270": "Huum Wildmane",
   "1528": "Shambling Horror",
+  "15282": "Aurel Goldleaf",
   "1529": "Bleeding Horror",
   "1530": "Rotting Ancestor",
   "15303": "Maxima Blastenheimer",
+  "15306": "Bor Wildmane",
   "1531": "Lost Soul",
   "1532": "Wandering Spirit",
   "1534": "Wailing Ancestor",
@@ -1045,8 +1107,10 @@
   "1570": "Executor Arren",
   "1571": "Shellei Brondir",
   "1572": "Thorgrum Borrelson",
+  "15722": "Squire Leoren Mal'derath",
   "1573": "Gryth Thurden",
   "16014": "Mux Manascrambler",
+  "16043": "Magma Lord Bokk",
   "16068": "Larva",
   "16093": "Spectral Stalker",
   "16094": "Durik",
@@ -1056,6 +1120,7 @@
   "16284": "Argent Medic",
   "1632": "Adele Fielder",
   "16399": "Bloodsail Traitor",
+  "16416": "Bronn Fitzwrench",
   "16417": "Rumsen Fizzlebrack",
   "16418": "Mupsi Shacklefridd",
   "1642": "Northshire Guard",
@@ -1148,6 +1213,8 @@
   "1795": "Searing Ghoul",
   "1796": "Freezing Ghoul",
   "1797": "Giant Grizzled Bear",
+  "1802": "Hungering Wraith",
+  "1804": "Wailing Death",
   "1805": "Flesh Golem",
   "1809": "Carrion Vulture",
   "1811": "Plaguewing Vulture",
@@ -1420,6 +1487,7 @@
   "222233": "Ohk'zi",
   "222286": "Namida Grimtotem",
   "222478": "Sentinel Keldara Sunblade",
+  "222580": "Child of Apa'ro",
   "2226": "Karos Razok",
   "2227": "Sharlindra",
   "2228": "Lieutenant Farren Orinelle",
@@ -1477,7 +1545,10 @@
   "2285": "Count Remington Ridgewell",
   "228609": "Sulfuron Smuggler",
   "228610": "Blackrock Bootlegger",
+  "228620": "Slack-Jawed Ghoul",
   "2287": "Crushridge Warmonger",
+  "229016": "Orthas",
+  "229018": "Rotting Dwarf Corpse",
   "230317": "Mokvar",
   "230319": "Deliana",
   "2305": "Foreman Bonds",
@@ -2028,6 +2099,7 @@
   "2558": "Witherbark Berserker",
   "255829": "Clugfist",
   "255830": "Malevolent Storm",
+  "255831": "Mangled Corpse",
   "255833": "Rohash",
   "255849": "Bolder'ok Magus",
   "255850": "Bolder'ok Brute",
@@ -2465,6 +2537,8 @@
   "2619": "Hammerfall Grunt",
   "261914": "Tainted Hyjal Owl",
   "261928": "Webbed Mudsnout Gnoll",
+  "261992": "Injured Soldier",
+  "261998": "Cenarion Hold Berserker",
   "2620": "Prairie Dog",
   "262006": "Twilight Ritual Circle",
   "262031": "Sister Rowland",
@@ -2740,6 +2814,7 @@
   "269175": "Carnivorous Weed",
   "2692": "Highvale Scout",
   "269206": "Venomhide Ravasaur",
+  "269213": "Hailspite",
   "269254": "Famished Blackworg",
   "2693": "Highvale Marksman",
   "2694": "Highvale Ranger",
@@ -2815,6 +2890,7 @@
   "2716": "Dustbelcher Wyrmhunter",
   "271613": "Unfinished Abomination",
   "271637": "Vigilantes Active",
+  "271638": "Here!",
   "271640": "Good Camping",
   "271641": "Bad Farm",
   "271642": "Missed You",
@@ -2854,6 +2930,7 @@
   "272307": "Legashi Satyr",
   "272313": "Brineshell Clacker",
   "272315": "Brineshell Snapper",
+  "272342": "Gargantuan Plaguebat",
   "272377": "Methuselah Crab",
   "272384": "Elder Daggermaw",
   "272389": "Marsh Owl",
@@ -2868,6 +2945,7 @@
   "2727": "Crag Coyote",
   "2728": "Feral Crag Coyote",
   "2729": "Elder Crag Coyote",
+  "272957": "Adelbert Edmunds",
   "272958": "Rickard Hardee",
   "273": "Tavernkeep Smitts",
   "273004": "Cat",
@@ -3011,7 +3089,7 @@
   "277059": "Je'lu",
   "277067": "Vela El'wyth",
   "2771": "Drum Fel",
-  "277154": "Kyle the Frenzied",
+  "277154": "Kyle the Friendly",
   "277182": "Ahab Wheathoof",
   "277188": "SI:7 Agent",
   "2772": "Korin Fel",
@@ -4174,6 +4252,7 @@
   "4467": "Vilebranch Soothsayer",
   "4468": "Jade Sludge",
   "4469": "Emerald Ooze",
+  "4472": "Haunting Vision",
   "4474": "Rotting Cadaver",
   "4475": "Blighted Zombie",
   "4479": "Fardel Dabyrie",
@@ -4262,6 +4341,7 @@
   "4603": "Nicholas Atwood",
   "4604": "Abigail Sawyer",
   "4605": "Basil Frye",
+  "4606": "Aelthalyste",
   "4607": "Father Lankester",
   "4609": "Doctor Marsh",
   "4610": "Algernon",
@@ -4552,8 +4632,8 @@
   "5353": "Itharius",
   "5357": "Land Walker",
   "5358": "Cliff Giant",
-  "5359": "Shore Strider",
-  "5360": "Deep Strider",
+  "5359": "Zapped Shore Strider",
+  "5360": "Zapped Deep Strider",
   "5361": "Wave Strider",
   "5362": "Northspring Harpy",
   "5363": "Northspring Roguefeather",
@@ -4625,6 +4705,7 @@
   "5483": "Erika Tate",
   "5484": "Brother Benjamin",
   "5485": "Thistleshrub Rootshaper",
+  "5489": "Brother Joshua",
   "5490": "Gnarled Thistleshrub",
   "5493": "Arnold Leland",
   "5497": "Jennea Cannon",
@@ -4763,7 +4844,6 @@
   "5774": "Riding Wolf",
   "5780": "Cloned Ectoplasm",
   "5781": "Silithid Creeper Egg",
-  "5782": "Crildor",
   "5783": "Kalldan Felmoon",
   "5784": "Waldor",
   "5792": "Drag Master Miglen",
@@ -5135,6 +5215,7 @@
   "702": "Bloodscalp Scavenger",
   "7026": "Blackrock Sorcerer",
   "7027": "Blackrock Slayer",
+  "7028": "Blackrock Warlock",
   "703": "Lieutenant Fangore",
   "7031": "Obsidian Elemental",
   "7032": "Greater Obsidian Elemental",
@@ -5254,6 +5335,9 @@
   "7428": "Frostmaul Giant",
   "7429": "Frostmaul Preserver",
   "743": "Wyrmkin Dreamwalker",
+  "7435": "Cobalt Wyrmkin",
+  "7436": "Cobalt Scalebane",
+  "7437": "Cobalt Mageweaver",
   "7438": "Winterfall Ursa",
   "7439": "Winterfall Shaman",
   "744": "Green Scalebane",
@@ -5270,6 +5354,9 @@
   "745": "Scalebane Captain",
   "7450": "Ragged Owlbeast",
   "7451": "Raging Owlbeast",
+  "7452": "Crazed Owlbeast",
+  "7453": "Moontouched Owlbeast",
+  "7454": "Berserk Owlbeast",
   "7455": "Winterspring Owl",
   "7456": "Winterspring Screecher",
   "7457": "Rogue Ice Thistle",
@@ -5277,6 +5364,9 @@
   "7459": "Ice Thistle Matriarch",
   "746": "Elder Dragonkin",
   "7460": "Ice Thistle Patriarch",
+  "7461": "Hederine Initiate",
+  "7462": "Hederine Manastalker",
+  "7463": "Hederine Slayer",
   "747": "Marsh Murloc",
   "7485": "Nargatt",
   "7489": "Silverpine Deathguard",
@@ -5397,6 +5487,7 @@
   "7902": "Treasure Hunting Buccaneer",
   "791": "Lindsay Ashlock",
   "7917": "Brother Sarno",
+  "7918": "Stone Watcher of Norgannon",
   "793": "Kara Adams",
   "7937": "High Tinker Mekkatorque",
   "7939": "Feathermoon Sentinel",
@@ -5525,17 +5616,36 @@
   "850": "Erin",
   "8508": "Gretta Ganter",
   "8518": "Rynthariel the Keymaster",
+  "8525": "Scourge Warder",
+  "8527": "Scourge Guard",
   "8528": "Dread Weaver",
   "8529": "Scourge Champion",
   "853": "Coldridge Mountaineer",
+  "8531": "Gibbering Ghoul",
   "8532": "Diseased Flayer",
+  "8534": "Putrid Gargoyle",
   "8535": "Putrid Shrieker",
+  "8539": "Eyeless Watcher",
   "854": "Young Jungle Stalker",
   "8540": "Torn Screamer",
+  "8541": "Hate Shrieker",
   "8542": "Death Singer",
+  "8543": "Stitched Horror",
+  "8546": "Dark Adept",
+  "8548": "Vile Tutor",
   "855": "Young Stranglethorn Raptor",
+  "8550": "Shadowmage",
+  "8551": "Dark Summoner",
   "8554": "Chief Sharptusk Thornmantle",
+  "8557": "Crypt Horror",
+  "8558": "Crypt Slayer",
   "856": "Young Lashtail Raptor",
+  "8560": "Mossflayer Scout",
+  "8561": "Mossflayer Shadowhunter",
+  "8562": "Mossflayer Cannibal",
+  "8563": "Woodsman",
+  "8564": "Ranger",
+  "8565": "Pathstrider",
   "8566": "Dark Iron Lookout",
   "8576": "Ag'tor Bloodfist",
   "8579": "Yeh'kinya",
@@ -5548,8 +5658,10 @@
   "8587": "Jediga",
   "8588": "Umbranse the Spiritspeaker",
   "859": "Guard Berton",
+  "8596": "Plaguehound Runt",
   "8597": "Plaguehound",
   "8598": "Frenzied Plaguehound",
+  "8600": "Plaguebat",
   "8601": "Noxious Plaguebat",
   "8602": "Monstrous Plaguebat",
   "8603": "Carrion Grub",
@@ -5645,6 +5757,7 @@
   "903": "Guard Howe",
   "9043": "Scarshield Grunt",
   "9044": "Scarshield Sentry",
+  "9045": "Scarshield Acolyte",
   "905": "Sharptooth Frenzy",
   "906": "Maximillian Crowe",
   "9076": "Ghede",
@@ -5744,6 +5857,7 @@
   "9529": "Maybess Riverbreeze",
   "9536": "Maxwort Uberglint",
   "9544": "Yuka Screwspigot",
+  "9548": "Cawind Trueaim",
   "9549": "Borand",
   "9551": "Starn",
   "9552": "Zanara",
@@ -5795,6 +5909,7 @@
   "984": "Thralosh",
   "985": "Malosh",
   "9856": "Auctioneer Grimful",
+  "9857": "Auctioneer Grizzlin",
   "9858": "Auctioneer Kresky",
   "9859": "Auctioneer Lympkin",
   "986": "Haromm",
@@ -5824,7 +5939,7 @@
   "9999": "Ringo"
  },
  "partial": false,
- "received": 1796298915,
+ "received": 1796470108,
  "result": {
   "exporter": "eglink",
   "part": 1,
@@ -6026,6 +6141,118 @@
       },
       "name": "Young Moonkin"
      },
+     "10221": {
+      "buckets": {},
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null,
+      "skins": {
+       "items": {
+        "8170": {
+         "drops": 3,
+         "qty": 4
+        }
+       },
+       "skinned": 3
+      }
+     },
+     "1024": {
+      "buckets": {
+       "1": {
+        "items": {
+         "1468": {
+          "drops": 1,
+          "qty": 1
+         },
+         "5524": {
+          "drops": 1,
+          "qty": 1
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 26,
+         "drops": 1,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {
+       "1437": {
+        "520": 1
+       }
+      },
+      "levels": [
+       21,
+       21
+      ],
+      "maps": {
+       "1437": 1
+      },
+      "name": "Bluegill Murloc"
+     },
+     "1026": {
+      "buckets": {
+       "1": {
+        "items": {
+         "1468": {
+          "drops": 1,
+          "qty": 1
+         },
+         "5784": {
+          "drops": 1,
+          "qty": 1
+         },
+         "929": {
+          "drops": 1,
+          "qty": 1
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 46,
+         "drops": 1,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {
+       "1437": {
+        "520": 1
+       }
+      },
+      "levels": [
+       23,
+       23
+      ],
+      "maps": {
+       "1437": 1
+      },
+      "name": "Bluegill Forager"
+     },
+     "10268": {
+      "buckets": {},
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null,
+      "skins": {
+       "items": {
+        "8170": {
+         "drops": 1,
+         "qty": 4
+        }
+       },
+       "skinned": 1
+      }
+     },
      "1028": {
       "buckets": {
        "1": {
@@ -6038,30 +6265,35 @@
           "drops": 1,
           "qty": 1
          },
+         "5784": {
+          "drops": 1,
+          "qty": 1
+         },
          "6308": {
           "drops": 1,
           "qty": 1
          },
          "730": {
-          "drops": 2,
-          "qty": 2
+          "drops": 3,
+          "qty": 3
          }
         },
-        "kills": 3,
-        "lootable": 3,
+        "kills": 4,
+        "lootable": 4,
         "money": {
-         "copper": 126,
-         "drops": 3,
+         "copper": 192,
+         "drops": 4,
          "max": null,
          "min": null
         },
-        "opened": 3
+        "opened": 4
        }
       },
       "cells": {
        "1437": {
         "366": 1,
-        "416": 2
+        "416": 2,
+        "520": 1
        }
       },
       "levels": [
@@ -6069,7 +6301,7 @@
        24
       ],
       "maps": {
-       "1437": 3
+       "1437": 4
       },
       "name": "Bluegill Muckdweller"
      },
@@ -6349,29 +6581,30 @@
           "qty": 1
          }
         },
-        "kills": 2,
-        "lootable": 2,
+        "kills": 3,
+        "lootable": 3,
         "money": {
-         "copper": 223,
-         "drops": 2,
+         "copper": 356,
+         "drops": 3,
          "max": null,
          "min": null
         },
-        "opened": 2
+        "opened": 3
        }
       },
       "cells": {
        "1437": {
+        "420": 1,
         "712": 1,
         "763": 1
        }
       },
       "levels": [
-       25,
+       24,
        25
       ],
       "maps": {
-       "1437": 2
+       "1437": 3
       },
       "name": "Fen Creeper"
      },
@@ -6617,6 +6850,74 @@
        "1441": 2
       },
       "name": "Grimtotem Geomancer"
+     },
+     "10806": {
+      "buckets": {
+       "1": {
+        "items": {
+         "11410": {
+          "drops": 1,
+          "qty": 1
+         },
+         "3730": {
+          "drops": 1,
+          "qty": 1
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {
+       "1452": {
+        "1466": 1,
+        "1563": 1
+       }
+      },
+      "levels": [
+       56,
+       56
+      ],
+      "maps": {
+       "1452": 1
+      },
+      "name": "Ursius"
+     },
+     "10807": {
+      "buckets": {
+       "1": {
+        "items": {},
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 0
+       }
+      },
+      "cells": {
+       "1452": {
+        "1578": 1
+       }
+      },
+      "levels": [
+       58,
+       58
+      ],
+      "maps": {
+       "1452": 1
+      },
+      "name": "Brumeran"
      },
      "1082": {
       "buckets": {
@@ -6984,18 +7285,21 @@
       "buckets": {
        "1": {
         "items": {},
-        "kills": 1,
-        "lootable": 1,
+        "kills": 2,
+        "lootable": 2,
         "money": {
-         "copper": 337,
-         "drops": 1,
+         "copper": 545,
+         "drops": 2,
          "max": null,
          "min": null
         },
-        "opened": 1
+        "opened": 2
        }
       },
       "cells": {
+       "1448": {
+        "1503": 1
+       },
        "1452": {
         "871": 1
        }
@@ -7005,6 +7309,7 @@
        57
       ],
       "maps": {
+       "1448": 1,
        "1452": 1
       },
       "name": "Winterfall Runner"
@@ -8760,6 +9065,181 @@
       },
       "name": "Tunnel Rat Vermin"
      },
+     "11735": {
+      "buckets": {
+       "1": {
+        "items": {
+         "12037": {
+          "drops": 10,
+          "qty": 10
+         },
+         "19933": {
+          "drops": 7,
+          "qty": 7
+         },
+         "19934": {
+          "drops": 15,
+          "qty": 15
+         }
+        },
+        "kills": 27,
+        "lootable": 24,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 24
+       }
+      },
+      "cells": {
+       "1451": {
+        "1020": 1,
+        "1070": 1,
+        "1415": 1,
+        "1416": 2,
+        "1514": 1,
+        "1519": 1,
+        "1520": 1,
+        "1570": 3,
+        "1572": 1,
+        "1573": 1,
+        "1614": 1,
+        "1619": 1,
+        "1669": 1,
+        "1672": 3,
+        "1720": 1,
+        "1722": 1,
+        "1768": 1
+       }
+      },
+      "levels": [
+       54,
+       55
+      ],
+      "maps": {
+       "1451": 27
+      },
+      "name": "Stonelash Scorpid"
+     },
+     "11738": {
+      "buckets": {
+       "1": {
+        "items": {
+         "10285": {
+          "drops": 3,
+          "qty": 3
+         },
+         "12205": {
+          "drops": 8,
+          "qty": 8
+         },
+         "14227": {
+          "drops": 3,
+          "qty": 5
+         },
+         "4337": {
+          "drops": 2,
+          "qty": 2
+         },
+         "4585": {
+          "drops": 10,
+          "qty": 10
+         }
+        },
+        "kills": 22,
+        "lootable": 21,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 18
+       }
+      },
+      "cells": {
+       "1451": {
+        "1068": 1,
+        "1416": 1,
+        "1462": 1,
+        "1519": 1,
+        "1520": 1,
+        "1570": 1,
+        "1620": 1,
+        "1665": 2,
+        "1666": 1,
+        "1669": 1,
+        "1672": 2,
+        "1721": 1,
+        "1722": 2,
+        "1768": 2,
+        "966": 1
+       }
+      },
+      "levels": [
+       55,
+       56
+      ],
+      "maps": {
+       "1451": 22
+      },
+      "name": "Sand Skitterer"
+     },
+     "11740": {
+      "buckets": {
+       "1": {
+        "items": {
+         "20424": {
+          "drops": 7,
+          "qty": 7
+         },
+         "3669": {
+          "drops": 8,
+          "qty": 8
+         },
+         "3676": {
+          "drops": 9,
+          "qty": 9
+         }
+        },
+        "kills": 16,
+        "lootable": 14,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 14
+       }
+      },
+      "cells": {
+       "1451": {
+        "1070": 1,
+        "1415": 1,
+        "1416": 1,
+        "1665": 2,
+        "1670": 1,
+        "1671": 1,
+        "1720": 1,
+        "1721": 1,
+        "1722": 1,
+        "1768": 1,
+        "966": 1,
+        "968": 1
+       }
+      },
+      "levels": [
+       55,
+       56
+      ],
+      "maps": {
+       "1451": 16
+      },
+      "name": "Dredge Striker"
+     },
      "11785": {
       "buckets": {},
       "cells": {
@@ -9670,6 +10150,65 @@
       },
       "name": "Shore Crawler"
      },
+     "12178": {
+      "buckets": {
+       "1": {
+        "items": {},
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 634,
+         "drops": 1,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {
+       "1451": {
+        "1577": 1
+       }
+      },
+      "levels": [
+       55,
+       55
+      ],
+      "maps": {
+       "1451": 1
+      },
+      "name": "Tortured Druid"
+     },
+     "12179": {
+      "buckets": {
+       "1": {
+        "items": {},
+        "kills": 2,
+        "lootable": 2,
+        "money": {
+         "copper": 1456,
+         "drops": 2,
+         "max": null,
+         "min": null
+        },
+        "opened": 2
+       }
+      },
+      "cells": {
+       "1451": {
+        "1576": 1,
+        "1577": 1
+       }
+      },
+      "levels": [
+       57,
+       57
+      ],
+      "maps": {
+       "1451": 2
+      },
+      "name": "Tortured Sentinel"
+     },
      "122": {
       "buckets": {
        "1": {
@@ -10512,7 +11051,7 @@
       "buckets": {
        "1": {
         "items": {},
-        "kills": 13,
+        "kills": 14,
         "lootable": 0,
         "money": {
          "copper": 0,
@@ -10526,7 +11065,8 @@
       "cells": {
        "1411": {
         "1012": 1,
-        "1063": 1,
+        "1013": 1,
+        "1063": 2,
         "1312": 1,
         "1313": 3
        },
@@ -10734,6 +11274,36 @@
        "1443": 1
       },
       "name": "Burning Blade Seer"
+     },
+     "13136": {
+      "buckets": {
+       "1": {
+        "items": {},
+        "kills": 2,
+        "lootable": 2,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 0
+       }
+      },
+      "cells": {
+       "1451": {
+        "1576": 1,
+        "1577": 1
+       }
+      },
+      "levels": [
+       58,
+       58
+      ],
+      "maps": {
+       "1451": 2
+      },
+      "name": "Hive'Ashi Drone"
      },
      "13718": {
       "buckets": {
@@ -11012,8 +11582,8 @@
           "qty": 3
          }
         },
-        "kills": 20,
-        "lootable": 18,
+        "kills": 22,
+        "lootable": 20,
         "money": {
          "copper": 0,
          "drops": 0,
@@ -11037,7 +11607,7 @@
         "472": 2,
         "473": 2,
         "474": 1,
-        "475": 1,
+        "475": 3,
         "522": 1
        }
       },
@@ -11046,9 +11616,22 @@
        22
       ],
       "maps": {
-       "1437": 20
+       "1437": 22
       },
-      "name": "Young Wetlands Crocolisk"
+      "name": "Young Wetlands Crocolisk",
+      "skins": {
+       "items": {
+        "2318": {
+         "drops": 1,
+         "qty": 1
+        },
+        "783": {
+         "drops": 1,
+         "qty": 1
+        }
+       },
+       "skinned": 2
+      }
      },
      "1426": {
       "buckets": {
@@ -11408,20 +11991,20 @@
           "qty": 1
          },
          "1368": {
-          "drops": 1,
-          "qty": 1
+          "drops": 2,
+          "qty": 2
          },
          "1370": {
-          "drops": 1,
-          "qty": 1
+          "drops": 2,
+          "qty": 2
          },
          "1372": {
           "drops": 2,
           "qty": 2
          },
          "1374": {
-          "drops": 1,
-          "qty": 1
+          "drops": 2,
+          "qty": 2
          },
          "1376": {
           "drops": 4,
@@ -11448,8 +12031,8 @@
           "qty": 1
          },
          "2589": {
-          "drops": 23,
-          "qty": 23
+          "drops": 25,
+          "qty": 25
          },
          "2651": {
           "drops": 1,
@@ -11460,26 +12043,26 @@
           "qty": 2
          },
          "4604": {
-          "drops": 11,
-          "qty": 11
+          "drops": 12,
+          "qty": 12
          }
         },
-        "kills": 67,
-        "lootable": 61,
+        "kills": 75,
+        "lootable": 69,
         "money": {
-         "copper": 158,
-         "drops": 61,
+         "copper": 176,
+         "drops": 69,
          "max": null,
          "min": null
         },
-        "opened": 61
+        "opened": 69
        }
       },
       "cells": {
        "1420": {
-        "780": 2,
-        "781": 24,
-        "782": 6,
+        "780": 3,
+        "781": 29,
+        "782": 8,
         "831": 15,
         "832": 8
        }
@@ -11489,7 +12072,7 @@
        1
       ],
       "maps": {
-       "1420": 67
+       "1420": 75
       },
       "name": "Mindless Zombie"
      },
@@ -11530,12 +12113,12 @@
           "qty": 2
          },
          "2211": {
-          "drops": 1,
-          "qty": 1
+          "drops": 2,
+          "qty": 2
          },
          "2589": {
-          "drops": 13,
-          "qty": 13
+          "drops": 18,
+          "qty": 18
          },
          "2649": {
           "drops": 1,
@@ -11550,26 +12133,26 @@
           "qty": 1
          },
          "4604": {
-          "drops": 4,
-          "qty": 4
+          "drops": 5,
+          "qty": 5
          }
         },
-        "kills": 62,
-        "lootable": 57,
+        "kills": 71,
+        "lootable": 65,
         "money": {
-         "copper": 151,
-         "drops": 57,
+         "copper": 175,
+         "drops": 65,
          "max": null,
          "min": null
         },
-        "opened": 57
+        "opened": 65
        }
       },
       "cells": {
        "1420": {
-        "780": 2,
-        "781": 20,
-        "782": 3,
+        "780": 5,
+        "781": 23,
+        "782": 5,
         "830": 3,
         "831": 24,
         "832": 4,
@@ -11581,7 +12164,7 @@
        2
       ],
       "maps": {
-       "1420": 62
+       "1420": 71
       },
       "name": "Wretched Zombie"
      },
@@ -11594,8 +12177,8 @@
           "qty": 1
          },
          "1367": {
-          "drops": 1,
-          "qty": 1
+          "drops": 2,
+          "qty": 2
          },
          "1368": {
           "drops": 1,
@@ -11606,8 +12189,8 @@
           "qty": 1
          },
          "1374": {
-          "drops": 2,
-          "qty": 2
+          "drops": 3,
+          "qty": 3
          },
          "1376": {
           "drops": 3,
@@ -11626,8 +12209,12 @@
           "qty": 2
          },
          "1476": {
-          "drops": 26,
-          "qty": 27
+          "drops": 32,
+          "qty": 34
+         },
+         "2649": {
+          "drops": 1,
+          "qty": 1
          },
          "2650": {
           "drops": 2,
@@ -11646,36 +12233,37 @@
           "qty": 1
          },
          "7100": {
-          "drops": 20,
-          "qty": 21
+          "drops": 23,
+          "qty": 24
          },
          "7101": {
-          "drops": 26,
-          "qty": 28
+          "drops": 29,
+          "qty": 31
          },
          "828": {
           "drops": 1,
           "qty": 1
          }
         },
-        "kills": 63,
-        "lootable": 60,
+        "kills": 73,
+        "lootable": 70,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 60
+        "opened": 70
        }
       },
       "cells": {
        "1420": {
         "678": 1,
-        "679": 12,
+        "679": 13,
         "727": 1,
-        "728": 13,
-        "729": 19,
+        "728": 17,
+        "729": 22,
+        "730": 1,
         "778": 5,
         "779": 1
        }
@@ -11685,7 +12273,7 @@
        3
       ],
       "maps": {
-       "1420": 63
+       "1420": 73
       },
       "name": "Young Night Web Spider"
      },
@@ -11718,8 +12306,8 @@
           "qty": 1
          },
          "1476": {
-          "drops": 28,
-          "qty": 28
+          "drops": 31,
+          "qty": 31
          },
          "2210": {
           "drops": 1,
@@ -11737,9 +12325,13 @@
           "drops": 1,
           "qty": 1
          },
+         "2652": {
+          "drops": 1,
+          "qty": 1
+         },
          "2653": {
-          "drops": 2,
-          "qty": 2
+          "drops": 3,
+          "qty": 3
          },
          "3363": {
           "drops": 1,
@@ -11750,30 +12342,30 @@
           "qty": 1
          },
          "7100": {
-          "drops": 29,
-          "qty": 31
+          "drops": 32,
+          "qty": 34
          },
          "7101": {
-          "drops": 34,
-          "qty": 36
+          "drops": 38,
+          "qty": 40
          }
         },
-        "kills": 81,
-        "lootable": 74,
+        "kills": 89,
+        "lootable": 82,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 74
+        "opened": 82
        }
       },
       "cells": {
        "1420": {
-        "629": 26,
-        "630": 6,
-        "679": 19,
+        "629": 28,
+        "630": 7,
+        "679": 23,
         "680": 1
        }
       },
@@ -11782,7 +12374,7 @@
        4
       ],
       "maps": {
-       "1420": 81
+       "1420": 89
       },
       "name": "Night Web Spider"
      },
@@ -11799,8 +12391,8 @@
           "qty": 2
          },
          "1367": {
-          "drops": 1,
-          "qty": 1
+          "drops": 2,
+          "qty": 2
          },
          "1368": {
           "drops": 1,
@@ -11811,6 +12403,10 @@
           "qty": 3
          },
          "1370": {
+          "drops": 2,
+          "qty": 2
+         },
+         "1374": {
           "drops": 1,
           "qty": 1
          },
@@ -11831,12 +12427,12 @@
           "qty": 1
          },
          "159": {
-          "drops": 4,
-          "qty": 4
+          "drops": 5,
+          "qty": 5
          },
          "2070": {
-          "drops": 19,
-          "qty": 19
+          "drops": 22,
+          "qty": 22
          },
          "2210": {
           "drops": 1,
@@ -11847,8 +12443,8 @@
           "qty": 1
          },
          "2589": {
-          "drops": 25,
-          "qty": 25
+          "drops": 26,
+          "qty": 26
          },
          "2649": {
           "drops": 2,
@@ -11883,15 +12479,15 @@
           "qty": 1
          }
         },
-        "kills": 119,
-        "lootable": 95,
+        "kills": 129,
+        "lootable": 106,
         "money": {
-         "copper": 270,
-         "drops": 95,
+         "copper": 300,
+         "drops": 106,
          "max": null,
          "min": null
         },
-        "opened": 95
+        "opened": 106
        }
       },
       "cells": {
@@ -11899,12 +12495,12 @@
         "883": 10,
         "884": 10,
         "931": 1,
-        "932": 3,
-        "933": 32,
-        "934": 14,
+        "932": 7,
+        "933": 34,
+        "934": 15,
         "935": 1,
         "982": 2,
-        "983": 5
+        "983": 8
        }
       },
       "levels": [
@@ -11912,7 +12508,7 @@
        3
       ],
       "maps": {
-       "1420": 119
+       "1420": 129
       },
       "name": "Scarlet Convert"
      },
@@ -11920,7 +12516,15 @@
       "buckets": {
        "1": {
         "items": {
+         "1367": {
+          "drops": 1,
+          "qty": 1
+         },
          "1369": {
+          "drops": 1,
+          "qty": 1
+         },
+         "1374": {
           "drops": 1,
           "qty": 1
          },
@@ -11929,34 +12533,44 @@
           "qty": 1
          },
          "2070": {
+          "drops": 5,
+          "qty": 5
+         },
+         "2210": {
+          "drops": 1,
+          "qty": 1
+         },
+         "2589": {
           "drops": 4,
           "qty": 4
          },
-         "2589": {
-          "drops": 2,
-          "qty": 2
+         "2654": {
+          "drops": 1,
+          "qty": 1
          },
          "2656": {
           "drops": 1,
           "qty": 1
          }
         },
-        "kills": 11,
-        "lootable": 11,
+        "kills": 16,
+        "lootable": 16,
         "money": {
-         "copper": 30,
-         "drops": 11,
+         "copper": 44,
+         "drops": 16,
          "max": null,
          "min": null
         },
-        "opened": 11
+        "opened": 16
        }
       },
       "cells": {
        "1420": {
         "884": 1,
-        "933": 2,
-        "934": 10
+        "932": 1,
+        "933": 4,
+        "934": 11,
+        "983": 1
        }
       },
       "levels": [
@@ -11964,7 +12578,7 @@
        4
       ],
       "maps": {
-       "1420": 11
+       "1420": 16
       },
       "name": "Scarlet Initiate"
      },
@@ -12033,27 +12647,27 @@
           "qty": 1
          },
          "4865": {
-          "drops": 23,
-          "qty": 24
+          "drops": 26,
+          "qty": 27
          },
          "7073": {
-          "drops": 30,
-          "qty": 35
+          "drops": 31,
+          "qty": 36
          },
          "7074": {
-          "drops": 24,
-          "qty": 25
+          "drops": 25,
+          "qty": 26
          }
         },
-        "kills": 74,
-        "lootable": 65,
+        "kills": 79,
+        "lootable": 70,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 65
+        "opened": 70
        }
       },
       "cells": {
@@ -12061,8 +12675,8 @@
         "729": 1,
         "730": 1,
         "731": 3,
-        "732": 9,
-        "733": 9,
+        "732": 10,
+        "733": 10,
         "734": 2,
         "778": 2,
         "779": 3,
@@ -12072,8 +12686,8 @@
         "783": 1,
         "829": 2,
         "830": 2,
-        "833": 4,
-        "834": 1,
+        "833": 6,
+        "834": 2,
         "878": 2,
         "883": 1
        }
@@ -12083,7 +12697,7 @@
        1
       ],
       "maps": {
-       "1420": 74
+       "1420": 79
       },
       "name": "Young Scavenger",
       "skins": {
@@ -12109,29 +12723,30 @@
           "qty": 1
          },
          "4865": {
-          "drops": 1,
-          "qty": 1
+          "drops": 2,
+          "qty": 2
          },
          "7074": {
           "drops": 1,
           "qty": 1
          }
         },
-        "kills": 6,
-        "lootable": 6,
+        "kills": 7,
+        "lootable": 7,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 6
+        "opened": 7
        }
       },
       "cells": {
        "1420": {
         "878": 3,
         "879": 2,
+        "882": 1,
         "928": 1,
         "930": 1
        }
@@ -12141,7 +12756,7 @@
        3
       ],
       "maps": {
-       "1420": 6
+       "1420": 7
       },
       "name": "Ragged Scavenger",
       "skins": {
@@ -12214,8 +12829,8 @@
           "qty": 2
          },
          "2650": {
-          "drops": 2,
-          "qty": 2
+          "drops": 3,
+          "qty": 3
          },
          "2652": {
           "drops": 1,
@@ -12242,47 +12857,47 @@
           "qty": 1
          },
          "4865": {
-          "drops": 26,
-          "qty": 27
+          "drops": 30,
+          "qty": 32
          },
          "7073": {
-          "drops": 29,
-          "qty": 29
+          "drops": 31,
+          "qty": 32
          },
          "7074": {
-          "drops": 19,
-          "qty": 21
+          "drops": 21,
+          "qty": 23
          }
         },
-        "kills": 67,
-        "lootable": 62,
+        "kills": 75,
+        "lootable": 70,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 62
+        "opened": 70
        }
       },
       "cells": {
        "1420": {
         "730": 1,
         "731": 7,
-        "732": 12,
-        "733": 10,
-        "734": 2,
+        "732": 13,
+        "733": 11,
+        "734": 4,
         "778": 2,
         "780": 6,
         "781": 2,
         "782": 4,
-        "784": 1,
-        "785": 4,
+        "784": 3,
+        "785": 5,
         "786": 1,
         "828": 4,
         "829": 1,
         "833": 2,
-        "834": 1,
+        "834": 2,
         "835": 1,
         "883": 1,
         "884": 1
@@ -12293,7 +12908,7 @@
        2
       ],
       "maps": {
-       "1420": 67
+       "1420": 75
       },
       "name": "Duskbat",
       "skins": {
@@ -12415,23 +13030,23 @@
           "qty": 1
          },
          "2589": {
-          "drops": 12,
-          "qty": 17
+          "drops": 15,
+          "qty": 20
          },
          "4604": {
           "drops": 4,
           "qty": 4
          }
         },
-        "kills": 32,
-        "lootable": 30,
+        "kills": 37,
+        "lootable": 35,
         "money": {
-         "copper": 190,
-         "drops": 30,
+         "copper": 221,
+         "drops": 35,
          "max": null,
          "min": null
         },
-        "opened": 30
+        "opened": 35
        }
       },
       "cells": {
@@ -12449,7 +13064,8 @@
         "1217": 1,
         "1218": 8,
         "1219": 3,
-        "1221": 1
+        "1221": 3,
+        "1222": 1
        }
       },
       "levels": [
@@ -12457,7 +13073,7 @@
        7
       ],
       "maps": {
-       "1420": 32
+       "1420": 37
       },
       "name": "Rattlecage Soldier"
      },
@@ -12478,8 +13094,8 @@
           "qty": 1
          },
          "1417": {
-          "drops": 1,
-          "qty": 1
+          "drops": 2,
+          "qty": 2
          },
          "1419": {
           "drops": 1,
@@ -12489,17 +13105,25 @@
           "drops": 1,
           "qty": 1
          },
+         "1427": {
+          "drops": 1,
+          "qty": 1
+         },
          "159": {
-          "drops": 2,
-          "qty": 2
+          "drops": 3,
+          "qty": 3
          },
          "211780": {
           "drops": 1,
           "qty": 1
          },
+         "2138": {
+          "drops": 1,
+          "qty": 1
+         },
          "2589": {
-          "drops": 18,
-          "qty": 32
+          "drops": 22,
+          "qty": 38
          },
          "2642": {
           "drops": 1,
@@ -12509,34 +13133,39 @@
           "drops": 1,
           "qty": 1
          },
+         "2773": {
+          "drops": 1,
+          "qty": 1
+         },
          "4565": {
           "drops": 1,
           "qty": 1
          },
          "4604": {
-          "drops": 7,
-          "qty": 7
+          "drops": 9,
+          "qty": 9
          },
          "8181": {
           "drops": 1,
           "qty": 1
          }
         },
-        "kills": 43,
-        "lootable": 43,
+        "kills": 54,
+        "lootable": 54,
         "money": {
-         "copper": 266,
-         "drops": 43,
+         "copper": 348,
+         "drops": 54,
          "max": null,
          "min": null
         },
-        "opened": 43
+        "opened": 54
        }
       },
       "cells": {
        "1420": {
-        "1065": 1,
+        "1065": 2,
         "1066": 2,
+        "1067": 1,
         "1114": 1,
         "1115": 3,
         "1117": 2,
@@ -12547,14 +13176,15 @@
         "1166": 2,
         "1167": 1,
         "1168": 2,
-        "1169": 6,
-        "1170": 2,
-        "1171": 1,
+        "1169": 8,
+        "1170": 3,
+        "1171": 2,
         "1216": 2,
         "1217": 9,
         "1218": 10,
         "1219": 2,
-        "1221": 1,
+        "1221": 5,
+        "1222": 1,
         "1267": 2,
         "1268": 1
        }
@@ -12564,7 +13194,7 @@
        8
       ],
       "maps": {
-       "1420": 43
+       "1420": 54
       },
       "name": "Darkeye Bonecaster"
      },
@@ -12669,21 +13299,33 @@
           "drops": 1,
           "qty": 1
          },
+         "1411": {
+          "drops": 1,
+          "qty": 1
+         },
          "1412": {
           "drops": 1,
           "qty": 1
          },
+         "1416": {
+          "drops": 1,
+          "qty": 1
+         },
          "159": {
-          "drops": 2,
-          "qty": 2
+          "drops": 3,
+          "qty": 3
          },
          "2210": {
           "drops": 1,
           "qty": 1
          },
          "2589": {
-          "drops": 12,
-          "qty": 16
+          "drops": 15,
+          "qty": 20
+         },
+         "2644": {
+          "drops": 1,
+          "qty": 1
          },
          "2649": {
           "drops": 1,
@@ -12702,23 +13344,23 @@
           "qty": 1
          },
          "4604": {
-          "drops": 2,
-          "qty": 2
+          "drops": 4,
+          "qty": 4
          },
          "774": {
           "drops": 1,
           "qty": 1
          }
         },
-        "kills": 34,
-        "lootable": 32,
+        "kills": 49,
+        "lootable": 46,
         "money": {
-         "copper": 147,
-         "drops": 32,
+         "copper": 203,
+         "drops": 46,
          "max": null,
          "min": null
         },
-        "opened": 32
+        "opened": 46
        }
       },
       "cells": {
@@ -12731,12 +13373,15 @@
         "1322": 3,
         "1323": 5,
         "1324": 3,
-        "1325": 6,
+        "1325": 7,
         "1326": 3,
         "1327": 3,
-        "1375": 5,
+        "1373": 3,
+        "1374": 5,
+        "1375": 6,
         "1376": 2,
-        "1378": 2
+        "1378": 2,
+        "1423": 3
        }
       },
       "levels": [
@@ -12744,7 +13389,7 @@
        6
       ],
       "maps": {
-       "1420": 34
+       "1420": 49
       },
       "name": "Rotting Dead"
      },
@@ -12777,23 +13422,27 @@
           "qty": 1
          },
          "2589": {
-          "drops": 8,
-          "qty": 13
+          "drops": 10,
+          "qty": 17
+         },
+         "2635": {
+          "drops": 1,
+          "qty": 1
          },
          "4604": {
-          "drops": 4,
-          "qty": 4
+          "drops": 5,
+          "qty": 5
          }
         },
-        "kills": 40,
-        "lootable": 34,
+        "kills": 48,
+        "lootable": 42,
         "money": {
-         "copper": 218,
-         "drops": 34,
+         "copper": 279,
+         "drops": 42,
          "max": null,
          "min": null
         },
-        "opened": 34
+        "opened": 42
        }
       },
       "cells": {
@@ -12804,11 +13453,13 @@
         "1276": 1,
         "1322": 7,
         "1323": 7,
-        "1324": 7,
-        "1325": 8,
+        "1324": 9,
+        "1325": 9,
         "1326": 4,
         "1327": 1,
-        "1374": 2,
+        "1373": 2,
+        "1374": 4,
+        "1375": 1,
         "1376": 1,
         "1377": 1,
         "1378": 1
@@ -12819,7 +13470,7 @@
        7
       ],
       "maps": {
-       "1420": 40
+       "1420": 48
       },
       "name": "Ravaged Corpse"
      },
@@ -12866,6 +13517,14 @@
           "drops": 1,
           "qty": 1
          },
+         "1417": {
+          "drops": 1,
+          "qty": 1
+         },
+         "1420": {
+          "drops": 1,
+          "qty": 1
+         },
          "1429": {
           "drops": 1,
           "qty": 1
@@ -12887,8 +13546,8 @@
           "qty": 2
          },
          "2589": {
-          "drops": 12,
-          "qty": 19
+          "drops": 15,
+          "qty": 24
          },
          "2773": {
           "drops": 1,
@@ -12918,31 +13577,36 @@
           "drops": 1,
           "qty": 1
          },
+         "6520": {
+          "drops": 1,
+          "qty": 1
+         },
          "774": {
           "drops": 1,
           "qty": 1
          }
         },
-        "kills": 43,
-        "lootable": 40,
+        "kills": 58,
+        "lootable": 48,
         "money": {
-         "copper": 341,
-         "drops": 40,
+         "copper": 406,
+         "drops": 48,
          "max": null,
          "min": null
         },
-        "opened": 40
+        "opened": 48
        }
       },
       "cells": {
        "1420": {
         "1831": 3,
-        "1879": 3,
-        "1880": 11,
+        "1879": 6,
+        "1880": 13,
         "1881": 10,
-        "1929": 9,
-        "1930": 13,
-        "1931": 3
+        "1929": 10,
+        "1930": 14,
+        "1931": 3,
+        "1979": 1
        }
       },
       "levels": [
@@ -12950,7 +13614,7 @@
        10
       ],
       "maps": {
-       "1420": 43
+       "1420": 58
       },
       "name": "Bleeding Horror"
      },
@@ -13005,6 +13669,10 @@
           "drops": 2,
           "qty": 2
          },
+         "1416": {
+          "drops": 1,
+          "qty": 1
+         },
          "1498": {
           "drops": 1,
           "qty": 1
@@ -13030,39 +13698,43 @@
           "qty": 2
          },
          "2589": {
-          "drops": 12,
-          "qty": 20
+          "drops": 14,
+          "qty": 24
          },
          "4564": {
           "drops": 1,
           "qty": 1
          },
          "4604": {
-          "drops": 2,
-          "qty": 2
+          "drops": 4,
+          "qty": 4
+         },
+         "6267": {
+          "drops": 1,
+          "qty": 1
          },
          "7351": {
           "drops": 1,
           "qty": 1
          }
         },
-        "kills": 45,
-        "lootable": 40,
+        "kills": 57,
+        "lootable": 48,
         "money": {
-         "copper": 370,
-         "drops": 40,
+         "copper": 441,
+         "drops": 48,
          "max": null,
          "min": null
         },
-        "opened": 40
+        "opened": 48
        }
       },
       "cells": {
        "1420": {
-        "1879": 4,
-        "1880": 14,
+        "1879": 5,
+        "1880": 18,
         "1881": 4,
-        "1929": 11,
+        "1929": 13,
         "1930": 11,
         "1931": 2,
         "1979": 1,
@@ -13074,7 +13746,7 @@
        11
       ],
       "maps": {
-       "1420": 45
+       "1420": 57
       },
       "name": "Wandering Spirit"
      },
@@ -13087,10 +13759,14 @@
           "qty": 1
          },
          "1181": {
+          "drops": 2,
+          "qty": 2
+         },
+         "1412": {
           "drops": 1,
           "qty": 1
          },
-         "1412": {
+         "1415": {
           "drops": 1,
           "qty": 1
          },
@@ -13115,8 +13791,12 @@
           "qty": 2
          },
          "2070": {
-          "drops": 2,
-          "qty": 2
+          "drops": 3,
+          "qty": 3
+         },
+         "211780": {
+          "drops": 1,
+          "qty": 1
          },
          "211785": {
           "drops": 1,
@@ -13127,10 +13807,18 @@
           "qty": 1
          },
          "2589": {
-          "drops": 14,
-          "qty": 21
+          "drops": 22,
+          "qty": 33
+         },
+         "2773": {
+          "drops": 1,
+          "qty": 1
          },
          "3373": {
+          "drops": 1,
+          "qty": 1
+         },
+         "4496": {
           "drops": 1,
           "qty": 1
          },
@@ -13139,29 +13827,29 @@
           "qty": 1
          }
         },
-        "kills": 49,
-        "lootable": 46,
+        "kills": 64,
+        "lootable": 60,
         "money": {
-         "copper": 285,
-         "drops": 46,
+         "copper": 367,
+         "drops": 60,
          "max": null,
          "min": null
         },
-        "opened": 46
+        "opened": 60
        }
       },
       "cells": {
        "1420": {
-        "772": 1,
-        "773": 12,
+        "772": 2,
+        "773": 14,
         "775": 2,
         "822": 2,
-        "823": 16,
-        "824": 4,
-        "825": 4,
+        "823": 17,
+        "824": 10,
+        "825": 6,
         "873": 5,
-        "874": 5,
-        "875": 1,
+        "874": 7,
+        "875": 2,
         "924": 2
        }
       },
@@ -13170,7 +13858,7 @@
        7
       ],
       "maps": {
-       "1420": 49
+       "1420": 64
       },
       "name": "Scarlet Warrior"
      },
@@ -13190,17 +13878,25 @@
           "drops": 1,
           "qty": 1
          },
+         "1416": {
+          "drops": 1,
+          "qty": 1
+         },
          "1417": {
           "drops": 2,
           "qty": 2
          },
-         "159": {
+         "1421": {
           "drops": 1,
           "qty": 1
          },
+         "159": {
+          "drops": 2,
+          "qty": 2
+         },
          "2070": {
-          "drops": 1,
-          "qty": 1
+          "drops": 2,
+          "qty": 2
          },
          "211785": {
           "drops": 1,
@@ -13211,8 +13907,12 @@
           "qty": 1
          },
          "2589": {
-          "drops": 11,
-          "qty": 17
+          "drops": 19,
+          "qty": 31
+         },
+         "3373": {
+          "drops": 1,
+          "qty": 1
          },
          "727": {
           "drops": 1,
@@ -13223,26 +13923,28 @@
           "qty": 1
          }
         },
-        "kills": 27,
-        "lootable": 27,
+        "kills": 47,
+        "lootable": 45,
         "money": {
-         "copper": 175,
-         "drops": 27,
+         "copper": 292,
+         "drops": 45,
          "max": null,
          "min": null
         },
-        "opened": 27
+        "opened": 45
        }
       },
       "cells": {
        "1420": {
-        "1233": 3,
+        "1232": 1,
+        "1233": 5,
         "1282": 2,
-        "1283": 17,
-        "1284": 4,
+        "1283": 19,
+        "1284": 9,
         "1332": 1,
-        "1333": 7,
-        "1334": 7
+        "1333": 9,
+        "1334": 11,
+        "1384": 1
        }
       },
       "levels": [
@@ -13250,7 +13952,7 @@
        8
       ],
       "maps": {
-       "1420": 27
+       "1420": 47
       },
       "name": "Scarlet Missionary"
      },
@@ -13259,12 +13961,20 @@
        "1": {
         "items": {
          "118": {
+          "drops": 2,
+          "qty": 2
+         },
+         "1181": {
           "drops": 1,
           "qty": 1
          },
          "1415": {
           "drops": 3,
           "qty": 3
+         },
+         "1417": {
+          "drops": 1,
+          "qty": 1
          },
          "1433": {
           "drops": 1,
@@ -13275,8 +13985,8 @@
           "qty": 6
          },
          "2070": {
-          "drops": 3,
-          "qty": 3
+          "drops": 5,
+          "qty": 5
          },
          "211780": {
           "drops": 1,
@@ -13295,10 +14005,14 @@
           "qty": 2
          },
          "2589": {
-          "drops": 19,
-          "qty": 26
+          "drops": 24,
+          "qty": 33
          },
          "2642": {
+          "drops": 1,
+          "qty": 1
+         },
+         "2643": {
           "drops": 1,
           "qty": 1
          },
@@ -13314,39 +14028,56 @@
           "drops": 1,
           "qty": 1
          },
+         "3370": {
+          "drops": 1,
+          "qty": 1
+         },
+         "5572": {
+          "drops": 1,
+          "qty": 1
+         },
+         "774": {
+          "drops": 1,
+          "qty": 1
+         },
          "805": {
+          "drops": 1,
+          "qty": 1
+         },
+         "9752": {
           "drops": 1,
           "qty": 1
          }
         },
-        "kills": 64,
-        "lootable": 63,
+        "kills": 89,
+        "lootable": 87,
         "money": {
-         "copper": 545,
-         "drops": 63,
+         "copper": 722,
+         "drops": 87,
          "max": null,
          "min": null
         },
-        "opened": 63
+        "opened": 87
        }
       },
       "cells": {
        "1420": {
-        "1233": 2,
-        "1282": 3,
-        "1283": 15,
-        "1284": 6,
+        "1232": 1,
+        "1233": 4,
+        "1282": 4,
+        "1283": 19,
+        "1284": 8,
         "1285": 1,
         "1331": 1,
         "1332": 3,
-        "1333": 13,
-        "1334": 15,
+        "1333": 16,
+        "1334": 17,
         "1927": 3,
         "1928": 2,
-        "1977": 4,
-        "1978": 5,
-        "2027": 5,
-        "2028": 4
+        "1977": 5,
+        "1978": 6,
+        "2027": 7,
+        "2028": 6
        }
       },
       "levels": [
@@ -13354,7 +14085,7 @@
        9
       ],
       "maps": {
-       "1420": 64
+       "1420": 89
       },
       "name": "Scarlet Zealot"
      },
@@ -13375,18 +14106,22 @@
           "qty": 1
          },
          "159": {
-          "drops": 1,
-          "qty": 1
+          "drops": 3,
+          "qty": 3
          },
          "2070": {
           "drops": 2,
           "qty": 2
          },
          "2589": {
-          "drops": 6,
-          "qty": 11
+          "drops": 9,
+          "qty": 15
          },
          "2645": {
+          "drops": 1,
+          "qty": 1
+         },
+         "2963": {
           "drops": 1,
           "qty": 1
          },
@@ -13397,17 +14132,21 @@
          "774": {
           "drops": 1,
           "qty": 1
+         },
+         "8181": {
+          "drops": 1,
+          "qty": 1
          }
         },
-        "kills": 26,
-        "lootable": 23,
+        "kills": 32,
+        "lootable": 29,
         "money": {
-         "copper": 190,
-         "drops": 23,
+         "copper": 259,
+         "drops": 29,
          "max": null,
          "min": null
         },
-        "opened": 23
+        "opened": 29
        }
       },
       "cells": {
@@ -13415,10 +14154,10 @@
         "1926": 1,
         "1927": 2,
         "1928": 1,
-        "1977": 10,
+        "1977": 11,
         "1978": 5,
-        "2027": 6,
-        "2028": 3,
+        "2027": 8,
+        "2028": 5,
         "2077": 1
        }
       },
@@ -13427,7 +14166,7 @@
        10
       ],
       "maps": {
-       "1420": 26
+       "1420": 32
       },
       "name": "Scarlet Friar"
      },
@@ -13509,19 +14248,19 @@
           "qty": 6
          },
          "779": {
-          "drops": 1,
-          "qty": 1
+          "drops": 2,
+          "qty": 2
          }
         },
-        "kills": 21,
-        "lootable": 19,
+        "kills": 24,
+        "lootable": 22,
         "money": {
-         "copper": 125,
-         "drops": 19,
+         "copper": 143,
+         "drops": 22,
          "max": null,
          "min": null
         },
-        "opened": 19
+        "opened": 22
        }
       },
       "cells": {
@@ -13530,7 +14269,9 @@
         "1463": 4,
         "1464": 8,
         "1465": 2,
-        "1514": 2,
+        "1514": 3,
+        "1515": 1,
+        "1564": 1,
         "871": 2,
         "872": 3
        }
@@ -13540,7 +14281,7 @@
        8
       ],
       "maps": {
-       "1420": 21
+       "1420": 24
       },
       "name": "Vile Fin Puddlejumper"
      },
@@ -13552,11 +14293,23 @@
           "drops": 1,
           "qty": 1
          },
+         "1412": {
+          "drops": 1,
+          "qty": 1
+         },
+         "159": {
+          "drops": 1,
+          "qty": 1
+         },
          "2642": {
           "drops": 1,
           "qty": 1
          },
          "3013": {
+          "drops": 1,
+          "qty": 1
+         },
+         "3190": {
           "drops": 1,
           "qty": 1
          },
@@ -13573,19 +14326,19 @@
           "qty": 1
          },
          "779": {
-          "drops": 6,
-          "qty": 6
+          "drops": 7,
+          "qty": 7
          }
         },
-        "kills": 29,
-        "lootable": 29,
+        "kills": 35,
+        "lootable": 35,
         "money": {
-         "copper": 233,
-         "drops": 28,
+         "copper": 273,
+         "drops": 34,
          "max": null,
          "min": null
         },
-        "opened": 28
+        "opened": 34
        }
       },
       "cells": {
@@ -13593,9 +14346,11 @@
         "1414": 4,
         "1463": 4,
         "1464": 10,
-        "1514": 5,
-        "1515": 2,
-        "1564": 3,
+        "1514": 6,
+        "1515": 4,
+        "1564": 4,
+        "1565": 1,
+        "1615": 1,
         "671": 1,
         "722": 1,
         "772": 1,
@@ -13609,7 +14364,7 @@
        9
       ],
       "maps": {
-       "1420": 29
+       "1420": 35
       },
       "name": "Vile Fin Minor Oracle"
      },
@@ -13634,19 +14389,20 @@
           "qty": 1
          }
         },
-        "kills": 4,
-        "lootable": 4,
+        "kills": 5,
+        "lootable": 5,
         "money": {
-         "copper": 43,
-         "drops": 4,
+         "copper": 47,
+         "drops": 5,
          "max": null,
          "min": null
         },
-        "opened": 4
+        "opened": 5
        }
       },
       "cells": {
        "1420": {
+        "1564": 1,
         "1614": 1,
         "671": 1,
         "872": 1
@@ -13657,7 +14413,7 @@
        10
       ],
       "maps": {
-       "1420": 4
+       "1420": 5
       },
       "name": "Vile Fin Muckdweller"
      },
@@ -13666,33 +14422,34 @@
        "1": {
         "items": {
          "2672": {
-          "drops": 20,
-          "qty": 20
+          "drops": 26,
+          "qty": 26
          },
          "3299": {
-          "drops": 4,
-          "qty": 4
+          "drops": 7,
+          "qty": 7
          },
          "3300": {
-          "drops": 6,
-          "qty": 6
+          "drops": 7,
+          "qty": 7
          }
         },
-        "kills": 40,
-        "lootable": 38,
+        "kills": 54,
+        "lootable": 51,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 33
+        "opened": 44
        }
       },
       "cells": {
        "1420": {
         "1019": 1,
-        "1027": 1,
+        "1027": 2,
+        "1126": 1,
         "1128": 2,
         "1178": 3,
         "1223": 1,
@@ -13703,7 +14460,7 @@
         "1275": 3,
         "1376": 1,
         "1426": 4,
-        "1477": 1,
+        "1477": 2,
         "1478": 1,
         "1518": 1,
         "1526": 1,
@@ -13711,14 +14468,22 @@
         "1528": 2,
         "1529": 1,
         "1572": 1,
+        "1573": 3,
+        "1574": 1,
+        "1575": 1,
+        "1577": 1,
         "1578": 2,
+        "1624": 2,
         "1625": 1,
         "1626": 1,
+        "1629": 1,
         "1630": 2,
         "1676": 1,
         "1681": 2,
         "1727": 1,
         "1731": 3,
+        "1732": 1,
+        "970": 1,
         "973": 1
        }
       },
@@ -13727,7 +14492,7 @@
        6
       ],
       "maps": {
-       "1420": 40
+       "1420": 54
       },
       "name": "Decrepit Darkhound",
       "skins": {
@@ -13761,31 +14526,31 @@
           "qty": 1
          },
          "2672": {
-          "drops": 14,
-          "qty": 14
+          "drops": 19,
+          "qty": 19
          },
          "3299": {
-          "drops": 5,
-          "qty": 5
+          "drops": 6,
+          "qty": 6
          },
          "3300": {
-          "drops": 4,
-          "qty": 4
+          "drops": 5,
+          "qty": 5
          },
          "767": {
           "drops": 1,
           "qty": 1
          }
         },
-        "kills": 33,
-        "lootable": 24,
+        "kills": 38,
+        "lootable": 31,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 24
+        "opened": 31
        }
       },
       "cells": {
@@ -13793,10 +14558,13 @@
         "1070": 2,
         "1072": 1,
         "1124": 1,
+        "1126": 1,
         "1172": 1,
         "1173": 1,
         "1174": 3,
-        "1175": 2,
+        "1175": 5,
+        "1176": 1,
+        "1177": 1,
         "1179": 1,
         "1180": 1,
         "1225": 1,
@@ -13807,13 +14575,18 @@
         "1275": 1,
         "1278": 1,
         "1279": 2,
+        "1282": 1,
+        "1283": 1,
         "1284": 1,
         "1285": 2,
         "1332": 1,
+        "1380": 1,
+        "1382": 1,
         "1478": 1,
         "1568": 2,
-        "1729": 1,
-        "1823": 1
+        "1729": 2,
+        "1823": 2,
+        "2029": 1
        }
       },
       "levels": [
@@ -13821,7 +14594,7 @@
        8
       ],
       "maps": {
-       "1420": 33
+       "1420": 38
       },
       "name": "Cursed Darkhound",
       "skins": {
@@ -13860,7 +14633,7 @@
       },
       "cells": {
        "1420": {
-        "2072": 1,
+        "2072": 2,
         "2123": 1
        }
       },
@@ -13979,16 +14752,16 @@
        "1": {
         "items": {
          "12223": {
-          "drops": 22,
-          "qty": 22
+          "drops": 27,
+          "qty": 27
          },
          "211787": {
           "drops": 1,
           "qty": 1
          },
          "4865": {
-          "drops": 14,
-          "qty": 14
+          "drops": 16,
+          "qty": 16
          },
          "6293": {
           "drops": 8,
@@ -13999,27 +14772,27 @@
           "qty": 5
          },
          "7073": {
-          "drops": 11,
-          "qty": 11
+          "drops": 13,
+          "qty": 13
          },
          "7074": {
-          "drops": 24,
-          "qty": 24
+          "drops": 26,
+          "qty": 26
          },
          "774": {
           "drops": 2,
           "qty": 2
          }
         },
-        "kills": 79,
-        "lootable": 70,
+        "kills": 90,
+        "lootable": 81,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 70
+        "opened": 79
        }
       },
       "cells": {
@@ -14035,10 +14808,12 @@
         "1123": 1,
         "1124": 2,
         "1125": 1,
+        "1126": 1,
         "1127": 1,
         "1172": 1,
         "1174": 3,
-        "1175": 3,
+        "1175": 4,
+        "1176": 1,
         "1177": 4,
         "1178": 4,
         "1223": 1,
@@ -14051,6 +14826,7 @@
         "1324": 5,
         "1325": 1,
         "1377": 1,
+        "1379": 1,
         "1426": 2,
         "1427": 1,
         "1428": 1,
@@ -14067,12 +14843,16 @@
         "1569": 4,
         "1571": 1,
         "1572": 3,
-        "1573": 3,
+        "1573": 6,
+        "1574": 1,
+        "1575": 1,
+        "1576": 1,
         "1578": 1,
         "1617": 1,
         "1618": 4,
         "1623": 1,
-        "1624": 1,
+        "1624": 2,
+        "1625": 1,
         "1626": 2,
         "1627": 1,
         "1628": 1,
@@ -14097,7 +14877,7 @@
        7
       ],
       "maps": {
-       "1420": 79
+       "1420": 90
       },
       "name": "Greater Duskbat",
       "skins": {
@@ -14119,28 +14899,28 @@
        "1": {
         "items": {
          "12223": {
-          "drops": 8,
-          "qty": 8
+          "drops": 9,
+          "qty": 9
          },
          "211780": {
           "drops": 1,
           "qty": 1
          },
          "4865": {
-          "drops": 1,
-          "qty": 1
-         },
-         "6293": {
           "drops": 3,
           "qty": 3
+         },
+         "6293": {
+          "drops": 4,
+          "qty": 4
          },
          "6296": {
           "drops": 3,
           "qty": 3
          },
          "7073": {
-          "drops": 3,
-          "qty": 3
+          "drops": 4,
+          "qty": 4
          },
          "7074": {
           "drops": 3,
@@ -14151,15 +14931,15 @@
           "qty": 1
          }
         },
-        "kills": 17,
-        "lootable": 17,
+        "kills": 21,
+        "lootable": 20,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 14
+        "opened": 18
        }
       },
       "cells": {
@@ -14175,9 +14955,12 @@
         "1766": 1,
         "1767": 2,
         "1777": 1,
-        "1823": 1,
+        "1779": 1,
+        "1823": 2,
         "1879": 1,
         "1880": 1,
+        "2029": 1,
+        "2077": 1,
         "2122": 1
        }
       },
@@ -14186,7 +14969,7 @@
        9
       ],
       "maps": {
-       "1420": 17
+       "1420": 21
       },
       "name": "Vampiric Duskbat",
       "skins": {
@@ -14207,11 +14990,19 @@
       "buckets": {
        "1": {
         "items": {
+         "1475": {
+          "drops": 1,
+          "qty": 1
+         },
          "1476": {
-          "drops": 12,
-          "qty": 12
+          "drops": 20,
+          "qty": 20
          },
          "211785": {
+          "drops": 1,
+          "qty": 1
+         },
+         "3214": {
           "drops": 1,
           "qty": 1
          },
@@ -14223,9 +15014,13 @@
           "drops": 1,
           "qty": 1
          },
+         "4666": {
+          "drops": 1,
+          "qty": 1
+         },
          "5465": {
-          "drops": 5,
-          "qty": 5
+          "drops": 9,
+          "qty": 9
          },
          "774": {
           "drops": 1,
@@ -14236,33 +15031,36 @@
           "qty": 1
          }
         },
-        "kills": 26,
-        "lootable": 25,
+        "kills": 42,
+        "lootable": 38,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 25
+        "opened": 38
        }
       },
       "cells": {
        "1420": {
         "2027": 1,
+        "2076": 3,
         "2077": 5,
         "2123": 2,
         "2124": 2,
+        "2125": 1,
         "2127": 5,
-        "2174": 1,
-        "2175": 2,
+        "2174": 2,
+        "2175": 5,
         "2176": 5,
         "2177": 1,
-        "2224": 2,
-        "2225": 7,
-        "2226": 4,
+        "2224": 3,
+        "2225": 9,
+        "2226": 6,
         "2227": 2,
-        "2275": 3
+        "2274": 1,
+        "2275": 5
        }
       },
       "levels": [
@@ -14270,7 +15068,7 @@
        10
       ],
       "maps": {
-       "1420": 26
+       "1420": 42
       },
       "name": "Vicious Night Web Spider"
      },
@@ -14694,6 +15492,36 @@
        "skinned": 42
       }
      },
+     "16093": {
+      "buckets": {
+       "1": {
+        "items": {},
+        "kills": 3,
+        "lootable": 0,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 0
+       }
+      },
+      "cells": {
+       "1454": {
+        "868": 1,
+        "869": 1
+       }
+      },
+      "levels": [
+       60,
+       60
+      ],
+      "maps": {
+       "1454": 3
+      },
+      "name": "Spectral Stalker"
+     },
      "1653": {
       "buckets": {
        "1": {
@@ -14754,21 +15582,22 @@
           "qty": 1
          }
         },
-        "kills": 2,
-        "lootable": 2,
+        "kills": 3,
+        "lootable": 3,
         "money": {
-         "copper": 6,
-         "drops": 2,
+         "copper": 9,
+         "drops": 3,
          "max": null,
          "min": null
         },
-        "opened": 2
+        "opened": 3
        }
       },
       "cells": {
        "1420": {
         "1114": 3,
-        "1115": 2
+        "1115": 2,
+        "1164": 1
        }
       },
       "levels": [
@@ -14776,7 +15605,7 @@
        10
       ],
       "maps": {
-       "1420": 2
+       "1420": 3
       },
       "name": "Gregor Agamand"
      },
@@ -14785,25 +15614,26 @@
        "1": {
         "items": {
          "2589": {
-          "drops": 1,
-          "qty": 1
+          "drops": 2,
+          "qty": 2
          }
         },
-        "kills": 2,
-        "lootable": 2,
+        "kills": 3,
+        "lootable": 3,
         "money": {
-         "copper": 18,
-         "drops": 2,
+         "copper": 30,
+         "drops": 3,
          "max": null,
          "min": null
         },
-        "opened": 2
+        "opened": 3
        }
       },
       "cells": {
        "1420": {
         "1217": 2,
-        "1218": 2
+        "1218": 2,
+        "1266": 1
        }
       },
       "levels": [
@@ -14811,7 +15641,7 @@
        10
       ],
       "maps": {
-       "1420": 2
+       "1420": 3
       },
       "name": "Nissa Agamand"
      },
@@ -14824,20 +15654,20 @@
           "qty": 1
          }
         },
-        "kills": 2,
-        "lootable": 2,
+        "kills": 3,
+        "lootable": 3,
         "money": {
-         "copper": 13,
-         "drops": 2,
+         "copper": 18,
+         "drops": 3,
          "max": null,
          "min": null
         },
-        "opened": 2
+        "opened": 3
        }
       },
       "cells": {
        "1420": {
-        "1065": 2,
+        "1065": 3,
         "1066": 3
        }
       },
@@ -14846,7 +15676,7 @@
        10
       ],
       "maps": {
-       "1420": 2
+       "1420": 3
       },
       "name": "Thurman Agamand"
      },
@@ -14859,70 +15689,10 @@
           "qty": 1
          }
         },
-        "kills": 3,
-        "lootable": 3,
-        "money": {
-         "copper": 33,
-         "drops": 3,
-         "max": null,
-         "min": null
-        },
-        "opened": 3
-       }
-      },
-      "cells": {
-       "1420": {
-        "1169": 2,
-        "1170": 3
-       }
-      },
-      "levels": [
-       9,
-       9
-      ],
-      "maps": {
-       "1420": 3
-      },
-      "name": "Devlin Agamand"
-     },
-     "1662": {
-      "buckets": {
-       "1": {
-        "items": {},
-        "kills": 2,
-        "lootable": 2,
-        "money": {
-         "copper": 18,
-         "drops": 2,
-         "max": null,
-         "min": null
-        },
-        "opened": 2
-       }
-      },
-      "cells": {
-       "1420": {
-        "1283": 2,
-        "1333": 2
-       }
-      },
-      "levels": [
-       9,
-       9
-      ],
-      "maps": {
-       "1420": 2
-      },
-      "name": "Captain Perrine"
-     },
-     "1664": {
-      "buckets": {
-       "1": {
-        "items": {},
         "kills": 4,
         "lootable": 4,
         "money": {
-         "copper": 56,
+         "copper": 37,
          "drops": 4,
          "max": null,
          "min": null
@@ -14932,7 +15702,72 @@
       },
       "cells": {
        "1420": {
-        "1977": 4,
+        "1169": 2,
+        "1170": 5
+       }
+      },
+      "levels": [
+       9,
+       9
+      ],
+      "maps": {
+       "1420": 4
+      },
+      "name": "Devlin Agamand"
+     },
+     "1662": {
+      "buckets": {
+       "1": {
+        "items": {
+         "2589": {
+          "drops": 1,
+          "qty": 2
+         }
+        },
+        "kills": 3,
+        "lootable": 3,
+        "money": {
+         "copper": 21,
+         "drops": 3,
+         "max": null,
+         "min": null
+        },
+        "opened": 3
+       }
+      },
+      "cells": {
+       "1420": {
+        "1283": 3,
+        "1333": 2
+       }
+      },
+      "levels": [
+       9,
+       9
+      ],
+      "maps": {
+       "1420": 3
+      },
+      "name": "Captain Perrine"
+     },
+     "1664": {
+      "buckets": {
+       "1": {
+        "items": {},
+        "kills": 5,
+        "lootable": 5,
+        "money": {
+         "copper": 68,
+         "drops": 5,
+         "max": null,
+         "min": null
+        },
+        "opened": 5
+       }
+      },
+      "cells": {
+       "1420": {
+        "1977": 5,
         "1978": 2
        }
       },
@@ -14941,7 +15776,7 @@
        11
       ],
       "maps": {
-       "1420": 4
+       "1420": 5
       },
       "name": "Captain Vachon"
      },
@@ -14970,15 +15805,15 @@
           "qty": 5
          }
         },
-        "kills": 10,
-        "lootable": 9,
+        "kills": 11,
+        "lootable": 10,
         "money": {
-         "copper": 38,
-         "drops": 9,
+         "copper": 43,
+         "drops": 10,
          "max": null,
          "min": null
         },
-        "opened": 9
+        "opened": 10
        }
       },
       "cells": {
@@ -14986,7 +15821,7 @@
         "883": 1,
         "884": 4,
         "933": 1,
-        "934": 3
+        "934": 4
        }
       },
       "levels": [
@@ -14994,7 +15829,7 @@
        5
       ],
       "maps": {
-       "1420": 10
+       "1420": 11
       },
       "name": "Meven Korgal"
      },
@@ -15027,29 +15862,29 @@
           "qty": 1
          }
         },
-        "kills": 17,
-        "lootable": 17,
+        "kills": 22,
+        "lootable": 21,
         "money": {
-         "copper": 119,
-         "drops": 17,
+         "copper": 148,
+         "drops": 21,
          "max": null,
          "min": null
         },
-        "opened": 17
+        "opened": 21
        }
       },
       "cells": {
        "1420": {
         "1417": 4,
         "1418": 3,
-        "1419": 1,
+        "1419": 2,
         "1466": 2,
         "1467": 8,
         "1468": 3,
         "1469": 1,
-        "1470": 4,
-        "1471": 3,
-        "1472": 2
+        "1470": 5,
+        "1471": 4,
+        "1472": 4
        }
       },
       "levels": [
@@ -15057,7 +15892,7 @@
        7
       ],
       "maps": {
-       "1420": 17
+       "1420": 22
       },
       "name": "Rot Hide Gnoll"
      },
@@ -15065,6 +15900,10 @@
       "buckets": {
        "1": {
         "items": {
+         "1412": {
+          "drops": 1,
+          "qty": 1
+         },
          "211787": {
           "drops": 1,
           "qty": 1
@@ -15074,8 +15913,8 @@
           "qty": 1
          },
          "2589": {
-          "drops": 10,
-          "qty": 17
+          "drops": 11,
+          "qty": 18
          },
          "2645": {
           "drops": 1,
@@ -15086,23 +15925,23 @@
           "qty": 1
          },
          "4604": {
-          "drops": 1,
-          "qty": 1
+          "drops": 2,
+          "qty": 2
          },
          "8181": {
           "drops": 1,
           "qty": 1
          }
         },
-        "kills": 24,
-        "lootable": 22,
+        "kills": 29,
+        "lootable": 27,
         "money": {
-         "copper": 145,
-         "drops": 22,
+         "copper": 201,
+         "drops": 27,
          "max": null,
          "min": null
         },
-        "opened": 22
+        "opened": 27
        }
       },
       "cells": {
@@ -15110,9 +15949,9 @@
         "1415": 5,
         "1416": 5,
         "1417": 2,
-        "1465": 7,
-        "1466": 12,
-        "1467": 8,
+        "1465": 12,
+        "1466": 13,
+        "1467": 9,
         "1468": 1,
         "1517": 1
        }
@@ -15122,7 +15961,7 @@
        8
       ],
       "maps": {
-       "1420": 24
+       "1420": 29
       },
       "name": "Rot Hide Mongrel"
      },
@@ -15349,23 +16188,23 @@
        "1": {
         "items": {
          "2672": {
-          "drops": 6,
-          "qty": 6
+          "drops": 8,
+          "qty": 8
          },
          "3299": {
           "drops": 1,
           "qty": 1
          }
         },
-        "kills": 8,
-        "lootable": 6,
+        "kills": 11,
+        "lootable": 8,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 6
+        "opened": 8
        }
       },
       "cells": {
@@ -15375,6 +16214,7 @@
        "1421": {
         "1075": 1,
         "1172": 1,
+        "1173": 2,
         "1174": 1,
         "1404": 2,
         "1454": 1,
@@ -15390,7 +16230,7 @@
       ],
       "maps": {
        "1420": 1,
-       "1421": 7
+       "1421": 10
       },
       "name": "Worg",
       "skins": {
@@ -15416,20 +16256,20 @@
           "qty": 2
          },
          "2672": {
-          "drops": 30,
-          "qty": 30
+          "drops": 42,
+          "qty": 42
          },
          "2967": {
           "drops": 1,
           "qty": 1
          },
          "3299": {
-          "drops": 9,
-          "qty": 9
+          "drops": 14,
+          "qty": 14
          },
          "3300": {
-          "drops": 8,
-          "qty": 8
+          "drops": 12,
+          "qty": 12
          },
          "4561": {
           "drops": 2,
@@ -15442,42 +16282,48 @@
          "6271": {
           "drops": 1,
           "qty": 1
+         },
+         "7108": {
+          "drops": 1,
+          "qty": 1
          }
         },
-        "kills": 42,
-        "lootable": 40,
+        "kills": 58,
+        "lootable": 54,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 37
+        "opened": 51
        }
       },
       "cells": {
        "1421": {
-        "1112": 1,
-        "1162": 1,
-        "1209": 1,
-        "1210": 1,
+        "1112": 2,
+        "1160": 1,
+        "1162": 3,
+        "1209": 2,
+        "1210": 2,
         "1256": 2,
         "1259": 2,
         "1261": 1,
         "1356": 4,
         "1357": 1,
         "1358": 2,
-        "1404": 10,
-        "1405": 10,
+        "1404": 11,
+        "1405": 15,
         "1406": 3,
         "1407": 6,
-        "1408": 1,
+        "1408": 2,
         "1454": 2,
         "1455": 2,
         "1456": 3,
         "1457": 3,
         "1505": 1,
         "1506": 2,
+        "1553": 1,
         "1554": 2
        }
       },
@@ -15486,7 +16332,7 @@
        12
       ],
       "maps": {
-       "1421": 42
+       "1421": 58
       },
       "name": "Mottled Worg",
       "skins": {
@@ -15632,27 +16478,35 @@
           "qty": 1
          },
          "2287": {
-          "drops": 2,
-          "qty": 2
+          "drops": 3,
+          "qty": 3
          },
          "2962": {
+          "drops": 1,
+          "qty": 1
+         },
+         "3374": {
           "drops": 1,
           "qty": 1
          },
          "7108": {
           "drops": 1,
           "qty": 1
+         },
+         "858": {
+          "drops": 1,
+          "qty": 1
          }
         },
-        "kills": 28,
-        "lootable": 28,
+        "kills": 40,
+        "lootable": 39,
         "money": {
-         "copper": 291,
-         "drops": 28,
+         "copper": 399,
+         "drops": 39,
          "max": null,
          "min": null
         },
-        "opened": 28
+        "opened": 39
        }
       },
       "cells": {
@@ -15664,12 +16518,17 @@
         "1271": 3,
         "1272": 2,
         "1273": 1,
+        "1311": 2,
         "1312": 1,
         "1313": 3,
         "1319": 2,
         "1320": 1,
+        "1359": 2,
         "1360": 1,
-        "1370": 2
+        "1361": 1,
+        "1362": 1,
+        "1370": 2,
+        "1409": 2
        }
       },
       "levels": [
@@ -15677,7 +16536,7 @@
        11
       ],
       "maps": {
-       "1421": 28
+       "1421": 40
       },
       "name": "Moonrage Whitescalp",
       "skins": {
@@ -15706,25 +16565,30 @@
           "drops": 1,
           "qty": 1
          },
+         "2287": {
+          "drops": 1,
+          "qty": 1
+         },
          "9745": {
           "drops": 1,
           "qty": 1
          }
         },
-        "kills": 17,
-        "lootable": 16,
+        "kills": 28,
+        "lootable": 23,
         "money": {
-         "copper": 211,
-         "drops": 16,
+         "copper": 311,
+         "drops": 23,
          "max": null,
          "min": null
         },
-        "opened": 16
+        "opened": 23
        }
       },
       "cells": {
        "1421": {
-        "1313": 9,
+        "1162": 1,
+        "1313": 14,
         "1314": 3
        }
       },
@@ -15733,7 +16597,7 @@
        12
       ],
       "maps": {
-       "1421": 17
+       "1421": 28
       },
       "name": "Moonrage Darkrunner",
       "skins": {
@@ -15762,32 +16626,37 @@
           "drops": 1,
           "qty": 1
          },
+         "1497": {
+          "drops": 1,
+          "qty": 1
+         },
          "211780": {
           "drops": 1,
           "qty": 1
          },
          "2589": {
-          "drops": 1,
-          "qty": 3
+          "drops": 2,
+          "qty": 6
          }
         },
-        "kills": 5,
-        "lootable": 4,
+        "kills": 10,
+        "lootable": 7,
         "money": {
-         "copper": 69,
-         "drops": 4,
+         "copper": 116,
+         "drops": 7,
          "max": null,
          "min": null
         },
-        "opened": 4
+        "opened": 7
        }
       },
       "cells": {
        "1421": {
         "1108": 1,
         "1109": 2,
-        "1110": 1,
-        "1111": 1
+        "1110": 3,
+        "1111": 1,
+        "1160": 1
        }
       },
       "levels": [
@@ -15795,29 +16664,40 @@
        12
       ],
       "maps": {
-       "1421": 5
+       "1421": 10
       },
       "name": "Rot Hide Gladerunner"
      },
      "1773": {
       "buckets": {
        "1": {
-        "items": {},
-        "kills": 2,
-        "lootable": 2,
+        "items": {
+         "1511": {
+          "drops": 1,
+          "qty": 1
+         },
+         "2589": {
+          "drops": 2,
+          "qty": 4
+         }
+        },
+        "kills": 9,
+        "lootable": 6,
         "money": {
-         "copper": 39,
-         "drops": 2,
+         "copper": 91,
+         "drops": 6,
          "max": null,
          "min": null
         },
-        "opened": 2
+        "opened": 6
        }
       },
       "cells": {
        "1421": {
         "1109": 1,
-        "1110": 1
+        "1110": 3,
+        "1111": 1,
+        "1160": 1
        }
       },
       "levels": [
@@ -15825,7 +16705,7 @@
        13
       ],
       "maps": {
-       "1421": 2
+       "1421": 9
       },
       "name": "Rot Hide Mystic"
      },
@@ -15846,16 +16726,16 @@
           "qty": 2
          },
          "3169": {
-          "drops": 3,
-          "qty": 3
+          "drops": 5,
+          "qty": 5
          },
          "3170": {
-          "drops": 3,
-          "qty": 3
+          "drops": 4,
+          "qty": 4
          },
          "3173": {
-          "drops": 6,
-          "qty": 6
+          "drops": 8,
+          "qty": 8
          },
          "4684": {
           "drops": 1,
@@ -15866,31 +16746,34 @@
           "qty": 1
          }
         },
-        "kills": 20,
-        "lootable": 15,
+        "kills": 27,
+        "lootable": 22,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 13
+        "opened": 17
        }
       },
       "cells": {
        "1421": {
+        "1111": 1,
+        "1112": 1,
         "1117": 1,
         "1124": 1,
         "1159": 1,
         "1160": 1,
         "1163": 1,
         "1164": 1,
+        "1172": 1,
         "1206": 1,
         "1207": 2,
         "1208": 2,
-        "1209": 3,
+        "1209": 5,
         "1210": 2,
-        "1213": 1,
+        "1213": 3,
         "1218": 1,
         "1256": 1,
         "1258": 1,
@@ -15909,7 +16792,7 @@
        12
       ],
       "maps": {
-       "1421": 20
+       "1421": 27
       },
       "name": "Ferocious Grizzled Bear",
       "skins": {
@@ -15983,36 +16866,39 @@
           "qty": 1
          }
         },
-        "kills": 94,
-        "lootable": 89,
+        "kills": 100,
+        "lootable": 93,
         "money": {
-         "copper": 1385,
-         "drops": 89,
+         "copper": 1443,
+         "drops": 93,
          "max": null,
          "min": null
         },
-        "opened": 89
+        "opened": 93
        }
       },
       "cells": {
        "1421": {
-        "1011": 2,
+        "1011": 3,
         "1012": 6,
         "1013": 1,
         "1014": 10,
         "1015": 3,
+        "1061": 1,
         "1064": 4,
         "1065": 8,
         "1066": 1,
         "1113": 2,
         "1115": 4,
         "1116": 2,
+        "1209": 1,
         "1373": 1,
         "1422": 8,
         "1423": 4,
         "1472": 1,
         "909": 1,
         "911": 1,
+        "960": 1,
         "961": 2,
         "962": 3,
         "963": 12,
@@ -16024,7 +16910,7 @@
        13
       ],
       "maps": {
-       "1421": 94
+       "1421": 100
       },
       "name": "Moonrage Glutton",
       "skins": {
@@ -16229,6 +17115,10 @@
           "drops": 5,
           "qty": 5
          },
+         "2455": {
+          "drops": 1,
+          "qty": 1
+         },
          "3643": {
           "drops": 1,
           "qty": 1
@@ -16254,15 +17144,15 @@
           "qty": 1
          }
         },
-        "kills": 54,
-        "lootable": 53,
+        "kills": 55,
+        "lootable": 54,
         "money": {
-         "copper": 825,
-         "drops": 53,
+         "copper": 833,
+         "drops": 54,
          "max": null,
          "min": null
         },
-        "opened": 53
+        "opened": 54
        }
       },
       "cells": {
@@ -16280,7 +17170,7 @@
         "1470": 2,
         "1472": 4,
         "911": 2,
-        "912": 2,
+        "912": 3,
         "961": 1,
         "963": 4,
         "964": 3
@@ -16291,7 +17181,7 @@
        14
       ],
       "maps": {
-       "1421": 54
+       "1421": 55
       },
       "name": "Moonrage Darksoul",
       "skins": {
@@ -16475,8 +17365,8 @@
           "qty": 12
          },
          "3173": {
-          "drops": 21,
-          "qty": 21
+          "drops": 22,
+          "qty": 22
          },
          "6555": {
           "drops": 1,
@@ -16491,15 +17381,15 @@
           "qty": 1
          }
         },
-        "kills": 65,
-        "lootable": 60,
+        "kills": 68,
+        "lootable": 62,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 58
+        "opened": 59
        }
       },
       "cells": {
@@ -16511,10 +17401,12 @@
         "1058": 5,
         "1059": 7,
         "1060": 1,
-        "1061": 1,
+        "1061": 2,
         "1108": 2,
         "1158": 3,
         "1159": 3,
+        "1280": 1,
+        "1326": 1,
         "857": 2,
         "858": 10,
         "859": 4,
@@ -16529,7 +17421,7 @@
        13
       ],
       "maps": {
-       "1421": 65
+       "1421": 68
       },
       "name": "Giant Grizzled Bear",
       "skins": {
@@ -16599,6 +17491,10 @@
           "drops": 1,
           "qty": 1
          },
+         "1730": {
+          "drops": 1,
+          "qty": 1
+         },
          "1734": {
           "drops": 1,
           "qty": 1
@@ -16624,23 +17520,23 @@
           "qty": 1
          }
         },
-        "kills": 33,
-        "lootable": 30,
+        "kills": 36,
+        "lootable": 33,
         "money": {
-         "copper": 343,
-         "drops": 30,
+         "copper": 378,
+         "drops": 33,
          "max": null,
          "min": null
         },
-        "opened": 30
+        "opened": 33
        }
       },
       "cells": {
        "1421": {
-        "1225": 1,
+        "1225": 2,
         "1256": 5,
         "1257": 1,
-        "1306": 8,
+        "1306": 9,
         "1307": 2,
         "1308": 1,
         "1356": 1
@@ -16651,7 +17547,7 @@
        12
       ],
       "maps": {
-       "1421": 33
+       "1421": 36
       },
       "name": "Ravenclaw Slave"
      },
@@ -16704,33 +17600,42 @@
       "buckets": {
        "1": {
         "items": {
+         "1497": {
+          "drops": 1,
+          "qty": 1
+         },
          "2215": {
           "drops": 1,
           "qty": 1
+         },
+         "2589": {
+          "drops": 2,
+          "qty": 5
          }
         },
-        "kills": 2,
-        "lootable": 1,
+        "kills": 5,
+        "lootable": 3,
         "money": {
-         "copper": 11,
-         "drops": 1,
+         "copper": 34,
+         "drops": 3,
          "max": null,
          "min": null
         },
-        "opened": 1
+        "opened": 3
        }
       },
       "cells": {
        "1421": {
-        "1317": 1
+        "1316": 1,
+        "1317": 2
        }
       },
       "levels": [
        13,
-       13
+       14
       ],
       "maps": {
-       "1421": 2
+       "1421": 5
       },
       "name": "Ravenclaw Servant"
      },
@@ -16934,8 +17839,8 @@
        "1": {
         "items": {
          "1367": {
-          "drops": 1,
-          "qty": 1
+          "drops": 2,
+          "qty": 2
          },
          "1368": {
           "drops": 1,
@@ -16949,6 +17854,10 @@
           "drops": 2,
           "qty": 2
          },
+         "1376": {
+          "drops": 1,
+          "qty": 1
+         },
          "1377": {
           "drops": 1,
           "qty": 1
@@ -16958,24 +17867,24 @@
           "qty": 2
          },
          "159": {
-          "drops": 3,
-          "qty": 3
+          "drops": 5,
+          "qty": 5
          },
          "2210": {
           "drops": 1,
           "qty": 1
          },
          "2589": {
-          "drops": 21,
-          "qty": 21
+          "drops": 24,
+          "qty": 24
          },
          "2650": {
           "drops": 1,
           "qty": 1
          },
          "2651": {
-          "drops": 1,
-          "qty": 1
+          "drops": 2,
+          "qty": 2
          },
          "2652": {
           "drops": 1,
@@ -17002,19 +17911,19 @@
           "qty": 1
          },
          "4604": {
-          "drops": 9,
-          "qty": 9
+          "drops": 11,
+          "qty": 11
          }
         },
-        "kills": 95,
-        "lootable": 85,
+        "kills": 107,
+        "lootable": 97,
         "money": {
-         "copper": 241,
-         "drops": 85,
+         "copper": 275,
+         "drops": 97,
          "max": null,
          "min": null
         },
-        "opened": 85
+        "opened": 97
        }
       },
       "cells": {
@@ -17024,12 +17933,12 @@
         "781": 1,
         "782": 1,
         "829": 3,
-        "830": 52,
-        "831": 7,
+        "830": 59,
+        "831": 9,
         "832": 2,
         "880": 1,
         "881": 1,
-        "882": 1
+        "882": 3
        }
       },
       "levels": [
@@ -17037,7 +17946,7 @@
        3
       ],
       "maps": {
-       "1420": 95
+       "1420": 107
       },
       "name": "Rattlecage Skeleton"
      },
@@ -17533,20 +18442,20 @@
           "qty": 1
          }
         },
-        "kills": 5,
-        "lootable": 5,
+        "kills": 6,
+        "lootable": 6,
         "money": {
-         "copper": 20,
-         "drops": 5,
+         "copper": 21,
+         "drops": 6,
          "max": null,
          "min": null
         },
-        "opened": 5
+        "opened": 6
        }
       },
       "cells": {
        "1420": {
-        "930": 5,
+        "930": 6,
         "931": 3
        }
       },
@@ -17555,7 +18464,7 @@
        5
       ],
       "maps": {
-       "1420": 5
+       "1420": 6
       },
       "name": "Samuel Fipps"
      },
@@ -17718,7 +18627,7 @@
       "buckets": {
        "1": {
         "items": {},
-        "kills": 4,
+        "kills": 5,
         "lootable": 0,
         "money": {
          "copper": 0,
@@ -17731,7 +18640,7 @@
       },
       "cells": {
        "1420": {
-        "1525": 1,
+        "1525": 2,
         "1526": 4
        }
       },
@@ -17740,7 +18649,7 @@
        9
       ],
       "maps": {
-       "1420": 4
+       "1420": 5
       },
       "name": "Captured Scarlet Zealot"
      },
@@ -17781,6 +18690,49 @@
        },
        "skinned": 1
       }
+     },
+     "1934": {
+      "buckets": {
+       "1": {
+        "items": {
+         "1416": {
+          "drops": 1,
+          "qty": 1
+         },
+         "159": {
+          "drops": 1,
+          "qty": 1
+         },
+         "2589": {
+          "drops": 1,
+          "qty": 1
+         }
+        },
+        "kills": 2,
+        "lootable": 2,
+        "money": {
+         "copper": 22,
+         "drops": 2,
+         "max": null,
+         "min": null
+        },
+        "opened": 2
+       }
+      },
+      "cells": {
+       "1420": {
+        "875": 1,
+        "925": 1
+       }
+      },
+      "levels": [
+       7,
+       7
+      ],
+      "maps": {
+       "1420": 2
+      },
+      "name": "Tirisfal Farmer"
      },
      "1935": {
       "buckets": {
@@ -17970,6 +18922,10 @@
           "drops": 3,
           "qty": 3
          },
+         "1412": {
+          "drops": 1,
+          "qty": 1
+         },
          "1413": {
           "drops": 1,
           "qty": 1
@@ -17987,16 +18943,16 @@
           "qty": 1
          },
          "159": {
-          "drops": 2,
-          "qty": 2
+          "drops": 3,
+          "qty": 3
          },
          "211787": {
           "drops": 1,
           "qty": 1
          },
          "2589": {
-          "drops": 13,
-          "qty": 19
+          "drops": 17,
+          "qty": 25
          },
          "2635": {
           "drops": 1,
@@ -18019,27 +18975,31 @@
           "qty": 1
          },
          "3370": {
-          "drops": 1,
-          "qty": 1
-         },
-         "4604": {
           "drops": 2,
           "qty": 2
+         },
+         "4604": {
+          "drops": 3,
+          "qty": 3
+         },
+         "5571": {
+          "drops": 1,
+          "qty": 1
          },
          "774": {
           "drops": 1,
           "qty": 1
          }
         },
-        "kills": 48,
-        "lootable": 43,
+        "kills": 68,
+        "lootable": 61,
         "money": {
-         "copper": 289,
-         "drops": 43,
+         "copper": 391,
+         "drops": 61,
          "max": null,
          "min": null
         },
-        "opened": 43
+        "opened": 61
        }
       },
       "cells": {
@@ -18047,16 +19007,17 @@
         "1320": 2,
         "1321": 2,
         "1322": 3,
-        "1369": 5,
-        "1370": 8,
+        "1369": 7,
+        "1370": 10,
         "1371": 12,
         "1372": 4,
-        "1419": 1,
-        "1420": 5,
-        "1421": 2,
+        "1419": 3,
+        "1420": 8,
+        "1421": 3,
         "1422": 3,
+        "1423": 3,
         "1470": 2,
-        "1471": 1
+        "1471": 2
        }
       },
       "levels": [
@@ -18064,7 +19025,7 @@
        7
       ],
       "maps": {
-       "1420": 48
+       "1420": 68
       },
       "name": "Rot Hide Graverobber"
      },
@@ -18666,6 +19627,10 @@
       "buckets": {
        "1": {
         "items": {
+         "1181": {
+          "drops": 1,
+          "qty": 1
+         },
          "1502": {
           "drops": 1,
           "qty": 1
@@ -18679,20 +19644,20 @@
           "qty": 5
          }
         },
-        "kills": 4,
-        "lootable": 4,
+        "kills": 5,
+        "lootable": 5,
         "money": {
-         "copper": 80,
-         "drops": 4,
+         "copper": 100,
+         "drops": 5,
          "max": null,
          "min": null
         },
-        "opened": 4
+        "opened": 5
        }
       },
       "cells": {
        "1421": {
-        "1110": 3,
+        "1110": 4,
         "1160": 1
        }
       },
@@ -18701,7 +19666,7 @@
        14
       ],
       "maps": {
-       "1421": 4
+       "1421": 5
       },
       "name": "Nightlash"
      },
@@ -20677,8 +21642,8 @@
           "qty": 1
          },
          "4813": {
-          "drops": 3,
-          "qty": 3
+          "drops": 4,
+          "qty": 4
          },
          "5134": {
           "drops": 19,
@@ -20689,20 +21654,20 @@
           "qty": 1
          }
         },
-        "kills": 43,
-        "lootable": 43,
+        "kills": 44,
+        "lootable": 44,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 26
+        "opened": 27
        }
       },
       "cells": {
        "1439": {
-        "1037": 1,
+        "1037": 2,
         "1061": 1,
         "1082": 1,
         "1084": 2,
@@ -20742,7 +21707,7 @@
        15
       ],
       "maps": {
-       "1439": 43
+       "1439": 44
       },
       "name": "Moonstalker",
       "skins": {
@@ -22554,8 +23519,8 @@
           "qty": 2
          }
         },
-        "kills": 11,
-        "lootable": 11,
+        "kills": 12,
+        "lootable": 12,
         "money": {
          "copper": 211,
          "drops": 10,
@@ -22570,6 +23535,7 @@
         "1013": 3,
         "1015": 2,
         "1016": 3,
+        "935": 1,
         "964": 3
        }
       },
@@ -22578,7 +23544,7 @@
        14
       ],
       "maps": {
-       "1439": 11
+       "1439": 12
       },
       "name": "Greymist Seer"
      },
@@ -22599,21 +23565,22 @@
           "qty": 2
          }
         },
-        "kills": 3,
-        "lootable": 3,
+        "kills": 6,
+        "lootable": 6,
         "money": {
-         "copper": 78,
-         "drops": 3,
+         "copper": 97,
+         "drops": 4,
          "max": null,
          "min": null
         },
-        "opened": 3
+        "opened": 4
        }
       },
       "cells": {
        "1439": {
         "1060": 1,
-        "1110": 2
+        "1110": 2,
+        "935": 3
        }
       },
       "levels": [
@@ -22621,7 +23588,7 @@
        15
       ],
       "maps": {
-       "1439": 3
+       "1439": 6
       },
       "name": "Greymist Netter"
      },
@@ -22680,7 +23647,7 @@
       "buckets": {
        "1": {
         "items": {},
-        "kills": 1,
+        "kills": 2,
         "lootable": 0,
         "money": {
          "copper": 0,
@@ -22693,7 +23660,7 @@
       },
       "cells": {
        "1420": {
-        "1525": 2
+        "1525": 3
        }
       },
       "levels": [
@@ -22701,7 +23668,7 @@
        9
       ],
       "maps": {
-       "1420": 1
+       "1420": 2
       },
       "name": "Captured Mountaineer"
      },
@@ -23625,6 +24592,35 @@
        "skinned": 19
       }
      },
+     "2257": {
+      "buckets": {
+       "1": {
+        "items": {},
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 825,
+         "drops": 1,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {
+       "1416": {
+        "877": 2
+       }
+      },
+      "levels": [
+       43,
+       43
+      ],
+      "maps": {
+       "1416": 1
+      },
+      "name": "Mug'thol"
+     },
      "2260": {
       "buckets": {
        "1": {
@@ -24115,6 +25111,43 @@
        "1424": 1
       },
       "name": "Dalaran Theurgist"
+     },
+     "2287": {
+      "buckets": {
+       "1": {
+        "items": {
+         "4306": {
+          "drops": 2,
+          "qty": 5
+         }
+        },
+        "kills": 2,
+        "lootable": 2,
+        "money": {
+         "copper": 682,
+         "drops": 2,
+         "max": null,
+         "min": null
+        },
+        "opened": 2
+       }
+      },
+      "cells": {
+       "1416": {
+        "876": 1,
+        "877": 2,
+        "926": 2,
+        "927": 3
+       }
+      },
+      "levels": [
+       39,
+       40
+      ],
+      "maps": {
+       "1416": 2
+      },
+      "name": "Crushridge Warmonger"
      },
      "2305": {
       "buckets": {
@@ -31571,6 +32604,32 @@
       },
       "name": "Malevolent Storm"
      },
+     "255850": {
+      "buckets": {
+       "1": {
+        "items": {},
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 353,
+         "drops": 1,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {
+       "2548": {
+        "1667": 1
+       }
+      },
+      "levels": null,
+      "maps": {
+       "2548": 1
+      },
+      "name": "Bolder'ok Brute"
+     },
      "255851": {
       "buckets": {
        "1": {
@@ -34127,10 +35186,18 @@
        "1": {
         "items": {
          "268520": {
-          "drops": 3,
-          "qty": 3
+          "drops": 4,
+          "qty": 4
+         },
+         "4306": {
+          "drops": 1,
+          "qty": 1
          },
          "4338": {
+          "drops": 1,
+          "qty": 1
+         },
+         "4419": {
           "drops": 1,
           "qty": 1
          },
@@ -34140,19 +35207,19 @@
          }
         },
         "kills": 5,
-        "lootable": 3,
+        "lootable": 4,
         "money": {
-         "copper": 635,
-         "drops": 3,
+         "copper": 902,
+         "drops": 4,
          "max": null,
          "min": null
         },
-        "opened": 3
+        "opened": 4
        }
       },
       "cells": {
        "2548": {
-        "2264": 3,
+        "2264": 4,
         "2265": 1
        }
       },
@@ -34246,15 +35313,15 @@
           "qty": 1
          }
         },
-        "kills": 32,
-        "lootable": 26,
+        "kills": 33,
+        "lootable": 27,
         "money": {
-         "copper": 4555,
-         "drops": 26,
+         "copper": 4778,
+         "drops": 27,
          "max": null,
          "min": null
         },
-        "opened": 26
+        "opened": 27
        }
       },
       "cells": {
@@ -34274,7 +35341,7 @@
         "2168": 7,
         "2169": 12,
         "2213": 1,
-        "2214": 1,
+        "2214": 2,
         "2220": 1,
         "2264": 2
        }
@@ -34284,7 +35351,7 @@
        42
       ],
       "maps": {
-       "2548": 32
+       "2548": 33
       },
       "name": "Eastsea Buccaneer"
      },
@@ -34374,15 +35441,15 @@
           "qty": 1
          }
         },
-        "kills": 41,
-        "lootable": 35,
+        "kills": 43,
+        "lootable": 37,
         "money": {
-         "copper": 8580,
-         "drops": 35,
+         "copper": 8956,
+         "drops": 37,
          "max": null,
          "min": null
         },
-        "opened": 35
+        "opened": 37
        }
       },
       "cells": {
@@ -34398,7 +35465,7 @@
         "1969": 1,
         "2213": 3,
         "2219": 1,
-        "2264": 4,
+        "2264": 6,
         "2269": 3
        }
       },
@@ -34407,7 +35474,7 @@
        45
       ],
       "maps": {
-       "2548": 41
+       "2548": 43
       },
       "name": "Eastsea Raider"
      },
@@ -34424,23 +35491,23 @@
           "qty": 1
          },
          "4306": {
-          "drops": 4,
-          "qty": 6
+          "drops": 5,
+          "qty": 8
          },
          "4338": {
           "drops": 6,
           "qty": 9
          }
         },
-        "kills": 34,
-        "lootable": 29,
+        "kills": 35,
+        "lootable": 30,
         "money": {
-         "copper": 6077,
-         "drops": 29,
+         "copper": 6395,
+         "drops": 30,
          "max": null,
          "min": null
         },
-        "opened": 29
+        "opened": 30
        }
       },
       "cells": {
@@ -34457,7 +35524,7 @@
         "2015": 1,
         "2016": 5,
         "2018": 2,
-        "2162": 2,
+        "2162": 3,
         "2212": 4,
         "2213": 3,
         "2219": 1,
@@ -34470,7 +35537,7 @@
        44
       ],
       "maps": {
-       "2548": 34
+       "2548": 35
       },
       "name": "Eastsea Bombardier"
      },
@@ -36273,21 +37340,26 @@
      "260244": {
       "buckets": {
        "1": {
-        "items": {},
-        "kills": 1,
-        "lootable": 1,
+        "items": {
+         "7973": {
+          "drops": 1,
+          "qty": 1
+         }
+        },
+        "kills": 2,
+        "lootable": 2,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 1
+        "opened": 2
        }
       },
       "cells": {
        "2548": {
-        "1886": 3
+        "1886": 4
        }
       },
       "levels": [
@@ -36295,7 +37367,7 @@
        42
       ],
       "maps": {
-       "2548": 1
+       "2548": 2
       },
       "name": "Monstrous Threshadon",
       "skins": {
@@ -36473,10 +37545,14 @@
           "qty": 2
          },
          "2589": {
-          "drops": 8,
-          "qty": 11
+          "drops": 11,
+          "qty": 16
          },
          "2958": {
+          "drops": 1,
+          "qty": 1
+         },
+         "4604": {
           "drops": 1,
           "qty": 1
          },
@@ -36487,26 +37563,30 @@
          "6513": {
           "drops": 1,
           "qty": 1
+         },
+         "8180": {
+          "drops": 1,
+          "qty": 1
          }
         },
-        "kills": 24,
-        "lootable": 24,
+        "kills": 30,
+        "lootable": 30,
         "money": {
-         "copper": 185,
-         "drops": 24,
+         "copper": 242,
+         "drops": 30,
          "max": null,
          "min": null
         },
-        "opened": 24
+        "opened": 30
        }
       },
       "cells": {
        "1420": {
-        "232": 6,
-        "233": 13,
+        "232": 7,
+        "233": 15,
         "234": 1,
-        "282": 10,
-        "283": 6,
+        "282": 11,
+        "283": 8,
         "332": 2
        }
       },
@@ -36515,7 +37595,7 @@
        12
       ],
       "maps": {
-       "1420": 24
+       "1420": 30
       },
       "name": "Shadowvale Lurcher"
      },
@@ -36569,6 +37649,10 @@
           "drops": 1,
           "qty": 1
          },
+         "159": {
+          "drops": 1,
+          "qty": 1
+         },
          "211786": {
           "drops": 1,
           "qty": 1
@@ -36578,10 +37662,14 @@
           "qty": 1
          },
          "2589": {
-          "drops": 6,
-          "qty": 7
+          "drops": 8,
+          "qty": 10
          },
          "2774": {
+          "drops": 1,
+          "qty": 1
+         },
+         "3374": {
           "drops": 1,
           "qty": 1
          },
@@ -36598,22 +37686,22 @@
           "qty": 1
          }
         },
-        "kills": 21,
-        "lootable": 21,
+        "kills": 26,
+        "lootable": 26,
         "money": {
-         "copper": 161,
-         "drops": 21,
+         "copper": 195,
+         "drops": 26,
          "max": null,
          "min": null
         },
-        "opened": 21
+        "opened": 26
        }
       },
       "cells": {
        "1420": {
-        "232": 8,
-        "233": 7,
-        "282": 5,
+        "232": 9,
+        "233": 8,
+        "282": 8,
         "283": 7,
         "332": 1
        }
@@ -36623,7 +37711,7 @@
        12
       ],
       "maps": {
-       "1420": 21
+       "1420": 26
       },
       "name": "Shadowvale Mystic"
      },
@@ -39390,14 +40478,36 @@
       "name": "Ukorsbane"
      },
      "266852": {
-      "buckets": {},
+      "buckets": {
+       "1": {
+        "items": {
+         "5125": {
+          "drops": 1,
+          "qty": 1
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
       "cells": {
        "1411": {
         "1014": 1,
+        "1061": 1,
         "1062": 1
        }
       },
-      "levels": null,
+      "levels": [
+       12,
+       12
+      ],
       "maps": {
        "1411": 1
       },
@@ -39416,6 +40526,14 @@
       "buckets": {
        "1": {
         "items": {
+         "117": {
+          "drops": 1,
+          "qty": 1
+         },
+         "118": {
+          "drops": 2,
+          "qty": 2
+         },
          "1181": {
           "drops": 1,
           "qty": 1
@@ -39441,8 +40559,12 @@
           "qty": 2
          },
          "2589": {
-          "drops": 9,
-          "qty": 15
+          "drops": 12,
+          "qty": 20
+         },
+         "2957": {
+          "drops": 1,
+          "qty": 1
          },
          "3643": {
           "drops": 1,
@@ -39453,27 +40575,27 @@
           "qty": 1
          }
         },
-        "kills": 31,
-        "lootable": 30,
+        "kills": 39,
+        "lootable": 38,
         "money": {
-         "copper": 284,
-         "drops": 30,
+         "copper": 378,
+         "drops": 38,
          "max": null,
          "min": null
         },
-        "opened": 30
+        "opened": 38
        }
       },
       "cells": {
        "1420": {
         "1680": 1,
-        "1681": 9,
-        "1682": 7,
+        "1681": 10,
+        "1682": 9,
         "1683": 2,
-        "1731": 12,
-        "1732": 21,
+        "1731": 13,
+        "1732": 25,
         "1733": 1,
-        "1782": 1
+        "1782": 2
        }
       },
       "levels": [
@@ -39481,7 +40603,7 @@
        12
       ],
       "maps": {
-       "1420": 31
+       "1420": 39
       },
       "name": "Dark Neophyte"
      },
@@ -40625,7 +41747,7 @@
       "buckets": {
        "1": {
         "items": {},
-        "kills": 36,
+        "kills": 42,
         "lootable": 0,
         "money": {
          "copper": 0,
@@ -40638,9 +41760,9 @@
       },
       "cells": {
        "1420": {
-        "629": 16,
+        "629": 19,
         "630": 5,
-        "679": 9,
+        "679": 10,
         "680": 1
        }
       },
@@ -40649,7 +41771,7 @@
        3
       ],
       "maps": {
-       "1420": 36
+       "1420": 42
       },
       "name": "Webbed Forsaken"
      },
@@ -41536,13 +42658,17 @@
           "drops": 1,
           "qty": 1
          },
+         "1501": {
+          "drops": 1,
+          "qty": 1
+         },
          "1515": {
           "drops": 1,
           "qty": 1
          },
          "159": {
-          "drops": 3,
-          "qty": 3
+          "drops": 5,
+          "qty": 5
          },
          "211785": {
           "drops": 1,
@@ -41553,30 +42679,30 @@
           "qty": 1
          },
          "2589": {
-          "drops": 11,
-          "qty": 27
+          "drops": 16,
+          "qty": 37
          }
         },
-        "kills": 34,
-        "lootable": 32,
+        "kills": 49,
+        "lootable": 43,
         "money": {
-         "copper": 314,
-         "drops": 32,
+         "copper": 425,
+         "drops": 43,
          "max": null,
          "min": null
         },
-        "opened": 32
+        "opened": 43
        }
       },
       "cells": {
        "1420": {
         "1680": 3,
         "1681": 4,
-        "1682": 9,
+        "1682": 15,
         "1683": 4,
         "1730": 1,
-        "1731": 17,
-        "1732": 29,
+        "1731": 18,
+        "1732": 31,
         "1733": 2,
         "1782": 1
        }
@@ -41586,7 +42712,7 @@
        12
       ],
       "maps": {
-       "1420": 34
+       "1420": 49
       },
       "name": "Dark Enforcer"
      },
@@ -41844,7 +42970,7 @@
        "1420": {
         "2022": 1,
         "2071": 2,
-        "2072": 2,
+        "2072": 3,
         "2121": 1
        }
       },
@@ -42097,17 +43223,21 @@
          "6293": {
           "drops": 3,
           "qty": 3
+         },
+         "6296": {
+          "drops": 1,
+          "qty": 1
          }
         },
-        "kills": 3,
-        "lootable": 3,
+        "kills": 4,
+        "lootable": 4,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 3
+        "opened": 4
        }
       },
       "cells": {
@@ -42115,6 +43245,7 @@
         "1338": 1
        },
        "1421": {
+        "1357": 1,
         "1404": 1,
         "859": 1
        }
@@ -42125,7 +43256,7 @@
       ],
       "maps": {
        "1420": 1,
-       "1421": 2
+       "1421": 3
       },
       "name": "Foothills Duskbat"
      },
@@ -45441,6 +46572,7 @@
         "1281": 1,
         "1282": 1,
         "1339": 1,
+        "1369": 1,
         "1435": 1
        }
       },
@@ -46098,6 +47230,8 @@
       "cells": {
        "1411": {
         "861": 1,
+        "869": 1,
+        "870": 1,
         "872": 1,
         "908": 2,
         "909": 1,
@@ -46321,21 +47455,45 @@
       "buckets": {
        "1": {
         "items": {
+         "118": {
+          "drops": 1,
+          "qty": 1
+         },
+         "1413": {
+          "drops": 1,
+          "qty": 1
+         },
+         "1414": {
+          "drops": 1,
+          "qty": 1
+         },
          "1415": {
           "drops": 1,
           "qty": 1
          },
+         "1416": {
+          "drops": 1,
+          "qty": 1
+         },
          "2589": {
-          "drops": 5,
-          "qty": 8
+          "drops": 10,
+          "qty": 16
+         },
+         "2648": {
+          "drops": 1,
+          "qty": 1
+         },
+         "3370": {
+          "drops": 1,
+          "qty": 1
          },
          "3373": {
           "drops": 1,
           "qty": 1
          },
          "4536": {
-          "drops": 2,
-          "qty": 2
+          "drops": 4,
+          "qty": 4
          },
          "4668": {
           "drops": 1,
@@ -46346,23 +47504,25 @@
           "qty": 1
          }
         },
-        "kills": 19,
-        "lootable": 17,
+        "kills": 31,
+        "lootable": 29,
         "money": {
-         "copper": 158,
-         "drops": 17,
+         "copper": 250,
+         "drops": 29,
          "max": null,
          "min": null
         },
-        "opened": 17
+        "opened": 29
        }
       },
       "cells": {
        "1411": {
-        "1068": 3,
-        "1070": 7,
+        "1068": 4,
+        "1069": 4,
+        "1070": 11,
         "1118": 1,
-        "1119": 5
+        "1119": 7,
+        "1120": 1
        }
       },
       "levels": [
@@ -46370,7 +47530,7 @@
        9
       ],
       "maps": {
-       "1411": 19
+       "1411": 31
       },
       "name": "Razormane Dustrunner"
      },
@@ -46378,49 +47538,71 @@
       "buckets": {
        "1": {
         "items": {
+         "118": {
+          "drops": 1,
+          "qty": 1
+         },
+         "1414": {
+          "drops": 1,
+          "qty": 1
+         },
+         "1427": {
+          "drops": 1,
+          "qty": 1
+         },
          "1429": {
           "drops": 1,
           "qty": 1
          },
          "159": {
+          "drops": 2,
+          "qty": 2
+         },
+         "211780": {
           "drops": 1,
           "qty": 1
          },
          "2589": {
-          "drops": 4,
-          "qty": 7
+          "drops": 10,
+          "qty": 16
+         },
+         "3190": {
+          "drops": 1,
+          "qty": 1
          },
          "3642": {
           "drops": 1,
           "qty": 1
          },
          "4536": {
-          "drops": 2,
-          "qty": 2
+          "drops": 4,
+          "qty": 4
          },
          "805": {
           "drops": 1,
           "qty": 1
          }
         },
-        "kills": 23,
-        "lootable": 19,
+        "kills": 41,
+        "lootable": 36,
         "money": {
-         "copper": 147,
-         "drops": 19,
+         "copper": 291,
+         "drops": 36,
          "max": null,
          "min": null
         },
-        "opened": 19
+        "opened": 36
        }
       },
       "cells": {
        "1411": {
         "1019": 2,
-        "1068": 3,
-        "1070": 8,
-        "1119": 3,
-        "1120": 2
+        "1068": 4,
+        "1069": 5,
+        "1070": 12,
+        "1118": 1,
+        "1119": 4,
+        "1120": 6
        }
       },
       "levels": [
@@ -46428,7 +47610,7 @@
        10
       ],
       "maps": {
-       "1411": 23
+       "1411": 41
       },
       "name": "Razormane Battleguard"
      },
@@ -46440,33 +47622,49 @@
           "drops": 1,
           "qty": 1
          },
+         "1413": {
+          "drops": 1,
+          "qty": 1
+         },
          "1431": {
           "drops": 1,
           "qty": 1
          },
          "2589": {
+          "drops": 3,
+          "qty": 3
+         },
+         "2774": {
+          "drops": 1,
+          "qty": 1
+         },
+         "4775": {
           "drops": 2,
           "qty": 2
          }
         },
-        "kills": 10,
-        "lootable": 10,
+        "kills": 22,
+        "lootable": 20,
         "money": {
-         "copper": 41,
-         "drops": 5,
+         "copper": 124,
+         "drops": 17,
          "max": null,
          "min": null
         },
-        "opened": 5
+        "opened": 17
        }
       },
       "cells": {
        "1411": {
+        "1166": 1,
         "1210": 4,
-        "1211": 2,
+        "1211": 4,
         "1212": 2,
-        "1214": 1,
-        "1262": 1
+        "1214": 3,
+        "1216": 7,
+        "1217": 1,
+        "1262": 1,
+        "1263": 1
        }
       },
       "levels": [
@@ -46474,7 +47672,7 @@
        8
       ],
       "maps": {
-       "1411": 10
+       "1411": 22
       },
       "name": "Dustwind Harpy"
      },
@@ -46486,30 +47684,34 @@
           "drops": 1,
           "qty": 1
          },
+         "2589": {
+          "drops": 2,
+          "qty": 2
+         },
          "4775": {
-          "drops": 3,
-          "qty": 3
+          "drops": 4,
+          "qty": 4
          }
         },
-        "kills": 13,
-        "lootable": 12,
+        "kills": 18,
+        "lootable": 17,
         "money": {
-         "copper": 45,
-         "drops": 5,
+         "copper": 95,
+         "drops": 10,
          "max": null,
          "min": null
         },
-        "opened": 5
+        "opened": 10
        }
       },
       "cells": {
        "1411": {
         "1209": 3,
-        "1210": 2,
-        "1211": 1,
+        "1210": 3,
+        "1211": 2,
         "1216": 1,
-        "1262": 4,
-        "1263": 3
+        "1262": 6,
+        "1263": 5
        }
       },
       "levels": [
@@ -46517,7 +47719,7 @@
        8
       ],
       "maps": {
-       "1411": 13
+       "1411": 18
       },
       "name": "Dustwind Pillager"
      },
@@ -46545,9 +47747,13 @@
           "drops": 1,
           "qty": 1
          },
-         "159": {
+         "1431": {
           "drops": 1,
           "qty": 1
+         },
+         "159": {
+          "drops": 2,
+          "qty": 2
          },
          "211787": {
           "drops": 1,
@@ -46562,8 +47768,8 @@
           "qty": 1
          },
          "2589": {
-          "drops": 7,
-          "qty": 9
+          "drops": 9,
+          "qty": 12
          },
          "2643": {
           "drops": 1,
@@ -46578,33 +47784,33 @@
           "qty": 1
          },
          "4775": {
-          "drops": 5,
-          "qty": 5
+          "drops": 8,
+          "qty": 8
          },
          "4776": {
           "drops": 3,
           "qty": 3
          }
         },
-        "kills": 30,
-        "lootable": 30,
+        "kills": 37,
+        "lootable": 35,
         "money": {
-         "copper": 243,
-         "drops": 30,
+         "copper": 284,
+         "drops": 35,
          "max": null,
          "min": null
         },
-        "opened": 30
+        "opened": 35
        }
       },
       "cells": {
        "1411": {
         "1260": 1,
         "1261": 1,
-        "1310": 9,
+        "1310": 11,
         "1311": 8,
-        "1312": 16,
-        "1313": 4,
+        "1312": 21,
+        "1313": 6,
         "1361": 1,
         "1362": 1,
         "1363": 1
@@ -46615,7 +47821,7 @@
        10
       ],
       "maps": {
-       "1411": 30
+       "1411": 37
       },
       "name": "Dustwind Savage"
      },
@@ -46652,8 +47858,8 @@
           "qty": 3
          }
         },
-        "kills": 21,
-        "lootable": 21,
+        "kills": 22,
+        "lootable": 22,
         "money": {
          "copper": 166,
          "drops": 20,
@@ -46669,9 +47875,9 @@
         "1260": 6,
         "1261": 5,
         "1262": 1,
-        "1310": 10,
+        "1310": 11,
         "1311": 1,
-        "1312": 1
+        "1312": 2
        }
       },
       "levels": [
@@ -46679,7 +47885,7 @@
        11
       ],
       "maps": {
-       "1411": 21
+       "1411": 22
       },
       "name": "Dustwind Storm Witch"
      },
@@ -46948,7 +48154,7 @@
           "qty": 1
          }
         },
-        "kills": 21,
+        "kills": 22,
         "lootable": 18,
         "money": {
          "copper": 0,
@@ -46963,6 +48169,7 @@
        "1411": {
         "1073": 1,
         "1074": 1,
+        "1111": 1,
         "1112": 1,
         "1113": 1,
         "1209": 1,
@@ -46985,7 +48192,7 @@
        8
       ],
       "maps": {
-       "1411": 21
+       "1411": 22
       },
       "name": "Bloodtalon Taillasher",
       "skins": {
@@ -47006,20 +48213,24 @@
       "buckets": {
        "1": {
         "items": {
+         "4878": {
+          "drops": 1,
+          "qty": 1
+         },
          "727": {
           "drops": 1,
           "qty": 1
          }
         },
-        "kills": 9,
-        "lootable": 9,
+        "kills": 10,
+        "lootable": 10,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 1
+        "opened": 2
        }
       },
       "cells": {
@@ -47027,11 +48238,13 @@
         "1008": 1,
         "1058": 1,
         "1060": 2,
+        "1255": 1,
         "1355": 1,
         "1357": 2,
         "1359": 2,
         "918": 1,
-        "958": 1
+        "958": 1,
+        "969": 1
        }
       },
       "levels": [
@@ -47039,7 +48252,7 @@
        10
       ],
       "maps": {
-       "1411": 9
+       "1411": 10
       },
       "name": "Bloodtalon Scythemaw",
       "skins": {
@@ -47302,7 +48515,8 @@
        "1411": {
         "1074": 1,
         "1112": 1,
-        "1462": 1
+        "1462": 1,
+        "917": 1
        }
       },
       "levels": [
@@ -47663,39 +48877,44 @@
           "drops": 1,
           "qty": 1
          },
+         "211780": {
+          "drops": 1,
+          "qty": 1
+         },
          "4879": {
-          "drops": 9,
-          "qty": 9
+          "drops": 12,
+          "qty": 12
          },
          "4880": {
-          "drops": 3,
-          "qty": 3
+          "drops": 4,
+          "qty": 4
          },
          "774": {
           "drops": 1,
           "qty": 1
          }
         },
-        "kills": 24,
-        "lootable": 23,
+        "kills": 38,
+        "lootable": 36,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 17
+        "opened": 23
        }
       },
       "cells": {
        "1411": {
         "1011": 2,
+        "1012": 1,
         "1014": 10,
         "961": 2,
-        "962": 2,
-        "963": 2,
-        "964": 16,
-        "965": 5
+        "962": 3,
+        "963": 4,
+        "964": 18,
+        "965": 9
        }
       },
       "levels": [
@@ -47703,7 +48922,7 @@
        10
       ],
       "maps": {
-       "1411": 24
+       "1411": 38
       },
       "name": "Thunder Lizard",
       "skins": {
@@ -47724,32 +48943,36 @@
       "buckets": {
        "1": {
         "items": {
+         "3285": {
+          "drops": 1,
+          "qty": 1
+         },
          "4879": {
-          "drops": 3,
-          "qty": 3
+          "drops": 5,
+          "qty": 5
          },
          "4880": {
           "drops": 3,
           "qty": 3
          }
         },
-        "kills": 13,
-        "lootable": 13,
+        "kills": 16,
+        "lootable": 16,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 10
+        "opened": 13
        }
       },
       "cells": {
        "1411": {
         "1011": 2,
         "1012": 6,
-        "1061": 6,
-        "1062": 5,
+        "1061": 7,
+        "1062": 8,
         "962": 3,
         "963": 2
        }
@@ -47759,7 +48982,7 @@
        11
       ],
       "maps": {
-       "1411": 13
+       "1411": 16
       },
       "name": "Lightning Hide",
       "skins": {
@@ -47952,12 +49175,16 @@
        "1": {
         "items": {
          "117": {
-          "drops": 5,
-          "qty": 5
+          "drops": 6,
+          "qty": 6
          },
          "118": {
           "drops": 2,
           "qty": 2
+         },
+         "14095": {
+          "drops": 1,
+          "qty": 1
          },
          "1429": {
           "drops": 1,
@@ -47992,25 +49219,25 @@
           "qty": 1
          }
         },
-        "kills": 43,
-        "lootable": 40,
+        "kills": 48,
+        "lootable": 45,
         "money": {
-         "copper": 351,
-         "drops": 40,
+         "copper": 373,
+         "drops": 45,
          "max": null,
          "min": null
         },
-        "opened": 40
+        "opened": 45
        }
       },
       "cells": {
        "1411": {
         "1012": 3,
-        "1063": 2,
+        "1063": 4,
         "1254": 10,
         "1255": 6,
-        "1303": 4,
-        "1304": 18,
+        "1303": 5,
+        "1304": 21,
         "1305": 15,
         "1354": 6,
         "1355": 3
@@ -48021,7 +49248,7 @@
        10
       ],
       "maps": {
-       "1411": 43
+       "1411": 48
       },
       "name": "Burning Blade Fanatic"
      },
@@ -48030,12 +49257,12 @@
        "1": {
         "items": {
          "117": {
-          "drops": 2,
-          "qty": 2
+          "drops": 3,
+          "qty": 3
          },
          "118": {
-          "drops": 1,
-          "qty": 1
+          "drops": 2,
+          "qty": 2
          },
          "1414": {
           "drops": 1,
@@ -48057,6 +49284,14 @@
           "drops": 1,
           "qty": 1
          },
+         "1501": {
+          "drops": 1,
+          "qty": 1
+         },
+         "1504": {
+          "drops": 1,
+          "qty": 1
+         },
          "15480": {
           "drops": 1,
           "qty": 1
@@ -48066,10 +49301,14 @@
           "qty": 1
          },
          "2589": {
-          "drops": 12,
-          "qty": 17
+          "drops": 14,
+          "qty": 21
          },
          "3289": {
+          "drops": 1,
+          "qty": 1
+         },
+         "4692": {
           "drops": 1,
           "qty": 1
          },
@@ -48078,26 +49317,27 @@
           "qty": 1
          }
         },
-        "kills": 37,
-        "lootable": 34,
+        "kills": 44,
+        "lootable": 42,
         "money": {
-         "copper": 329,
-         "drops": 34,
+         "copper": 405,
+         "drops": 42,
          "max": null,
          "min": null
         },
-        "opened": 34
+        "opened": 42
        }
       },
       "cells": {
        "1411": {
         "1013": 1,
+        "1063": 1,
         "1254": 2,
         "1255": 8,
-        "1303": 6,
-        "1304": 12,
+        "1303": 8,
+        "1304": 15,
         "1305": 11,
-        "1354": 7
+        "1354": 9
        }
       },
       "levels": [
@@ -48105,7 +49345,7 @@
        11
       ],
       "maps": {
-       "1411": 37
+       "1411": 44
       },
       "name": "Burning Blade Apprentice"
      },
@@ -48142,16 +49382,21 @@
      "3203": {
       "buckets": {
        "1": {
-        "items": {},
+        "items": {
+         "1501": {
+          "drops": 1,
+          "qty": 1
+         }
+        },
         "kills": 4,
         "lootable": 4,
         "money": {
-         "copper": 26,
-         "drops": 3,
+         "copper": 29,
+         "drops": 4,
          "max": null,
          "min": null
         },
-        "opened": 3
+        "opened": 4
        }
       },
       "cells": {
@@ -48504,6 +49749,7 @@
       "cells": {
        "1411": {
         "1059": 1,
+        "1064": 1,
         "1065": 1,
         "1113": 1
        }
@@ -61401,8 +62647,8 @@
           "qty": 14
          },
          "2592": {
-          "drops": 6,
-          "qty": 6
+          "drops": 7,
+          "qty": 7
          },
          "2764": {
           "drops": 1,
@@ -61413,15 +62659,15 @@
           "qty": 1
          }
         },
-        "kills": 30,
-        "lootable": 30,
+        "kills": 31,
+        "lootable": 31,
         "money": {
-         "copper": 839,
-         "drops": 30,
+         "copper": 882,
+         "drops": 31,
          "max": null,
          "min": null
         },
-        "opened": 30
+        "opened": 31
        }
       },
       "cells": {
@@ -61438,7 +62684,7 @@
         "769": 1,
         "815": 1,
         "816": 4,
-        "817": 9,
+        "817": 10,
         "818": 2,
         "864": 1,
         "865": 1,
@@ -61451,7 +62697,7 @@
        18
       ],
       "maps": {
-       "1433": 30
+       "1433": 31
       },
       "name": "Redridge Brute"
      },
@@ -61556,8 +62802,8 @@
        "1": {
         "items": {
          "1080": {
-          "drops": 11,
-          "qty": 11
+          "drops": 12,
+          "qty": 12
          },
          "14168": {
           "drops": 1,
@@ -61584,8 +62830,8 @@
           "qty": 15
          },
          "4776": {
-          "drops": 2,
-          "qty": 2
+          "drops": 3,
+          "qty": 3
          },
          "5114": {
           "drops": 3,
@@ -61596,19 +62842,19 @@
           "qty": 1
          },
          "6889": {
-          "drops": 20,
-          "qty": 20
+          "drops": 21,
+          "qty": 21
          }
         },
-        "kills": 31,
-        "lootable": 31,
+        "kills": 32,
+        "lootable": 32,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 28
+        "opened": 29
        }
       },
       "cells": {
@@ -61620,7 +62866,7 @@
         "1170": 1,
         "1186": 2,
         "1236": 1,
-        "1237": 1,
+        "1237": 2,
         "1286": 1,
         "1287": 2,
         "1288": 2,
@@ -61644,7 +62890,7 @@
        19
       ],
       "maps": {
-       "1433": 31
+       "1433": 32
       },
       "name": "Dire Condor"
      },
@@ -61707,19 +62953,19 @@
           "qty": 4
          },
          "2592": {
-          "drops": 4,
-          "qty": 6
+          "drops": 5,
+          "qty": 7
          }
         },
-        "kills": 26,
-        "lootable": 25,
+        "kills": 28,
+        "lootable": 27,
         "money": {
-         "copper": 817,
-         "drops": 25,
+         "copper": 890,
+         "drops": 27,
          "max": null,
          "min": null
         },
-        "opened": 25
+        "opened": 27
        }
       },
       "cells": {
@@ -61739,9 +62985,11 @@
         "713": 5,
         "719": 1,
         "768": 1,
+        "769": 1,
         "815": 1,
         "816": 7,
         "817": 4,
+        "818": 1,
         "865": 2,
         "866": 6,
         "867": 3
@@ -61752,7 +63000,7 @@
        19
       ],
       "maps": {
-       "1433": 26
+       "1433": 28
       },
       "name": "Redridge Mystic"
      },
@@ -62539,20 +63787,24 @@
           "drops": 1,
           "qty": 1
          },
+         "4306": {
+          "drops": 1,
+          "qty": 1
+         },
          "6588": {
           "drops": 1,
           "qty": 1
          }
         },
-        "kills": 14,
-        "lootable": 14,
+        "kills": 16,
+        "lootable": 16,
         "money": {
-         "copper": 710,
-         "drops": 14,
+         "copper": 744,
+         "drops": 16,
          "max": null,
          "min": null
         },
-        "opened": 14
+        "opened": 16
        }
       },
       "cells": {
@@ -62563,9 +63815,10 @@
         "1530": 1,
         "1531": 1,
         "1737": 2,
+        "1784": 1,
         "1785": 1,
         "1834": 2,
-        "1835": 1,
+        "1835": 2,
         "1836": 2,
         "1885": 1,
         "907": 1,
@@ -62580,7 +63833,7 @@
        22
       ],
       "maps": {
-       "1433": 14
+       "1433": 16
       },
       "name": "Blackrock Renegade"
      },
@@ -62832,36 +64085,38 @@
           "qty": 3
          },
          "2589": {
-          "drops": 2,
-          "qty": 4
+          "drops": 4,
+          "qty": 8
          },
          "2592": {
-          "drops": 1,
-          "qty": 1
+          "drops": 3,
+          "qty": 5
          }
         },
-        "kills": 6,
-        "lootable": 6,
+        "kills": 12,
+        "lootable": 12,
         "money": {
-         "copper": 154,
-         "drops": 6,
+         "copper": 396,
+         "drops": 12,
          "max": null,
          "min": null
         },
-        "opened": 6
+        "opened": 12
        }
       },
       "cells": {
        "1433": {
         "1588": 1,
+        "1638": 1,
         "1686": 1,
         "1687": 1,
+        "1689": 1,
         "1737": 1,
         "1739": 1,
-        "1740": 3,
+        "1740": 4,
         "1787": 1,
-        "1789": 2,
-        "1790": 1,
+        "1789": 3,
+        "1790": 3,
         "1791": 2,
         "1792": 1,
         "1836": 1,
@@ -62876,7 +64131,7 @@
        20
       ],
       "maps": {
-       "1433": 6
+       "1433": 12
       },
       "name": "Blackrock Grunt"
      },
@@ -62999,23 +64254,23 @@
       "skins": {
        "items": {
         "2318": {
-         "drops": 68,
-         "qty": 95
+         "drops": 70,
+         "qty": 98
         },
         "4232": {
          "drops": 2,
          "qty": 2
         },
         "7286": {
-         "drops": 42,
-         "qty": 65
+         "drops": 43,
+         "qty": 67
         },
         "783": {
          "drops": 3,
          "qty": 3
         }
        },
-       "skinned": 115
+       "skinned": 118
       }
      },
      "4411": {
@@ -66532,24 +67787,32 @@
           "drops": 2,
           "qty": 2
          },
+         "1813": {
+          "drops": 1,
+          "qty": 1
+         },
+         "2287": {
+          "drops": 1,
+          "qty": 1
+         },
          "2589": {
           "drops": 2,
           "qty": 4
          },
          "2592": {
-          "drops": 2,
-          "qty": 4
+          "drops": 4,
+          "qty": 8
          }
         },
-        "kills": 13,
-        "lootable": 13,
+        "kills": 20,
+        "lootable": 20,
         "money": {
-         "copper": 501,
-         "drops": 13,
+         "copper": 786,
+         "drops": 20,
          "max": null,
          "min": null
         },
-        "opened": 13
+        "opened": 20
        }
       },
       "cells": {
@@ -66560,13 +67823,18 @@
         "1530": 1,
         "1587": 1,
         "1637": 2,
+        "1639": 1,
         "1687": 1,
         "1737": 1,
+        "1739": 1,
+        "1740": 1,
         "1741": 1,
         "1786": 4,
         "1789": 1,
+        "1790": 2,
         "1791": 2,
         "1834": 1,
+        "1835": 1,
         "1836": 2,
         "1841": 1,
         "1885": 1,
@@ -66582,7 +67850,7 @@
        21
       ],
       "maps": {
-       "1433": 13
+       "1433": 20
       },
       "name": "Blackrock Outrunner"
      },
@@ -69262,7 +70530,7 @@
       "maps": {
        "1444": 3
       },
-      "name": "Shore Strider"
+      "name": "Zapped Shore Strider"
      },
      "5360": {
       "buckets": {
@@ -69298,7 +70566,7 @@
       "maps": {
        "1444": 4
       },
-      "name": "Deep Strider"
+      "name": "Zapped Deep Strider"
      },
      "5361": {
       "buckets": {
@@ -70636,8 +71904,8 @@
           "qty": 5
          },
          "2677": {
-          "drops": 26,
-          "qty": 26
+          "drops": 27,
+          "qty": 27
          },
          "3172": {
           "drops": 26,
@@ -70648,27 +71916,27 @@
           "qty": 1
          },
          "723": {
-          "drops": 28,
-          "qty": 28
+          "drops": 30,
+          "qty": 30
          },
          "769": {
-          "drops": 64,
-          "qty": 85
+          "drops": 65,
+          "qty": 87
          },
          "771": {
           "drops": 9,
           "qty": 9
          }
         },
-        "kills": 90,
-        "lootable": 88,
+        "kills": 92,
+        "lootable": 90,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 86
+        "opened": 88
        }
       },
       "cells": {
@@ -70702,13 +71970,13 @@
         "685": 4,
         "688": 1,
         "730": 2,
-        "731": 1,
+        "731": 2,
         "733": 4,
         "734": 4,
         "736": 1,
         "781": 2,
         "782": 2,
-        "836": 5,
+        "836": 6,
         "837": 5,
         "838": 1,
         "886": 1,
@@ -70730,19 +71998,19 @@
        17
       ],
       "maps": {
-       "1433": 81,
+       "1433": 83,
        "1436": 9
       },
       "name": "Great Goretusk",
       "skins": {
        "items": {
         "2318": {
-         "drops": 95,
-         "qty": 141
+         "drops": 97,
+         "qty": 144
         },
         "2319": {
-         "drops": 22,
-         "qty": 22
+         "drops": 23,
+         "qty": 23
         },
         "249427": {
          "drops": 1,
@@ -70757,7 +72025,7 @@
          "qty": 3
         }
        },
-       "skinned": 125
+       "skinned": 128
       }
      },
      "5471": {
@@ -77038,10 +78306,14 @@
        "1": {
         "items": {
          "10286": {
+          "drops": 2,
+          "qty": 2
+         },
+         "13818": {
           "drops": 1,
           "qty": 1
          },
-         "13818": {
+         "248699": {
           "drops": 1,
           "qty": 1
          },
@@ -77057,29 +78329,33 @@
           "drops": 1,
           "qty": 1
          },
+         "8846": {
+          "drops": 1,
+          "qty": 1
+         },
          "8948": {
           "drops": 1,
           "qty": 1
          }
         },
-        "kills": 8,
-        "lootable": 8,
+        "kills": 14,
+        "lootable": 14,
         "money": {
-         "copper": 3572,
-         "drops": 8,
+         "copper": 6770,
+         "drops": 14,
          "max": null,
          "min": null
         },
-        "opened": 8
+        "opened": 14
        }
       },
       "cells": {
        "1448": {
-        "1358": 2,
-        "1408": 1,
+        "1358": 4,
+        "1408": 2,
         "1409": 3,
-        "1410": 1,
-        "1411": 1,
+        "1410": 3,
+        "1411": 2,
         "1460": 1
        }
       },
@@ -77088,7 +78364,7 @@
        53
       ],
       "maps": {
-       "1448": 8
+       "1448": 14
       },
       "name": "Warpwood Moss Flayer"
      },
@@ -77097,10 +78373,26 @@
        "1": {
         "items": {
          "10286": {
+          "drops": 2,
+          "qty": 2
+         },
+         "12803": {
           "drops": 1,
           "qty": 1
          },
          "13446": {
+          "drops": 1,
+          "qty": 1
+         },
+         "13818": {
+          "drops": 1,
+          "qty": 1
+         },
+         "3358": {
+          "drops": 1,
+          "qty": 1
+         },
+         "8766": {
           "drops": 1,
           "qty": 1
          },
@@ -77109,23 +78401,24 @@
           "qty": 1
          }
         },
-        "kills": 7,
-        "lootable": 7,
+        "kills": 17,
+        "lootable": 17,
         "money": {
-         "copper": 2404,
-         "drops": 7,
+         "copper": 6844,
+         "drops": 17,
          "max": null,
          "min": null
         },
-        "opened": 7
+        "opened": 17
        }
       },
       "cells": {
        "1448": {
-        "1358": 2,
-        "1408": 3,
-        "1409": 1,
-        "1411": 1
+        "1358": 5,
+        "1408": 4,
+        "1409": 4,
+        "1410": 1,
+        "1411": 2
        }
       },
       "levels": [
@@ -77133,7 +78426,7 @@
        54
       ],
       "maps": {
-       "1448": 7
+       "1448": 17
       },
       "name": "Warpwood Shredder"
      },
@@ -77659,35 +78952,126 @@
      "7156": {
       "buckets": {
        "1": {
-        "items": {},
-        "kills": 4,
-        "lootable": 2,
+        "items": {
+         "21377": {
+          "drops": 2,
+          "qty": 2
+         },
+         "3972": {
+          "drops": 1,
+          "qty": 1
+         }
+        },
+        "kills": 6,
+        "lootable": 5,
         "money": {
-         "copper": 640,
-         "drops": 2,
+         "copper": 1721,
+         "drops": 5,
          "max": null,
          "min": null
         },
-        "opened": 2
+        "opened": 5
        }
       },
       "cells": {
        "1448": {
         "1503": 4,
         "1553": 7,
-        "1554": 2,
-        "1555": 2,
+        "1554": 3,
+        "1555": 3,
         "1604": 1
        }
       },
       "levels": [
-       54,
+       53,
        54
       ],
       "maps": {
-       "1448": 4
+       "1448": 6
       },
       "name": "Deadwood Den Watcher"
+     },
+     "7157": {
+      "buckets": {
+       "1": {
+        "items": {
+         "14047": {
+          "drops": 1,
+          "qty": 2
+         }
+        },
+        "kills": 3,
+        "lootable": 3,
+        "money": {
+         "copper": 1444,
+         "drops": 3,
+         "max": null,
+         "min": null
+        },
+        "opened": 3
+       }
+      },
+      "cells": {
+       "1448": {
+        "1503": 4,
+        "1504": 3,
+        "1505": 1,
+        "1553": 8,
+        "1554": 4,
+        "1555": 1
+       }
+      },
+      "levels": [
+       54,
+       55
+      ],
+      "maps": {
+       "1448": 3
+      },
+      "name": "Deadwood Avenger"
+     },
+     "7158": {
+      "buckets": {
+       "1": {
+        "items": {
+         "14047": {
+          "drops": 1,
+          "qty": 2
+         },
+         "21377": {
+          "drops": 3,
+          "qty": 3
+         }
+        },
+        "kills": 7,
+        "lootable": 7,
+        "money": {
+         "copper": 3468,
+         "drops": 7,
+         "max": null,
+         "min": null
+        },
+        "opened": 7
+       }
+      },
+      "cells": {
+       "1448": {
+        "1502": 1,
+        "1503": 2,
+        "1504": 1,
+        "1553": 9,
+        "1554": 6,
+        "1555": 3
+       }
+      },
+      "levels": [
+       53,
+       54
+      ],
+      "maps": {
+       "1448": 7
+      },
+      "name": "Deadwood Shaman"
      },
      "721": {
       "buckets": {},
@@ -78600,29 +79984,36 @@
       "buckets": {
        "1": {
         "items": {
+         "13446": {
+          "drops": 1,
+          "qty": 1
+         },
          "14047": {
-          "drops": 2,
-          "qty": 4
+          "drops": 5,
+          "qty": 9
          }
         },
-        "kills": 2,
-        "lootable": 2,
+        "kills": 10,
+        "lootable": 10,
         "money": {
-         "copper": 1442,
-         "drops": 2,
+         "copper": 5632,
+         "drops": 10,
          "max": null,
          "min": null
         },
-        "opened": 2
+        "opened": 10
        }
       },
       "cells": {
        "1452": {
+        "1021": 2,
         "1618": 1,
         "1668": 1,
         "767": 1,
         "768": 3,
-        "818": 2
+        "818": 2,
+        "971": 3,
+        "972": 2
        }
       },
       "levels": [
@@ -78630,45 +80021,153 @@
        56
       ],
       "maps": {
-       "1452": 2
+       "1452": 10
       },
       "name": "Winterfall Den Watcher"
+     },
+     "7441": {
+      "buckets": {
+       "1": {
+        "items": {
+         "14047": {
+          "drops": 2,
+          "qty": 2
+         },
+         "15761": {
+          "drops": 1,
+          "qty": 1
+         },
+         "8766": {
+          "drops": 1,
+          "qty": 1
+         },
+         "8953": {
+          "drops": 1,
+          "qty": 1
+         }
+        },
+        "kills": 7,
+        "lootable": 7,
+        "money": {
+         "copper": 3073,
+         "drops": 7,
+         "max": null,
+         "min": null
+        },
+        "opened": 7
+       }
+      },
+      "cells": {
+       "1452": {
+        "1021": 3,
+        "767": 1,
+        "768": 3,
+        "818": 2,
+        "971": 4
+       }
+      },
+      "levels": [
+       54,
+       55
+      ],
+      "maps": {
+       "1452": 7
+      },
+      "name": "Winterfall Totemic"
+     },
+     "7442": {
+      "buckets": {
+       "1": {
+        "items": {
+         "14047": {
+          "drops": 2,
+          "qty": 3
+         },
+         "15275": {
+          "drops": 1,
+          "qty": 1
+         }
+        },
+        "kills": 12,
+        "lootable": 12,
+        "money": {
+         "copper": 5197,
+         "drops": 12,
+         "max": null,
+         "min": null
+        },
+        "opened": 12
+       }
+      },
+      "cells": {
+       "1452": {
+        "1021": 4,
+        "1022": 3,
+        "767": 3,
+        "768": 2,
+        "818": 6,
+        "868": 2,
+        "971": 1
+       }
+      },
+      "levels": [
+       53,
+       54
+      ],
+      "maps": {
+       "1452": 12
+      },
+      "name": "Winterfall Pathfinder"
      },
      "7443": {
       "buckets": {
        "1": {
         "items": {
-         "11410": {
+         "11408": {
           "drops": 1,
           "qty": 1
+         },
+         "11409": {
+          "drops": 1,
+          "qty": 1
+         },
+         "11410": {
+          "drops": 2,
+          "qty": 2
          },
          "14961": {
           "drops": 1,
           "qty": 1
+         },
+         "8146": {
+          "drops": 1,
+          "qty": 1
          }
         },
-        "kills": 1,
-        "lootable": 1,
+        "kills": 3,
+        "lootable": 3,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 1
+        "opened": 3
        }
       },
       "cells": {
        "1452": {
-        "1466": 1
+        "1466": 1,
+        "1515": 1,
+        "1666": 1
        }
       },
       "levels": [
        55,
-       55
+       56
       ],
       "maps": {
-       "1452": 1
+       "1452": 3
       },
       "name": "Shardtooth Mauler"
      },
@@ -78705,6 +80204,97 @@
        "1452": 2
       },
       "name": "Shardtooth Bear"
+     },
+     "7448": {
+      "buckets": {
+       "1": {
+        "items": {
+         "6444": {
+          "drops": 1,
+          "qty": 1
+         },
+         "6826": {
+          "drops": 2,
+          "qty": 2
+         }
+        },
+        "kills": 5,
+        "lootable": 5,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 5
+       }
+      },
+      "cells": {
+       "1452": {
+        "1567": 1,
+        "1615": 1,
+        "1664": 1,
+        "1666": 1
+       }
+      },
+      "levels": [
+       55,
+       57
+      ],
+      "maps": {
+       "1452": 5
+      },
+      "name": "Chillwind Chimaera"
+     },
+     "7449": {
+      "buckets": {
+       "1": {
+        "items": {
+         "6444": {
+          "drops": 3,
+          "qty": 3
+         },
+         "6826": {
+          "drops": 3,
+          "qty": 3
+         },
+         "7909": {
+          "drops": 1,
+          "qty": 1
+         }
+        },
+        "kills": 15,
+        "lootable": 11,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 9
+       }
+      },
+      "cells": {
+       "1452": {
+        "1411": 3,
+        "1412": 1,
+        "1462": 2,
+        "1463": 2,
+        "1511": 1,
+        "1512": 1,
+        "1513": 1,
+        "1562": 1,
+        "1563": 1
+       }
+      },
+      "levels": [
+       57,
+       59
+      ],
+      "maps": {
+       "1452": 15
+      },
+      "name": "Chillwind Ravager"
      },
      "745": {
       "buckets": {
@@ -78766,57 +80356,68 @@
        "1": {
         "items": {
          "11419": {
+          "drops": 4,
+          "qty": 4
+         },
+         "11420": {
           "drops": 2,
           "qty": 2
          },
-         "11420": {
-          "drops": 1,
-          "qty": 1
-         },
          "12207": {
-          "drops": 6,
-          "qty": 6
+          "drops": 13,
+          "qty": 13
          },
          "13819": {
           "drops": 1,
           "qty": 1
          },
          "15420": {
-          "drops": 6,
-          "qty": 15
+          "drops": 14,
+          "qty": 32
+         },
+         "3970": {
+          "drops": 1,
+          "qty": 1
          },
          "5636": {
           "drops": 1,
           "qty": 1
+         },
+         "8146": {
+          "drops": 3,
+          "qty": 3
          },
          "8766": {
           "drops": 1,
           "qty": 1
          }
         },
-        "kills": 14,
-        "lootable": 14,
+        "kills": 29,
+        "lootable": 29,
         "money": {
-         "copper": 6630,
-         "drops": 14,
+         "copper": 12343,
+         "drops": 29,
          "max": null,
          "min": null
         },
-        "opened": 14
+        "opened": 29
        }
       },
       "cells": {
        "1452": {
-        "1018": 1,
+        "1018": 2,
         "1019": 1,
-        "1119": 1,
+        "1068": 1,
+        "1119": 2,
         "1168": 1,
         "1217": 4,
+        "769": 1,
         "819": 1,
-        "871": 1,
-        "920": 1,
+        "871": 2,
+        "917": 1,
+        "920": 3,
         "968": 1,
-        "969": 2
+        "969": 6
        }
       },
       "levels": [
@@ -78824,7 +80425,7 @@
        55
       ],
       "maps": {
-       "1452": 14
+       "1452": 29
       },
       "name": "Ragged Owlbeast"
      },
@@ -78833,43 +80434,51 @@
        "1": {
         "items": {
          "11419": {
-          "drops": 1,
-          "qty": 1
+          "drops": 2,
+          "qty": 2
          },
          "11420": {
-          "drops": 1,
-          "qty": 1
+          "drops": 4,
+          "qty": 4
          },
          "12207": {
-          "drops": 5,
-          "qty": 5
+          "drops": 12,
+          "qty": 12
          },
          "13819": {
           "drops": 1,
           "qty": 1
          },
-         "15420": {
-          "drops": 6,
-          "qty": 12
-         },
-         "8146": {
+         "15324": {
           "drops": 1,
           "qty": 1
+         },
+         "15420": {
+          "drops": 13,
+          "qty": 28
+         },
+         "5636": {
+          "drops": 1,
+          "qty": 1
+         },
+         "8146": {
+          "drops": 2,
+          "qty": 2
          },
          "8952": {
           "drops": 2,
           "qty": 2
          }
         },
-        "kills": 15,
-        "lootable": 15,
+        "kills": 30,
+        "lootable": 30,
         "money": {
-         "copper": 6340,
-         "drops": 15,
+         "copper": 11926,
+         "drops": 30,
          "max": null,
          "min": null
         },
-        "opened": 15
+        "opened": 30
        }
       },
       "cells": {
@@ -78880,10 +80489,14 @@
         "1414": 1,
         "1415": 1,
         "1416": 1,
+        "1417": 1,
         "1463": 2,
-        "1466": 3,
+        "1464": 1,
+        "1466": 5,
+        "1467": 1,
         "1514": 2,
-        "1516": 1,
+        "1516": 3,
+        "1565": 2,
         "1566": 1
        }
       },
@@ -78892,7 +80505,7 @@
        56
       ],
       "maps": {
-       "1452": 15
+       "1452": 30
       },
       "name": "Raging Owlbeast"
      },
@@ -78901,41 +80514,56 @@
        "1": {
         "items": {
          "11417": {
-          "drops": 1,
-          "qty": 1
+          "drops": 3,
+          "qty": 3
          },
          "12207": {
-          "drops": 1,
-          "qty": 1
+          "drops": 2,
+          "qty": 2
          },
          "15420": {
+          "drops": 6,
+          "qty": 15
+         },
+         "5117": {
+          "drops": 2,
+          "qty": 2
+         },
+         "8146": {
           "drops": 1,
           "qty": 1
          }
         },
-        "kills": 1,
-        "lootable": 1,
+        "kills": 9,
+        "lootable": 8,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 1
+        "opened": 8
        }
       },
       "cells": {
        "1452": {
         "1416": 1,
-        "1563": 1
+        "1417": 1,
+        "1418": 1,
+        "1467": 1,
+        "1468": 1,
+        "1563": 1,
+        "1567": 1,
+        "1616": 1,
+        "1666": 1
        }
       },
       "levels": [
        54,
-       54
+       56
       ],
       "maps": {
-       "1452": 1
+       "1452": 9
       },
       "name": "Winterspring Owl"
      },
@@ -78943,7 +80571,23 @@
       "buckets": {
        "1": {
         "items": {
+         "10306": {
+          "drops": 1,
+          "qty": 1
+         },
+         "13443": {
+          "drops": 1,
+          "qty": 1
+         },
+         "13446": {
+          "drops": 2,
+          "qty": 2
+         },
          "14468": {
+          "drops": 1,
+          "qty": 1
+         },
+         "248697": {
           "drops": 1,
           "qty": 1
          },
@@ -78959,37 +80603,48 @@
           "drops": 1,
           "qty": 1
          },
+         "3950": {
+          "drops": 1,
+          "qty": 1
+         },
          "8146": {
+          "drops": 2,
+          "qty": 2
+         },
+         "8766": {
           "drops": 1,
           "qty": 1
          },
          "8952": {
-          "drops": 1,
-          "qty": 1
+          "drops": 2,
+          "qty": 2
          }
         },
-        "kills": 15,
-        "lootable": 15,
+        "kills": 46,
+        "lootable": 46,
         "money": {
-         "copper": 8459,
-         "drops": 15,
+         "copper": 22758,
+         "drops": 46,
          "max": null,
          "min": null
         },
-        "opened": 15
+        "opened": 46
        }
       },
       "cells": {
        "1452": {
-        "1415": 2,
-        "1466": 3,
-        "1467": 1,
-        "1619": 1,
-        "1620": 1,
-        "1670": 1,
-        "1671": 3,
+        "1364": 1,
+        "1415": 3,
+        "1466": 4,
+        "1467": 4,
+        "1515": 2,
+        "1619": 2,
+        "1620": 2,
+        "1670": 3,
+        "1671": 7,
+        "1672": 3,
         "1719": 1,
-        "1720": 3,
+        "1720": 5,
         "1770": 1
        }
       },
@@ -78998,7 +80653,7 @@
        56
       ],
       "maps": {
-       "1452": 15
+       "1452": 46
       },
       "name": "Ice Thistle Yeti"
      },
@@ -79011,28 +80666,28 @@
           "qty": 1
          }
         },
-        "kills": 4,
-        "lootable": 4,
+        "kills": 5,
+        "lootable": 5,
         "money": {
-         "copper": 1444,
-         "drops": 4,
+         "copper": 2269,
+         "drops": 5,
          "max": null,
          "min": null
         },
-        "opened": 4
+        "opened": 5
        }
       },
       "cells": {
        "1452": {
-        "1720": 4
+        "1720": 5
        }
       },
       "levels": [
        56,
-       56
+       57
       ],
       "maps": {
-       "1452": 4
+       "1452": 5
       },
       "name": "Ice Thistle Matriarch"
      },
@@ -79089,20 +80744,21 @@
           "qty": 1
          }
         },
-        "kills": 5,
-        "lootable": 4,
+        "kills": 6,
+        "lootable": 5,
         "money": {
-         "copper": 2786,
-         "drops": 4,
+         "copper": 3674,
+         "drops": 5,
          "max": null,
          "min": null
         },
-        "opened": 4
+        "opened": 5
        }
       },
       "cells": {
        "1452": {
         "1619": 1,
+        "1671": 1,
         "1719": 1,
         "1720": 1,
         "1770": 1,
@@ -79114,7 +80770,7 @@
        58
       ],
       "maps": {
-       "1452": 5
+       "1452": 6
       },
       "name": "Ice Thistle Patriarch"
      },
@@ -81336,6 +82992,80 @@
       },
       "name": "Blood Elf Defender"
      },
+     "8601": {
+      "buckets": {},
+      "cells": {
+       "1423": {
+        "1325": 1,
+        "1375": 1,
+        "1376": 1,
+        "1424": 1,
+        "1475": 1,
+        "1526": 2,
+        "1527": 2,
+        "1529": 2,
+        "1580": 2,
+        "1630": 2,
+        "1730": 2
+       }
+      },
+      "levels": null,
+      "maps": {
+       "1423": 18
+      },
+      "name": "Noxious Plaguebat",
+      "skins": {
+       "items": {
+        "4304": {
+         "drops": 9,
+         "qty": 9
+        },
+        "8170": {
+         "drops": 8,
+         "qty": 8
+        },
+        "8171": {
+         "drops": 1,
+         "qty": 1
+        }
+       },
+       "skinned": 18
+      }
+     },
+     "8602": {
+      "buckets": {},
+      "cells": {
+       "1423": {
+        "1313": 2,
+        "1365": 2,
+        "1413": 2,
+        "1416": 2,
+        "1517": 1
+       }
+      },
+      "levels": null,
+      "maps": {
+       "1423": 9
+      },
+      "name": "Monstrous Plaguebat",
+      "skins": {
+       "items": {
+        "4304": {
+         "drops": 1,
+         "qty": 1
+        },
+        "8170": {
+         "drops": 7,
+         "qty": 7
+        },
+        "8171": {
+         "drops": 1,
+         "qty": 1
+        }
+       },
+       "skinned": 9
+      }
+     },
      "8675": {
       "buckets": {
        "1": {
@@ -81722,6 +83452,7 @@
       "cells": {
        "1427": {
         "637": 1,
+        "638": 1,
         "640": 1
        }
       },
@@ -82226,7 +83957,7 @@
       "buckets": {
        "1": {
         "items": {},
-        "kills": 23,
+        "kills": 29,
         "lootable": 0,
         "money": {
          "copper": 0,
@@ -82240,12 +83971,13 @@
       "cells": {
        "1411": {
         "1012": 1,
+        "1063": 1,
         "1254": 3,
         "1255": 5,
-        "1303": 4,
-        "1304": 12,
+        "1303": 6,
+        "1304": 14,
         "1305": 8,
-        "1354": 5
+        "1354": 6
        },
        "1417": {
         "632": 2,
@@ -82290,11 +84022,11 @@
        43
       ],
       "maps": {
-       "1411": 8,
+       "1411": 12,
        "1417": 3,
        "1421": 1,
        "1425": 1,
-       "1446": 11
+       "1446": 13
       },
       "name": "Voidwalker Minion"
      },
@@ -82316,6 +84048,7 @@
       "cells": {
        "1427": {
         "636": 1,
+        "637": 3,
         "639": 1,
         "687": 1,
         "690": 1
@@ -83121,6 +84854,31 @@
        "skinned": 17
       }
      },
+     "9268": {
+      "buckets": {
+       "1": {
+        "items": {
+         "12219": {
+          "drops": 1,
+          "qty": 1
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null
+     },
      "930": {
       "buckets": {
        "1": {
@@ -83553,6 +85311,26 @@
        "1434": 7
       },
       "name": "Kurzen Headshrinker"
+     },
+     "9416": {
+      "buckets": {},
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null,
+      "skins": {
+       "items": {
+        "4304": {
+         "drops": 1,
+         "qty": 2
+        },
+        "8170": {
+         "drops": 1,
+         "qty": 1
+        }
+       },
+       "skinned": 2
+      }
      },
      "942": {
       "buckets": {
@@ -84160,6 +85938,30 @@
        "skinned": 4
       }
      },
+     "9696": {
+      "buckets": {},
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null,
+      "skins": {
+       "items": {
+        "4304": {
+         "drops": 1,
+         "qty": 2
+        },
+        "8170": {
+         "drops": 7,
+         "qty": 13
+        },
+        "8368": {
+         "drops": 1,
+         "qty": 1
+        }
+       },
+       "skinned": 9
+      }
+     },
      "97": {
       "buckets": {
        "1": {
@@ -84196,6 +85998,30 @@
        "1429": 3
       },
       "name": "Riverpaw Runt"
+     },
+     "9701": {
+      "buckets": {},
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null,
+      "skins": {
+       "items": {
+        "15408": {
+         "drops": 2,
+         "qty": 3
+        },
+        "4304": {
+         "drops": 1,
+         "qty": 1
+        },
+        "8170": {
+         "drops": 1,
+         "qty": 1
+        }
+       },
+       "skinned": 4
+      }
      },
      "978": {
       "buckets": {
@@ -84309,12 +86135,12 @@
   }
  },
  "source": {
-  "builds": "1.60.1.70205 to 1.60.1.71139",
+  "builds": "1.60.1.70205 to 1.60.1.71309",
   "copyright": "Efficient Games, https://efficient.games",
   "license": "CC BY 4.0",
   "name": "EG Link output, recorded by players on WoW Forever",
   "notice": "Data from Efficient Games (https://efficient.games), licensed under CC BY 4.0\n(https://creativecommons.org/licenses/by/4.0/). Drop Tables changed it: only corpses looted solo and\ncorpses skinned without the Bountiful Harvest perk on the live servers, without quest items and items\nthe server doesn't show, summed over the builds and turned into Drop Tables counts.",
-  "url": "https://github.com/JIVESCORP/eg-link-output-wowf/tree/f68c07871e68811867c38b6ba195b0f87cf7577d/data/wowf"
+  "url": "https://github.com/JIVESCORP/eg-link-output-wowf/tree/0b2a341c4e28f2a8a1e1bced558f52327f9ed82c/data/wowf"
  },
  "submitter": "import:eglink"
 }
