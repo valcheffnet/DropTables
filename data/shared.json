@@ -1,6 +1,6 @@
 {
  "attribution": "Forever Drop Tables contributors, https://github.com/valcheffnet/DropTables",
- "built": 1796498746,
+ "built": 1796500119,
  "imports": [
   {
    "collectedUntil": "2026-10-21",
@@ -18177,27 +18177,30 @@
    "buckets": {
     "1": {
      "items": {},
-     "kills": 1,
-     "lootable": 0,
+     "kills": 2,
+     "lootable": 1,
      "money": {
-      "copper": 0,
-      "drops": 0
+      "copper": 407,
+      "drops": 1,
+      "max": 407,
+      "min": 407
      },
-     "opened": 0
+     "opened": 1
     }
    },
    "from": {
+    "6effe2fe5278705d": 1,
     "78119eb89fc12ed9": 1
    },
    "maps": {
-    "1422": 1
+    "1422": 2
    },
    "maxLevel": 57,
    "minLevel": 57,
    "name": "Cavalier Durgen",
    "spots": {
     "1422": {
-     "1361": 1
+     "1361": 2
     }
    }
   },
@@ -237474,5 +237477,5 @@
    "maps": {}
   }
  },
- "submissions": 54
+ "submissions": 55
 }

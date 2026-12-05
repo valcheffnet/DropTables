@@ -41,8 +41,8 @@
 -- skinning windows of creatures, without quest items, counted per install and turned into Drop Tables
 -- counts, with names, levels and places from the NPC sightings.
 
-DropTablesData.version = "2026.12.05.10"
-DropTablesData.built = 1796498746
+DropTablesData.version = "2026.12.05.11"
+DropTablesData.built = 1796500119
 
 local mobs = DropTablesData.mobs
 local function add(chunk)
@@ -2545,7 +2545,7 @@ add(function() return {
 [11577]={buckets={[1]={items={[7069]={drops=1,max=1,min=1,qty=1}},kills=61,lootable=7,money={copper=0,drops=0},opened=5}},from={["29e74c0aff086068"]=4,["492a19c11587dae1"]=52,["everloot-b75d51ac"]=5},maps={[1443]=61},maxLevel=37,minLevel=35,name="Whirlwind Stormwalker",spots={[1443]={[970]=1,[1020]=1,[1021]=1,[1022]=2,[1023]=1,[1024]=1,[1025]=1,[1070]=1,[1071]=4,[1072]=1,[1074]=1,[1075]=1,[1076]=2,[1077]=1,[1079]=3,[1081]=1,[1082]=1,[1122]=1,[1124]=2,[1128]=3,[1131]=1,[1172]=2,[1175]=1,[1223]=1,[1322]=1,[1323]=2,[1374]=2,[1423]=2,[1424]=3,[1472]=1,[1474]=1,[1475]=1,[1477]=3,[1478]=1,[1522]=2,[1524]=1,[1525]=1,[1526]=2,[1528]=2}}},
 [11578]={buckets={[1]={items={},kills=1,lootable=1,money={copper=0,drops=0},opened=1}},from={["everloot-cde2ce19"]=1},maps={[1443]=1},maxLevel=34,minLevel=32,name="Whirlwind Shredder"},
 [11582]={buckets={[5]={items={[20520]={drops=1,max=1,min=1,qty=1}},kills=2,lootable=2,money={copper=701,drops=1,max=701,min=701},opened=2}},from={["309d103dc6edad73"]={[5]=2}},maps={}},
-[11611]={buckets={[1]={items={},kills=1,lootable=0,money={copper=0,drops=0},opened=0}},from={["78119eb89fc12ed9"]=1},maps={[1422]=1},maxLevel=57,minLevel=57,name="Cavalier Durgen",spots={[1422]={[1361]=1}}},
+[11611]={buckets={[1]={items={},kills=2,lootable=1,money={copper=407,drops=1,max=407,min=407},opened=1}},from={["6effe2fe5278705d"]=1,["78119eb89fc12ed9"]=1},maps={[1422]=2},maxLevel=57,minLevel=57,name="Cavalier Durgen",spots={[1422]={[1361]=2}}},
 [11622]={buckets={[5]={items={[8948]={drops=1,max=1,min=1,qty=1},[14528]={drops=1,max=1,min=1,qty=1},[14531]={drops=1,max=1,min=1,qty=1},[14539]={drops=1,max=1,min=1,qty=1},[16711]={drops=1,max=1,min=1,qty=1}},kills=4,lootable=4,money={copper=1022,drops=1,max=1022,min=1022},opened=4}},from={["309d103dc6edad73"]={[5]=1},["8abf3140bc3710c5"]={[5]=1},ba39af177820083c={[5]=1},fa8c9d7883cb4654={[5]=1}},maps={}},
 [11685]={buckets={[1]={items={[3771]={drops=1,max=1,min=1,qty=1},[4306]={drops=1,max=1,min=1,qty=1}},kills=3,lootable=3,money={copper=622,drops=3,max=220,min=209},opened=3}},from={eglink=1,["everloot-7af8223a"]=1,["everloot-f139eb59"]=1},maps={[1414]=3},maxLevel=40,minLevel=40,name="Maraudine Priest",spots={[1414]={[978]=5,[979]=2}}},
 [11686]={buckets={[1]={items={[4306]={drops=2,max=3,min=1,qty=4},[262889]={drops=1,max=1,min=1,qty=1}},kills=11,lootable=8,money={copper=1041,drops=5,max=351,min=79},opened=7},[2]={items={},kills=1,lootable=1,money={copper=0,drops=0},opened=0},[5]={items={[4306]={drops=1,max=2,min=2,qty=2},[15589]={drops=1,max=1,min=1,qty=1}},kills=2,lootable=2,money={copper=0,drops=0},opened=2}},from={["48fe5d25ae30950c"]={[2]=1,[5]=1},df39cd67c5f68f1a={[1]=1,[5]=1},eglink=4,["everloot-1340189e"]=3,["everloot-7af8223a"]=1},maps={[1414]=14},maxLevel=41,minLevel=40,name="Ghostly Raider",spots={[1414]={[978]=3,[979]=11}}},
