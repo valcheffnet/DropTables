@@ -514,6 +514,13 @@ def data_addon(root):
     expect("without the data addon the shared table is empty", len(list(alone.ns.shared.keys())), 0)
     alone.advance(15)
     expect("it says so once after login", sum("Data isn't installed" in line for line in lines(alone)), 1)
+    turned_off = printing(Client("TurnedOff", saved='C_AddOns = { GetAddOnInfo = function(name) '
+                                                    'return name, "Data", "", false, "DISABLED", "INSECURE" end }'))
+    turned_off.advance(15)
+    expect("installed but off for the character, it says where to turn it on",
+           [line for line in lines(turned_off) if "Data is" in line or "Data isn't" in line],
+           ["|cff66ccffForever Drop Tables|r Forever Drop Tables Data is turned off for this character, so the shared "
+            "drop chances are missing. Turn it on in the AddOns list at character select."])
     newer = printing(Client("Newer", data=lua.replace("DropTablesData.built",
                                                       "DropTablesData.format = 2\nDropTablesData.built")))
     expect("a newer data format is left alone", len(list(newer.ns.shared.keys())), 0)

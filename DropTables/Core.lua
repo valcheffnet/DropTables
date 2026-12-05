@@ -284,9 +284,20 @@ ns.DATA_FORMAT = 1
 ns.sharedData = DropTablesData and DropTablesData.format == ns.DATA_FORMAT and DropTablesData or nil
 ns.shared = ns.sharedData and ns.sharedData.mobs or {}
 
+-- Whether the data addon is installed but turned off for this character. The AddOns list at character select keeps
+-- that per character, so a new one can start without it.
+local function dataTurnedOff()
+    local get = C_AddOns and C_AddOns.GetAddOnInfo or GetAddOnInfo
+    local ok, _, _, _, _, reason = pcall(get, "DropTables_Data")
+    return ok and reason == "DISABLED"
+end
+
 -- "database 2026.11.28, 2405 mobs", or why there is none.
 function ns.SharedStatus()
-    if not DropTablesData then
+    if not DropTablesData and dataTurnedOff() then
+        return "Forever Drop Tables Data is turned off for this character, so the shared drop chances are missing."
+            .. " Turn it on in the AddOns list at character select."
+    elseif not DropTablesData then
         return "Forever Drop Tables Data isn't installed, so the shared drop chances are missing."
     elseif not ns.sharedData then
         return "Forever Drop Tables Data is newer than this version can read. Update Forever Drop Tables."
