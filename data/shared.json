@@ -1,6 +1,6 @@
 {
  "attribution": "Forever Drop Tables contributors, https://github.com/valcheffnet/DropTables",
- "built": 1796567442,
+ "built": 1796569312,
  "imports": [
   {
    "collectedUntil": "2026-10-21",
@@ -19327,6 +19327,12 @@
    "buckets": {
     "1": {
      "items": {
+      "15160": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
       "1710": {
        "drops": 1,
        "max": 1,
@@ -19346,10 +19352,10 @@
        "qty": 1
       },
       "260347": {
-       "drops": 4,
+       "drops": 5,
        "max": 1,
        "min": 1,
-       "qty": 4
+       "qty": 5
       },
       "3771": {
        "drops": 5,
@@ -19357,15 +19363,21 @@
        "min": 1,
        "qty": 5
       },
+      "3792": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
       "3795": {
        "drops": 1,
        "qty": 1
       },
       "4306": {
-       "drops": 7,
-       "max": 2,
-       "min": 2,
-       "qty": 11
+       "drops": 11,
+       "max": 3,
+       "min": 1,
+       "qty": 19
       },
       "4338": {
        "drops": 1,
@@ -19374,18 +19386,20 @@
        "qty": 1
       }
      },
-     "kills": 37,
-     "lootable": 24,
+     "kills": 55,
+     "lootable": 36,
      "money": {
-      "copper": 3801,
-      "drops": 20,
-      "max": 253,
-      "min": 127
+      "copper": 6153,
+      "drops": 31,
+      "max": 298,
+      "min": 118
      },
-     "opened": 24
+     "opened": 35
     }
    },
    "from": {
+    "a5f983016704d078": 10,
+    "bdd2d73ea0d1241a": 8,
     "df39cd67c5f68f1a": 3,
     "eglink": 26,
     "everloot-342b2112": 1,
@@ -19395,18 +19409,23 @@
    },
    "maps": {
     "1443": 4,
-    "2652": 34
+    "2652": 52
    },
    "maxLevel": 40,
    "minLevel": 39,
    "name": "Outcast Necromancer",
    "spots": {
     "2652": {
-     "563": 2,
+     "563": 3,
+     "611": 3,
+     "612": 2,
+     "613": 2,
      "661": 1,
+     "662": 1,
      "663": 2,
      "738": 1,
      "761": 1,
+     "762": 1,
      "764": 1,
      "785": 2,
      "786": 1,
@@ -19480,10 +19499,10 @@
        "qty": 1
       },
       "4306": {
-       "drops": 8,
+       "drops": 9,
        "max": 3,
        "min": 1,
-       "qty": 13
+       "qty": 14
       },
       "4338": {
        "drops": 1,
@@ -19498,15 +19517,15 @@
        "qty": 3
       }
      },
-     "kills": 66,
-     "lootable": 25,
+     "kills": 70,
+     "lootable": 29,
      "money": {
-      "copper": 3432,
-      "drops": 20,
-      "max": 273,
-      "min": 96
+      "copper": 4048,
+      "drops": 24,
+      "max": 282,
+      "min": 72
      },
-     "opened": 23
+     "opened": 27
     },
     "4": {
      "items": {
@@ -19554,6 +19573,8 @@
     }
    },
    "from": {
+    "a5f983016704d078": 6,
+    "bdd2d73ea0d1241a": 1,
     "df39cd67c5f68f1a": 3,
     "eglink": 28,
     "everloot-cde2ce19": 9,
@@ -19565,7 +19586,7 @@
    },
    "maps": {
     "1443": 5,
-    "2652": 66
+    "2652": 73
    },
    "maxLevel": 43,
    "minLevel": 37,
@@ -19579,8 +19600,12 @@
      "510": 1,
      "512": 1,
      "561": 1,
-     "612": 1,
+     "562": 1,
+     "612": 3,
+     "613": 1,
+     "663": 1,
      "664": 1,
+     "712": 1,
      "713": 2,
      "714": 1,
      "761": 5,
@@ -19862,8 +19887,8 @@
        "qty": 2
       }
      },
-     "kills": 60,
-     "lootable": 32,
+     "kills": 64,
+     "lootable": 36,
      "money": {
       "copper": 0,
       "drops": 0
@@ -19874,13 +19899,14 @@
    "from": {
     "29e74c0aff086068": 8,
     "492a19c11587dae1": 1,
+    "a5f983016704d078": 1,
     "eglink": 6,
     "everloot-342b2112": 1,
     "everloot-bab301d5": 1,
     "everloot-c8ee0b15": 4
    },
    "maps": {
-    "1443": 21
+    "1443": 22
    },
    "maxLevel": 34,
    "minLevel": 32,
@@ -19903,7 +19929,8 @@
      "1779": 1,
      "1780": 1,
      "1827": 1,
-     "1830": 1
+     "1830": 1,
+     "989": 1
     }
    }
   },
@@ -19986,8 +20013,8 @@
    "buckets": {
     "1": {
      "items": {},
-     "kills": 1,
-     "lootable": 1,
+     "kills": 2,
+     "lootable": 2,
      "money": {
       "copper": 0,
       "drops": 0
@@ -19996,14 +20023,20 @@
     }
    },
    "from": {
+    "a5f983016704d078": 1,
     "everloot-cde2ce19": 1
    },
    "maps": {
-    "1443": 1
+    "1443": 2
    },
    "maxLevel": 34,
    "minLevel": 32,
-   "name": "Whirlwind Shredder"
+   "name": "Whirlwind Shredder",
+   "spots": {
+    "1443": {
+     "1443": 1
+    }
+   }
   },
   "1158": {
    "buckets": {
@@ -182330,8 +182363,8 @@
        "qty": 1
       }
      },
-     "kills": 7,
-     "lootable": 2,
+     "kills": 8,
+     "lootable": 3,
      "money": {
       "copper": 0,
       "drops": 0
@@ -182340,10 +182373,11 @@
     }
    },
    "from": {
-    "29e74c0aff086068": 7
+    "29e74c0aff086068": 7,
+    "5d09b9228a8d040c": 1
    },
    "maps": {
-    "1443": 7
+    "1443": 8
    },
    "maxLevel": 38,
    "minLevel": 37,
@@ -253446,5 +253480,5 @@
    "maps": {}
   }
  },
- "submissions": 63
+ "submissions": 64
 }
