@@ -2,8 +2,8 @@ name: Refresh imported counts
 
 # Every morning the imports take in what EG Link and Everloot published since the day before, and the shared database
 # is built again. 04:00 UTC is 06:00 in Bulgaria in winter and 07:00 in summer. Everloot needs the API key in the
-# EVERLOOT_API_KEY secret; without it only EG Link is refreshed. Mobs nobody saw in Everloot keep the names the shared
-# database already gave them.
+# EVERLOOT_API_KEY secret; without it, or when Everloot refuses, only EG Link is refreshed. Mobs nobody saw in Everloot
+# keep the names the shared database already gave them.
 on:
   schedule:
     - cron: "0 4 * * *"
@@ -45,7 +45,12 @@ jobs:
             echo "No EVERLOOT_API_KEY secret, Everloot stays as it was."
             exit 0
           fi
-          python tools/import_everloot.py fetch "$RUNNER_TEMP/everloot"
+          # When Everloot doesn't hand over its corpus (a Cloudflare challenge in front of the API answered 403 on
+          # 2026-12-06), its counts stay as they were and the rest of the refresh still runs.
+          if ! python tools/import_everloot.py fetch "$RUNNER_TEMP/everloot"; then
+            echo "::warning::Everloot didn't give its corpus, its counts stay as they were."
+            exit 0
+          fi
           python tools/import_everloot.py "$RUNNER_TEMP/everloot" --names data/shared.json
 
       - name: Build the shared database
