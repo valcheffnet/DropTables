@@ -1,6 +1,6 @@
 {
  "attribution": "Forever Drop Tables contributors, https://github.com/valcheffnet/DropTables",
- "built": 1796658525,
+ "built": 1796659572,
  "imports": [
   {
    "collectedUntil": "2026-10-21",
@@ -72223,7 +72223,7 @@
    "buckets": {
     "1": {
      "items": {},
-     "kills": 1,
+     "kills": 2,
      "lootable": 0,
      "money": {
       "copper": 0,
@@ -72243,13 +72243,14 @@
     }
    },
    "from": {
+    "17f6e42015c8c77f": 1,
     "78119eb89fc12ed9": 1,
     "fa8c9d7883cb4654": {
      "2": 1
     }
    },
    "maps": {
-    "1423": 2
+    "1423": 3
    },
    "maxLevel": 57,
    "minLevel": 56,
@@ -72257,6 +72258,7 @@
    "spots": {
     "1423": {
      "586": 1,
+     "634": 1,
      "835": 1
     }
    }
@@ -285992,46 +285994,76 @@
     "1": {
      "items": {
       "11395": {
-       "drops": 7,
+       "drops": 14,
        "max": 1,
        "min": 1,
-       "qty": 7
+       "qty": 14
       },
       "11402": {
-       "drops": 2,
+       "drops": 4,
        "max": 1,
        "min": 1,
-       "qty": 2
+       "qty": 4
       },
       "11403": {
-       "drops": 3,
+       "drops": 4,
        "max": 1,
        "min": 1,
-       "qty": 3
+       "qty": 4
       },
       "12223": {
-       "drops": 7,
+       "drops": 16,
        "max": 1,
        "min": 1,
-       "qty": 7
+       "qty": 16
+      },
+      "251444": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
       },
       "262890": {
        "drops": 1,
        "max": 1,
        "min": 1,
        "qty": 1
+      },
+      "8146": {
+       "drops": 4,
+       "max": 1,
+       "min": 1,
+       "qty": 4
+      },
+      "8258": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "9944": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
       }
      },
-     "kills": 61,
-     "lootable": 28,
+     "kills": 91,
+     "lootable": 50,
      "money": {
       "copper": 0,
       "drops": 0
      },
-     "opened": 16
+     "opened": 37
     },
     "2": {
      "items": {
+      "11395": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
       "11403": {
        "drops": 1,
        "max": 1,
@@ -286039,10 +286071,10 @@
        "qty": 1
       },
       "12223": {
-       "drops": 1,
+       "drops": 2,
        "max": 1,
        "min": 1,
-       "qty": 1
+       "qty": 2
       },
       "281017": {
        "drops": 1,
@@ -286051,13 +286083,13 @@
        "qty": 1
       }
      },
-     "kills": 4,
-     "lootable": 4,
+     "kills": 5,
+     "lootable": 5,
      "money": {
       "copper": 0,
       "drops": 0
      },
-     "opened": 3
+     "opened": 4
     },
     "3": {
      "items": {},
@@ -286074,15 +286106,20 @@
     "0e9c5245d59abcce": {
      "2": 1
     },
+    "230d0956d3fbc293": {
+     "1": 29,
+     "2": 1
+    },
     "54335f7186dd3d07": 31,
     "8abf3140bc3710c5": 30,
+    "e53ed187cb1257ef": 1,
     "fa8c9d7883cb4654": {
      "2": 3,
      "3": 1
     }
    },
    "maps": {
-    "1423": 78
+    "1423": 109
    },
    "maxLevel": 55,
    "minLevel": 53,
@@ -286362,10 +286399,10 @@
     "1": {
      "items": {
       "18512": {
-       "drops": 3,
+       "drops": 6,
        "max": 1,
        "min": 1,
-       "qty": 3
+       "qty": 6
       },
       "248695": {
        "drops": 1,
@@ -286380,25 +286417,25 @@
        "qty": 1
       },
       "3669": {
-       "drops": 9,
+       "drops": 19,
        "max": 1,
        "min": 1,
-       "qty": 9
+       "qty": 19
       },
       "3676": {
-       "drops": 11,
+       "drops": 20,
        "max": 1,
        "min": 1,
-       "qty": 11
+       "qty": 20
       }
      },
-     "kills": 55,
-     "lootable": 30,
+     "kills": 83,
+     "lootable": 53,
      "money": {
       "copper": 0,
       "drops": 0
      },
-     "opened": 29
+     "opened": 52
     },
     "2": {
      "items": {},
@@ -286412,6 +286449,7 @@
     }
    },
    "from": {
+    "230d0956d3fbc293": 28,
     "54335f7186dd3d07": 26,
     "567956c7619d3a19": 3,
     "8abf3140bc3710c5": 26,
@@ -286420,7 +286458,7 @@
     }
    },
    "maps": {
-    "1423": 63
+    "1423": 91
    },
    "maxLevel": 55,
    "minLevel": 54,
@@ -301066,5 +301104,5 @@
    "maps": {}
   }
  },
- "submissions": 84
+ "submissions": 85
 }
