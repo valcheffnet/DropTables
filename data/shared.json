@@ -1,6 +1,6 @@
 {
  "attribution": "Forever Drop Tables contributors, https://github.com/valcheffnet/DropTables",
- "built": 1796684099,
+ "built": 1796698951,
  "imports": [
   {
    "collectedUntil": "2026-10-21",
@@ -177313,27 +177313,41 @@
        "qty": 6
       }
      },
-     "kills": 10,
+     "kills": 12,
      "lootable": 10,
      "money": {
       "copper": 0,
       "drops": 0
      },
      "opened": 10
+    },
+    "2": {
+     "items": {},
+     "kills": 1,
+     "lootable": 0,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 0
     }
    },
    "from": {
     "2750ad299c178787": 3,
+    "b12c422841f84917": {
+     "2": 1
+    },
     "everloot-7af8223a": 7
    },
    "maps": {
-    "1440": 10
+    "1440": 11
    },
    "maxLevel": 27,
    "minLevel": 26,
    "name": "Elder Shadowhorn Stag",
    "spots": {
     "1440": {
+     "1419": 1,
      "1571": 1,
      "1624": 1,
      "1734": 1
@@ -178141,7 +178155,7 @@
        "qty": 1
       }
      },
-     "kills": 15,
+     "kills": 10,
      "lootable": 6,
      "money": {
       "copper": 265,
@@ -178150,23 +178164,48 @@
       "min": 37
      },
      "opened": 3
+    },
+    "2": {
+     "items": {
+      "2766": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      }
+     },
+     "kills": 5,
+     "lootable": 5,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 3
     }
    },
    "from": {
     "6b05637e02d9a0a8": 1,
+    "b12c422841f84917": {
+     "2": 5
+    },
     "d54b2507d2527430": 4,
     "everloot-342b2112": 2
    },
    "maps": {
-    "1440": 7
+    "1440": 14
    },
    "maxLevel": 28,
    "minLevel": 27,
    "name": "Crazed Ancient",
    "spots": {
     "1440": {
+     "1366": 1,
      "1367": 2,
+     "1416": 1,
+     "1419": 1,
      "1420": 1,
+     "1469": 2,
+     "1470": 2,
      "1521": 1,
      "1573": 1,
      "1625": 1
@@ -181608,8 +181647,8 @@
        "qty": 1
       }
      },
-     "kills": 11,
-     "lootable": 3,
+     "kills": 8,
+     "lootable": 5,
      "money": {
       "copper": 277,
       "drops": 3,
@@ -181625,40 +181664,59 @@
        "max": 1,
        "min": 1,
        "qty": 1
+      },
+      "2449": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "765": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
       }
      },
-     "kills": 1,
-     "lootable": 1,
+     "kills": 6,
+     "lootable": 6,
      "money": {
       "copper": 120,
       "drops": 1,
       "max": 120,
       "min": 120
      },
-     "opened": 1
+     "opened": 4
     }
    },
    "from": {
     "3c91dd7afe1efca1": {
      "2": 1
     },
+    "b12c422841f84917": {
+     "2": 5
+    },
     "d54b2507d2527430": 2,
     "everloot-342b2112": 1,
     "everloot-7af8223a": 2
    },
    "maps": {
-    "1440": 6
+    "1440": 14
    },
    "maxLevel": 27,
    "minLevel": 26,
    "name": "Withered Ancient",
    "spots": {
     "1440": {
-     "1366": 1,
+     "1366": 2,
+     "1367": 2,
      "1419": 1,
+     "1467": 1,
+     "1468": 1,
      "1469": 1,
-     "1470": 1,
-     "1520": 1
+     "1470": 3,
+     "1520": 1,
+     "1521": 1
     }
    }
   },
@@ -305978,5 +306036,5 @@
    "maps": {}
   }
  },
- "submissions": 88
+ "submissions": 89
 }
