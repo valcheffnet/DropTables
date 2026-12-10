@@ -38,6 +38,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        # A run that waited in the shared-data queue would otherwise get the commit it was queued at and build on
+        # old data.
+        with:
+          ref: main
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
