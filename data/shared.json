@@ -1,6 +1,6 @@
 {
  "attribution": "Forever Drop Tables contributors, https://github.com/valcheffnet/DropTables",
- "built": 1797024288,
+ "built": 1797025016,
  "imports": [
   {
    "collectedUntil": "2026-10-21",
@@ -343806,6 +343806,75 @@
     }
    }
   },
+  "7446": {
+   "buckets": {
+    "1": {
+     "items": {
+      "11408": {
+       "drops": 3,
+       "max": 1,
+       "min": 1,
+       "qty": 3
+      },
+      "11409": {
+       "drops": 2,
+       "max": 1,
+       "min": 1,
+       "qty": 2
+      },
+      "11410": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "11411": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "250178": {
+       "drops": 1,
+       "max": 1,
+       "min": 1,
+       "qty": 1
+      },
+      "3730": {
+       "drops": 4,
+       "max": 1,
+       "min": 1,
+       "qty": 4
+      }
+     },
+     "kills": 9,
+     "lootable": 8,
+     "money": {
+      "copper": 0,
+      "drops": 0
+     },
+     "opened": 8
+    }
+   },
+   "from": {
+    "62156ab379ef4d46": 9
+   },
+   "maps": {
+    "1452": 9
+   },
+   "maxLevel": 60,
+   "minLevel": 59,
+   "name": "Rabid Shardtooth",
+   "spots": {
+    "1452": {
+     "1434": 1,
+     "1435": 3,
+     "1436": 1,
+     "1485": 2,
+     "1486": 2
+    }
+   }
+  },
   "7447": {
    "buckets": {
     "1": {
@@ -380926,5 +380995,5 @@
    "maps": {}
   }
  },
- "submissions": 135
+ "submissions": 136
 }
