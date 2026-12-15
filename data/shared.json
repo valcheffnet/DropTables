@@ -1,6 +1,6 @@
 {
  "attribution": "Forever Drop Tables contributors, https://github.com/valcheffnet/DropTables",
- "built": 1797283920,
+ "built": 1797298944,
  "imports": [
   {
    "collectedUntil": "2026-10-21",
@@ -419604,8 +419604,8 @@
        "qty": 1
       }
      },
-     "kills": 6,
-     "lootable": 4,
+     "kills": 25,
+     "lootable": 15,
      "money": {
       "copper": 0,
       "drops": 0
@@ -419615,21 +419615,33 @@
    },
    "from": {
     "364dd99a3b89da73": 2,
+    "49a8165e166cf65a": 19,
     "636350d35406bfaa": 1,
     "ac42ba7a45de75af": 1,
     "c0d871dcb78593f3": 1,
     "d95894a1d6cc7d82": 1
    },
    "maps": {
-    "1447": 6
+    "1447": 25
    },
    "maxLevel": 48,
    "minLevel": 47,
    "name": "Timberweb Recluse",
    "spots": {
     "1447": {
+     "1016": 1,
+     "1018": 4,
      "1021": 1,
-     "1165": 1
+     "1061": 1,
+     "1064": 1,
+     "1165": 1,
+     "624": 3,
+     "625": 1,
+     "724": 1,
+     "774": 2,
+     "824": 2,
+     "919": 2,
+     "970": 1
     }
    }
   },
@@ -443903,5 +443915,5 @@
    "maps": {}
   }
  },
- "submissions": 170
+ "submissions": 171
 }
