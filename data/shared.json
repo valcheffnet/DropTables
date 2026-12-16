@@ -1,6 +1,6 @@
 {
  "attribution": "Forever Drop Tables contributors, https://github.com/valcheffnet/DropTables",
- "built": 1797418267,
+ "built": 1797427592,
  "imports": [
   {
    "collectedUntil": "2026-10-21",
@@ -211902,8 +211902,8 @@
        "qty": 3
       }
      },
-     "kills": 28,
-     "lootable": 16,
+     "kills": 36,
+     "lootable": 17,
      "money": {
       "copper": 0,
       "drops": 0
@@ -211946,6 +211946,7 @@
     "4d24810647f3e2ff": 6,
     "4e3f8274425d19a0": 7,
     "6b05637e02d9a0a8": 2,
+    "d670415de8db6107": 6,
     "eglink": 1,
     "everloot-342b2112": 5,
     "f4b4273a7c7a299f": {
@@ -211953,7 +211954,7 @@
     }
    },
    "maps": {
-    "1417": 51
+    "1417": 57
    },
    "maxLevel": 39,
    "minLevel": 38,
@@ -211961,10 +211962,11 @@
    "spots": {
     "1417": {
      "1613": 1,
-     "1614": 8,
+     "1614": 9,
      "1615": 8,
      "1616": 4,
-     "1664": 13,
+     "1663": 3,
+     "1664": 15,
      "1665": 23,
      "1666": 4,
      "1714": 2,
@@ -464162,5 +464164,5 @@
    "maps": {}
   }
  },
- "submissions": 183
+ "submissions": 184
 }
