@@ -6,7 +6,7 @@
   "qty"
  ],
  "partial": true,
- "received": 1797372067,
+ "received": 1797415273,
  "result": {
   "exporter": "everloot",
   "part": 1,
@@ -6392,7 +6392,7 @@
       "cells": {},
       "levels": null,
       "maps": {},
-      "name": null
+      "name": "Creepthess"
      },
      "1488": {
       "buckets": {
@@ -18537,7 +18537,7 @@
       "cells": {},
       "levels": null,
       "maps": {},
-      "name": null
+      "name": "Nal'taszar"
      },
      "4093": {
       "buckets": {
@@ -21842,6 +21842,51 @@
        "1444": 3
       },
       "name": "Rogue Vale Screecher"
+     },
+     "5419": {
+      "buckets": {
+       "1": {
+        "items": {},
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {
+       "1446": {
+        "1114": 0.036,
+        "1264": 0.036,
+        "1265": 0.036,
+        "1268": 0.036,
+        "1269": 0.036,
+        "1317": 0.036,
+        "1318": 0.071,
+        "1365": 0.107,
+        "1366": 0.143,
+        "1367": 0.107,
+        "1512": 0.036,
+        "1514": 0.036,
+        "1561": 0.107,
+        "1562": 0.036,
+        "1615": 0.036,
+        "1616": 0.071,
+        "1664": 0.036
+       }
+      },
+      "levels": [
+       42,
+       43
+      ],
+      "maps": {
+       "1446": 1
+      },
+      "name": "Glasshide Basilisk"
      },
      "5428": {
       "buckets": {
@@ -161655,33 +161700,6 @@
        "1": {
         "items": {
          "280045": {
-          "drops": 1,
-          "max": 1,
-          "min": 1,
-          "qty": 1
-         }
-        },
-        "kills": 1,
-        "lootable": 1,
-        "money": {
-         "copper": 0,
-         "drops": 0,
-         "max": null,
-         "min": null
-        },
-        "opened": 1
-       }
-      },
-      "cells": {},
-      "levels": null,
-      "maps": {},
-      "name": null
-     },
-     "262297": {
-      "buckets": {
-       "1": {
-        "items": {
-         "280027": {
           "drops": 1,
           "max": 1,
           "min": 1,
@@ -302040,6 +302058,153 @@
       },
       "name": "Monstrous Crawler"
      },
+     "11456": {
+      "buckets": {
+       "1": {
+        "items": {
+         "12662": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null
+     },
+     "11461": {
+      "buckets": {
+       "1": {
+        "items": {
+         "13465": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         },
+         "3972": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 1392,
+         "drops": 1,
+         "max": 1392,
+         "min": 1392
+        },
+        "opened": 1
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null
+     },
+     "11462": {
+      "buckets": {
+       "1": {
+        "items": {
+         "10286": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 457,
+         "drops": 1,
+         "max": 457,
+         "min": 457
+        },
+        "opened": 1
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null
+     },
+     "11490": {
+      "buckets": {
+       "1": {
+        "items": {
+         "18313": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null
+     },
+     "11492": {
+      "buckets": {
+       "1": {
+        "items": {
+         "18309": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         },
+         "18327": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null
+     },
      "11559": {
       "buckets": {
        "1": {
@@ -303918,6 +304083,66 @@
       "maps": {},
       "name": "Lorgus Jett"
      },
+     "13021": {
+      "buckets": {
+       "1": {
+        "items": {
+         "10286": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         },
+         "8948": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 2175,
+         "drops": 1,
+         "max": 2175,
+         "min": 2175
+        },
+        "opened": 1
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null
+     },
+     "13022": {
+      "buckets": {
+       "1": {
+        "items": {
+         "281016": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null
+     },
      "13141": {
       "buckets": {
        "1": {
@@ -304001,6 +304226,93 @@
          "min": 596
         },
         "opened": 4
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null
+     },
+     "13196": {
+      "buckets": {
+       "1": {
+        "items": {
+         "13466": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null
+     },
+     "13276": {
+      "buckets": {
+       "1": {
+        "items": {
+         "13818": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         },
+         "14047": {
+          "drops": 2,
+          "max": 3,
+          "min": 1,
+          "qty": 4
+         }
+        },
+        "kills": 3,
+        "lootable": 3,
+        "money": {
+         "copper": 1677,
+         "drops": 3,
+         "max": 743,
+         "min": 296
+        },
+        "opened": 3
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null
+     },
+     "13280": {
+      "buckets": {
+       "1": {
+        "items": {
+         "18305": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
        }
       },
       "cells": {},
@@ -304213,6 +304525,66 @@
        "1414": 1
       },
       "name": "The Nameless Prophet"
+     },
+     "14327": {
+      "buckets": {
+       "1": {
+        "items": {
+         "13819": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         },
+         "14047": {
+          "drops": 1,
+          "max": 2,
+          "min": 2,
+          "qty": 2
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null
+     },
+     "14354": {
+      "buckets": {
+       "1": {
+        "items": {
+         "18249": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null
      },
      "1663": {
       "buckets": {
@@ -319949,6 +320321,78 @@
       "maps": {},
       "name": null
      },
+     "9097": {
+      "buckets": {
+       "1": {
+        "items": {
+         "10179": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         },
+         "13821": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         },
+         "14047": {
+          "drops": 4,
+          "max": 4,
+          "min": 2,
+          "qty": 12
+         },
+         "8082": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         }
+        },
+        "kills": 6,
+        "lootable": 6,
+        "money": {
+         "copper": 2887,
+         "drops": 5,
+         "max": 1068,
+         "min": 380
+        },
+        "opened": 6
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null
+     },
+     "9098": {
+      "buckets": {
+       "1": {
+        "items": {
+         "14047": {
+          "drops": 1,
+          "max": 3,
+          "min": 3,
+          "qty": 3
+         }
+        },
+        "kills": 2,
+        "lootable": 2,
+        "money": {
+         "copper": 1510,
+         "drops": 2,
+         "max": 856,
+         "min": 654
+        },
+        "opened": 2
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null
+     },
      "9156": {
       "buckets": {
        "1": {
@@ -319975,6 +320419,72 @@
          "min": 916
         },
         "opened": 2
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null
+     },
+     "9199": {
+      "buckets": {
+       "1": {
+        "items": {
+         "14047": {
+          "drops": 1,
+          "max": 4,
+          "min": 4,
+          "qty": 4
+         },
+         "8318": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         },
+         "8952": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         }
+        },
+        "kills": 2,
+        "lootable": 2,
+        "money": {
+         "copper": 991,
+         "drops": 1,
+         "max": 991,
+         "min": 991
+        },
+        "opened": 2
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null
+     },
+     "9200": {
+      "buckets": {
+       "1": {
+        "items": {
+         "10212": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
        }
       },
       "cells": {},
@@ -320201,6 +320711,33 @@
        "1434": 1
       },
       "name": "Kurzen Headshrinker"
+     },
+     "9416": {
+      "buckets": {
+       "1": {
+        "items": {
+         "4583": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null
      },
      "942": {
       "buckets": {
@@ -341254,7 +341791,7 @@
  },
  "source": {
   "copyright": "Everloot contributors, https://everloot.app",
-  "dataAsOf": "2026-12-15T22:01:07.071Z",
+  "dataAsOf": "2026-12-16T10:01:13.769Z",
   "license": "CC BY-SA 4.0",
   "name": "Everloot's public corpus, recorded by players on WoW Forever",
   "notice": "Data from Everloot (https://everloot.app), CC BY-SA 4.0. Drop Tables changed it: only the loot and\nskinning windows of creatures, without quest items, counted per install and turned into Drop Tables\ncounts, with names, levels and places from the NPC sightings.",
