@@ -6,7 +6,7 @@
   "qty"
  ],
  "partial": true,
- "received": 1798016465,
+ "received": 1798094476,
  "result": {
   "exporter": "everloot",
   "part": 1,
@@ -21971,6 +21971,120 @@
       "buckets": {
        "1": {
         "items": {},
+        "kills": 2,
+        "lootable": 2,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 2
+       }
+      },
+      "cells": {
+       "1446": {
+        "1114": 0.067,
+        "1212": 0.067,
+        "1263": 0.067,
+        "1264": 0.067,
+        "1265": 0.067,
+        "1268": 0.067,
+        "1269": 0.067,
+        "1317": 0.067,
+        "1318": 0.133,
+        "1365": 0.2,
+        "1366": 0.267,
+        "1367": 0.2,
+        "1512": 0.067,
+        "1514": 0.067,
+        "1561": 0.2,
+        "1562": 0.067,
+        "1615": 0.067,
+        "1616": 0.133,
+        "1664": 0.067
+       }
+      },
+      "levels": [
+       42,
+       43
+      ],
+      "maps": {
+       "1446": 2
+      },
+      "name": "Glasshide Basilisk"
+     },
+     "5420": {
+      "buckets": {
+       "1": {
+        "items": {},
+        "kills": 2,
+        "lootable": 2,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 2
+       }
+      },
+      "cells": {
+       "1446": {
+        "1073": 1.0,
+        "973": 1.0
+       }
+      },
+      "levels": [
+       45,
+       46
+      ],
+      "maps": {
+       "1446": 2
+      },
+      "name": "Glasshide Gazer"
+     },
+     "5423": {
+      "buckets": {
+       "1": {
+        "items": {},
+        "kills": 3,
+        "lootable": 3,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 3
+       }
+      },
+      "cells": {
+       "1446": {
+        "1114": 1.5,
+        "1320": 1.5
+       }
+      },
+      "levels": [
+       43,
+       44
+      ],
+      "maps": {
+       "1446": 3
+      },
+      "name": "Scorpid Tail Lasher"
+     },
+     "5424": {
+      "buckets": {
+       "1": {
+        "items": {
+         "14659": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         }
+        },
         "kills": 1,
         "lootable": 1,
         "money": {
@@ -21984,35 +22098,142 @@
       },
       "cells": {
        "1446": {
-        "1114": 0.033,
-        "1212": 0.033,
-        "1263": 0.033,
-        "1264": 0.033,
-        "1265": 0.033,
-        "1268": 0.033,
-        "1269": 0.033,
-        "1317": 0.033,
-        "1318": 0.067,
-        "1365": 0.1,
-        "1366": 0.133,
-        "1367": 0.1,
-        "1512": 0.033,
-        "1514": 0.033,
-        "1561": 0.1,
-        "1562": 0.033,
-        "1615": 0.033,
-        "1616": 0.067,
-        "1664": 0.033
+        "1022": 0.5,
+        "1073": 0.25,
+        "1272": 0.25
        }
       },
       "levels": [
-       42,
-       43
+       46,
+       47
       ],
       "maps": {
        "1446": 1
       },
-      "name": "Glasshide Basilisk"
+      "name": "Scorpid Dunestalker"
+     },
+     "5425": {
+      "buckets": {
+       "1": {
+        "items": {
+         "4583": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {
+       "1446": {
+        "1214": 0.034,
+        "1264": 0.034,
+        "1314": 0.034,
+        "1315": 0.069,
+        "1317": 0.069,
+        "1362": 0.069,
+        "1363": 0.034,
+        "1365": 0.069,
+        "1366": 0.069,
+        "1367": 0.034,
+        "1412": 0.034,
+        "1413": 0.069,
+        "1415": 0.034,
+        "1416": 0.034,
+        "1417": 0.034,
+        "1418": 0.034,
+        "1463": 0.069,
+        "1511": 0.034,
+        "1512": 0.034,
+        "1561": 0.069,
+        "1562": 0.034
+       }
+      },
+      "levels": [
+       41,
+       42
+      ],
+      "maps": {
+       "1446": 1
+      },
+      "name": "Starving Blisterpaw"
+     },
+     "5426": {
+      "buckets": {
+       "1": {
+        "items": {},
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {
+       "1446": {
+        "1023": 0.5,
+        "1173": 0.5
+       }
+      },
+      "levels": [
+       44,
+       45
+      ],
+      "maps": {
+       "1446": 1
+      },
+      "name": "Blisterpaw Hyena"
+     },
+     "5427": {
+      "buckets": {
+       "1": {
+        "items": {
+         "12037": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {
+       "1446": {
+        "1123": 0.5,
+        "1173": 0.5
+       }
+      },
+      "levels": [
+       48,
+       48
+      ],
+      "maps": {
+       "1446": 1
+      },
+      "name": "Rabid Blisterpaw"
      },
      "5428": {
       "buckets": {
@@ -22047,6 +22268,43 @@
        "1446": 1
       },
       "name": "Roc"
+     },
+     "5617": {
+      "buckets": {
+       "1": {
+        "items": {},
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 264,
+         "drops": 1,
+         "max": 264,
+         "min": 264
+        },
+        "opened": 1
+       }
+      },
+      "cells": {
+       "1446": {
+        "1511": 0.13,
+        "1566": 0.087,
+        "1567": 0.043,
+        "1568": 0.13,
+        "1614": 0.043,
+        "1616": 0.087,
+        "1617": 0.087,
+        "1618": 0.217,
+        "1619": 0.174
+       }
+      },
+      "levels": [
+       42,
+       43
+      ],
+      "maps": {
+       "1446": 1
+      },
+      "name": "Wastewander Shadow Mage"
      },
      "5648": {
       "buckets": {
@@ -356571,7 +356829,7 @@
  },
  "source": {
   "copyright": "Everloot contributors, https://everloot.app",
-  "dataAsOf": "2026-12-23T09:01:05.484Z",
+  "dataAsOf": "2026-12-24T06:41:16.433Z",
   "license": "CC BY-SA 4.0",
   "name": "Everloot's public corpus, recorded by players on WoW Forever",
   "notice": "Data from Everloot (https://everloot.app), CC BY-SA 4.0. Drop Tables changed it: only the loot and\nskinning windows of creatures, without quest items, counted per install and turned into Drop Tables\ncounts, with names, levels and places from the NPC sightings.",
