@@ -41,8 +41,8 @@
 -- skinning windows of creatures, without quest items, counted per install and turned into Drop Tables
 -- counts, with names, levels and places from the NPC sightings.
 
-DropTablesData.version = "2026.12.26.21"
-DropTablesData.built = 1798323153
+DropTablesData.version = "2026.12.26.22"
+DropTablesData.built = 1798323622
 
 local mobs = DropTablesData.mobs
 local function add(chunk)
