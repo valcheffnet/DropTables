@@ -6,7 +6,7 @@
   "qty"
  ],
  "partial": true,
- "received": 1798365660,
+ "received": 1798458668,
  "result": {
   "exporter": "everloot",
   "part": 1,
@@ -13316,6 +13316,44 @@
       "maps": {},
       "name": null
      },
+     "2691": {
+      "buckets": {
+       "1": {
+        "items": {
+         "4602": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {
+       "1425": {
+        "774": 0.25,
+        "825": 0.25,
+        "826": 0.5
+       }
+      },
+      "levels": [
+       43,
+       44
+      ],
+      "maps": {
+       "1425": 1
+      },
+      "name": "Highvale Outrunner"
+     },
      "269175": {
       "buckets": {
        "1": {
@@ -13348,6 +13386,75 @@
        "1434": 2
       },
       "name": "Carnivorous Weed"
+     },
+     "2692": {
+      "buckets": {
+       "1": {
+        "items": {
+         "1645": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {
+       "1425": {
+        "823": 0.667,
+        "825": 0.333
+       }
+      },
+      "levels": [
+       44,
+       45
+      ],
+      "maps": {
+       "1425": 1
+      },
+      "name": "Highvale Scout"
+     },
+     "2693": {
+      "buckets": {
+       "1": {
+        "items": {},
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {
+       "1425": {
+        "723": 0.2,
+        "724": 0.2,
+        "773": 0.4,
+        "823": 0.2
+       }
+      },
+      "levels": [
+       45,
+       46
+      ],
+      "maps": {
+       "1425": 1
+      },
+      "name": "Highvale Marksman"
      },
      "2738": {
       "buckets": {
@@ -13529,6 +13636,133 @@
       "levels": null,
       "maps": {},
       "name": "Marez Cowl"
+     },
+     "2924": {
+      "buckets": {
+       "1": {
+        "items": {},
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {
+       "1425": {
+        "826": 1.0
+       }
+      },
+      "levels": [
+       44,
+       44
+      ],
+      "maps": {
+       "1425": 1
+      },
+      "name": "Silvermane Wolf"
+     },
+     "2925": {
+      "buckets": {
+       "1": {
+        "items": {},
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {
+       "1425": {
+        "928": 0.5,
+        "977": 0.5
+       }
+      },
+      "levels": [
+       45,
+       45
+      ],
+      "maps": {
+       "1425": 1
+      },
+      "name": "Silvermane Howler"
+     },
+     "2926": {
+      "buckets": {
+       "1": {
+        "items": {},
+        "kills": 3,
+        "lootable": 3,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 3
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": "Silvermane Stalker"
+     },
+     "2929": {
+      "buckets": {
+       "1": {
+        "items": {
+         "12207": {
+          "drops": 3,
+          "max": 1,
+          "min": 1,
+          "qty": 3
+         },
+         "4599": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         },
+         "8146": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         }
+        },
+        "kills": 6,
+        "lootable": 6,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 6
+       }
+      },
+      "cells": {
+       "1425": {
+        "1569": 6.0
+       }
+      },
+      "levels": [
+       46,
+       46
+      ],
+      "maps": {
+       "1425": 6
+      },
+      "name": "Savage Owlbeast"
      },
      "2955": {
       "buckets": {
@@ -20359,6 +20593,33 @@
       "levels": null,
       "maps": {},
       "name": "Aggem Thorncurse"
+     },
+     "4466": {
+      "buckets": {
+       "1": {
+        "items": {
+         "4338": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": "Vilebranch Scalper"
      },
      "4505": {
       "buckets": {
@@ -38579,13 +38840,13 @@
       },
       "cells": {
        "1454": {
-        "1283": 0.105,
-        "1284": 0.053,
-        "1285": 0.053,
-        "1332": 0.053,
-        "1334": 0.211,
-        "1383": 0.053,
-        "1384": 0.474
+        "1283": 0.1,
+        "1284": 0.05,
+        "1285": 0.05,
+        "1332": 0.05,
+        "1334": 0.2,
+        "1383": 0.05,
+        "1384": 0.5
        }
       },
       "levels": [
@@ -99880,6 +100141,44 @@
      }
     }
    },
+   "everloot-425b5fbe": {
+    "mobs": {
+     "7458": {
+      "buckets": {
+       "1": {
+        "items": {},
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 317,
+         "drops": 1,
+         "max": 317,
+         "min": 317
+        },
+        "opened": 1
+       }
+      },
+      "cells": {
+       "1452": {
+        "1367": 0.3,
+        "1570": 0.1,
+        "1619": 0.1,
+        "1620": 0.3,
+        "1670": 0.1,
+        "1671": 0.1
+       }
+      },
+      "levels": [
+       55,
+       56
+      ],
+      "maps": {
+       "1452": 1
+      },
+      "name": "Ice Thistle Yeti"
+     }
+    }
+   },
    "everloot-4518d2cc": {
     "mobs": {
      "11318": {
@@ -124482,9 +124781,12 @@
       },
       "cells": {
        "1413": {
-        "1192": 2.4,
-        "1241": 0.8,
-        "1242": 0.8
+        "1192": 2.182,
+        "1241": 0.727,
+        "1242": 0.727
+       },
+       "1454": {
+        "1234": 0.364
        }
       },
       "levels": [
@@ -124492,7 +124794,8 @@
        1
       ],
       "maps": {
-       "1413": 4
+       "1413": 4,
+       "1454": 1
       },
       "name": "Dig Rat"
      },
@@ -153691,6 +153994,266 @@
       },
       "name": "Fen Lord"
      },
+     "10477": {
+      "buckets": {
+       "1": {
+        "items": {
+         "15940": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         },
+         "20520": {
+          "drops": 2,
+          "max": 1,
+          "min": 1,
+          "qty": 2
+         }
+        },
+        "kills": 3,
+        "lootable": 3,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 3
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null
+     },
+     "10488": {
+      "buckets": {
+       "1": {
+        "items": {},
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null
+     },
+     "10489": {
+      "buckets": {
+       "1": {
+        "items": {
+         "10182": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null
+     },
+     "10502": {
+      "buckets": {
+       "1": {
+        "items": {
+         "20520": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null
+     },
+     "10504": {
+      "buckets": {
+       "1": {
+        "items": {
+         "14624": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null
+     },
+     "10505": {
+      "buckets": {
+       "1": {
+        "items": {
+         "20520": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null
+     },
+     "10508": {
+      "buckets": {
+       "1": {
+        "items": {
+         "13521": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         },
+         "14487": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         },
+         "14522": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         },
+         "273125": {
+          "drops": 1,
+          "max": 2,
+          "min": 2,
+          "qty": 2
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null
+     },
+     "10901": {
+      "buckets": {
+       "1": {
+        "items": {
+         "14623": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null
+     },
+     "11622": {
+      "buckets": {
+       "1": {
+        "items": {
+         "14531": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null
+     },
      "1270": {
       "buckets": {
        "1": {
@@ -154370,6 +154933,33 @@
        "1453": 1
       },
       "name": "Lord Gregor Lescovar"
+     },
+     "1853": {
+      "buckets": {
+       "1": {
+        "items": {
+         "13938": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": null
      },
      "245999": {
       "buckets": {
@@ -223093,9 +223683,21 @@
         "opened": 3
        }
       },
-      "cells": {},
-      "levels": null,
-      "maps": {},
+      "cells": {
+       "2482": {
+        "1022": 0.75,
+        "1023": 0.75,
+        "1442": 0.75,
+        "1691": 0.75
+       }
+      },
+      "levels": [
+       55,
+       56
+      ],
+      "maps": {
+       "2482": 3
+      },
       "name": "Hyjal Bear",
       "skins": {
        "items": {
@@ -223512,9 +224114,22 @@
         "opened": 4
        }
       },
-      "cells": {},
-      "levels": null,
-      "maps": {},
+      "cells": {
+       "2482": {
+        "1221": 0.571,
+        "1393": 0.571,
+        "1641": 1.143,
+        "1872": 1.143,
+        "1919": 0.571
+       }
+      },
+      "levels": [
+       57,
+       57
+      ],
+      "maps": {
+       "2482": 4
+      },
       "name": "Hyjal Stag"
      },
      "248395": {
@@ -223614,9 +224229,21 @@
         "opened": 21
        }
       },
-      "cells": {},
-      "levels": null,
-      "maps": {},
+      "cells": {
+       "2482": {
+        "1393": 4.2,
+        "1590": 4.2,
+        "1591": 8.4,
+        "1690": 4.2
+       }
+      },
+      "levels": [
+       56,
+       57
+      ],
+      "maps": {
+       "2482": 21
+      },
       "name": "Hyjal Owl"
      },
      "249220": {
@@ -223641,9 +224268,20 @@
         "opened": 1
        }
       },
-      "cells": {},
-      "levels": null,
-      "maps": {},
+      "cells": {
+       "2482": {
+        "1177": 0.25,
+        "1229": 0.25,
+        "1279": 0.5
+       }
+      },
+      "levels": [
+       57,
+       58
+      ],
+      "maps": {
+       "2482": 1
+      },
       "name": "Wormwing Harpy"
      },
      "249221": {
@@ -223823,9 +224461,22 @@
         "opened": 2
        }
       },
-      "cells": {},
-      "levels": null,
-      "maps": {},
+      "cells": {
+       "2482": {
+        "574": 0.333,
+        "624": 0.333,
+        "675": 0.333,
+        "676": 0.333,
+        "677": 0.667
+       }
+      },
+      "levels": [
+       57,
+       58
+      ],
+      "maps": {
+       "2482": 2
+      },
       "name": "Fleshflay Ravener"
      },
      "249229": {
@@ -223856,9 +224507,20 @@
         "opened": 7
        }
       },
-      "cells": {},
-      "levels": null,
-      "maps": {},
+      "cells": {
+       "2482": {
+        "1116": 2.333,
+        "1166": 2.333,
+        "1268": 2.333
+       }
+      },
+      "levels": [
+       58,
+       59
+      ],
+      "maps": {
+       "2482": 7
+      },
       "name": "Felguard Sentinel"
      },
      "249230": {
@@ -223889,9 +224551,18 @@
         "opened": 6
        }
       },
-      "cells": {},
-      "levels": null,
-      "maps": {},
+      "cells": {
+       "2482": {
+        "1268": 6.0
+       }
+      },
+      "levels": [
+       59,
+       59
+      ],
+      "maps": {
+       "2482": 6
+      },
       "name": "Defiling Hound"
      },
      "249237": {
@@ -223936,9 +224607,22 @@
         "opened": 2
        }
       },
-      "cells": {},
-      "levels": null,
-      "maps": {},
+      "cells": {
+       "2482": {
+        "1025": 0.4,
+        "1026": 0.4,
+        "1921": 0.4,
+        "1922": 0.4,
+        "1971": 0.4
+       }
+      },
+      "levels": [
+       58,
+       59
+      ],
+      "maps": {
+       "2482": 2
+      },
       "name": "Mountain Squallclimber",
       "skins": {
        "items": {
@@ -226598,9 +227282,18 @@
         "opened": 3
        }
       },
-      "cells": {},
-      "levels": null,
-      "maps": {},
+      "cells": {
+       "2482": {
+        "723": 3.0
+       }
+      },
+      "levels": [
+       57,
+       57
+      ],
+      "maps": {
+       "2482": 3
+      },
       "name": "Predatory Hyjal Stag",
       "skins": {
        "items": {
@@ -233597,8 +234290,9 @@
       },
       "cells": {
        "1452": {
-        "918": 1.5,
-        "968": 1.5
+        "1168": 1.0,
+        "918": 1.0,
+        "968": 1.0
        }
       },
       "levels": [
@@ -233756,9 +234450,18 @@
         "opened": 1
        }
       },
-      "cells": {},
-      "levels": null,
-      "maps": {},
+      "cells": {
+       "1452": {
+        "1517": 1.0
+       }
+      },
+      "levels": [
+       55,
+       55
+      ],
+      "maps": {
+       "1452": 1
+      },
       "name": "Winterspring Owl"
      },
      "7457": {
@@ -233840,12 +234543,17 @@
       },
       "cells": {
        "1452": {
-        "1367": 9.0
+        "1367": 2.7,
+        "1570": 0.9,
+        "1619": 0.9,
+        "1620": 2.7,
+        "1670": 0.9,
+        "1671": 0.9
        }
       },
       "levels": [
        55,
-       55
+       56
       ],
       "maps": {
        "1452": 9
@@ -233877,9 +234585,18 @@
      },
      "7460": {
       "buckets": {},
-      "cells": {},
-      "levels": null,
-      "maps": {},
+      "cells": {
+       "1452": {
+        "1670": 1.0
+       }
+      },
+      "levels": [
+       58,
+       58
+      ],
+      "maps": {
+       "1452": 1
+      },
       "name": "Ice Thistle Patriarch",
       "skins": {
        "items": {
@@ -274927,9 +275644,12 @@
       },
       "cells": {
        "1413": {
-        "1192": 4.8,
-        "1241": 1.6,
-        "1242": 1.6
+        "1192": 4.364,
+        "1241": 1.455,
+        "1242": 1.455
+       },
+       "1454": {
+        "1234": 0.727
        }
       },
       "levels": [
@@ -274937,7 +275657,8 @@
        1
       ],
       "maps": {
-       "1413": 8
+       "1413": 7,
+       "1454": 1
       },
       "name": "Dig Rat"
      },
@@ -288784,9 +289505,12 @@
       },
       "cells": {
        "1413": {
-        "1192": 3.6,
-        "1241": 1.2,
-        "1242": 1.2
+        "1192": 3.273,
+        "1241": 1.091,
+        "1242": 1.091
+       },
+       "1454": {
+        "1234": 0.545
        }
       },
       "levels": [
@@ -288794,7 +289518,8 @@
        1
       ],
       "maps": {
-       "1413": 6
+       "1413": 5,
+       "1454": 1
       },
       "name": "Dig Rat"
      },
@@ -352889,9 +353614,12 @@
       },
       "cells": {
        "1413": {
-        "1192": 1.8,
-        "1241": 0.6,
-        "1242": 0.6
+        "1192": 1.636,
+        "1241": 0.545,
+        "1242": 0.545
+       },
+       "1454": {
+        "1234": 0.273
        }
       },
       "levels": [
@@ -352899,7 +353627,8 @@
        1
       ],
       "maps": {
-       "1413": 3
+       "1413": 3,
+       "1454": 1
       },
       "name": "Dig Rat"
      },
@@ -363712,7 +364441,7 @@
  },
  "source": {
   "copyright": "Everloot contributors, https://everloot.app",
-  "dataAsOf": "2026-12-27T10:01:00.871Z",
+  "dataAsOf": "2026-12-28T11:51:08.082Z",
   "license": "CC BY-SA 4.0",
   "name": "Everloot's public corpus, recorded by players on WoW Forever",
   "notice": "Data from Everloot (https://everloot.app), CC BY-SA 4.0. Drop Tables changed it: only the loot and\nskinning windows of creatures, without quest items, counted per install and turned into Drop Tables\ncounts, with names, levels and places from the NPC sightings.",
