@@ -722,6 +722,13 @@ def main():
     hold(carol, 11, {origin_id(110 + i): (100, [(777, 2)]) for i in range(3)})
     hold(carol, 11, {origin_id(113): (40, [(777, 3)])})
     expect("noisy rare source kept", rates_of(11)[777].drops, 2 * 3 + 3)
+    # Most installs never see a rarer one, so their median is 0. One drop of it still counts, and a share that the
+    # others couldn't all have missed doesn't.
+    hold(carol, 15, {origin_id(150 + i): (90, [(100, 45)]) for i in range(3)})
+    hold(carol, 15, {origin_id(153): (45, [(100, 22), (778, 1), (779, 15)])})
+    rates = rates_of(15)
+    expect("one drop of a rare item counts", rates[778].drops if 778 in rates else 0, 1)
+    expect("a third of the corpses against nobody's doesn't", 779 in rates, False)
 
     # Empty kills get checked as well. One install claiming thousands of kills with no loot doesn't drag every chance
     # down, while one that found a few more empty corpses than the player still counts.

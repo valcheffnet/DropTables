@@ -372,11 +372,19 @@ def plausible(seen, opened, p):
     return abs(p - center) <= half + 1e-9
 
 
+def missable(corpses):
+    """The highest drop chance that half of the installs with this many corpses would still miss, missable in the
+    addon. A median of 0 says no more than that the chance is below it."""
+    return 1 - 0.5 ** (1 / corpses)
+
+
 def item_outliers(sums, moneyless=frozenset(), unchecked=frozenset(), why=None):
     """usedFor in the addon. With enough big installs, one whose share of an item is far off their median doesn't fit,
-    and when none of them fits for an item, nobody gets blamed for it. Partial sources without money of their own are
-    left out of the money comparison, and the items in unchecked aren't compared at all. why, when given, gets
-    origin -> ("item", item, its share, the median share, its opened corpses) for the first item it fails on."""
+    and when none of them fits for an item, nobody gets blamed for it. A share above the median also fits when it
+    fits what the median install could have missed, so a single drop of a rare item isn't held against anyone.
+    Partial sources without money of their own are left out of the money comparison, and the items in unchecked
+    aren't compared at all. why, when given, gets origin -> ("item", item, its share, the median share, its opened
+    corpses) for the first item it fails on."""
     keys = set()
     for s in sums.values():
         keys.update(s["entries"])
@@ -387,7 +395,9 @@ def item_outliers(sums, moneyless=frozenset(), unchecked=frozenset(), why=None):
             continue
         shares = {o: min(1, s["entries"].get(key, 0) / s["opened"]) for o, s in big.items()}
         middle = median(list(shares.values()))
-        failing = {o for o, share in shares.items() if not plausible(share, big[o]["opened"], middle)}
+        missed = missable(median([s["opened"] for s in big.values()]))
+        failing = {o for o, share in shares.items()
+                   if not plausible(share, big[o]["opened"], max(middle, min(share, missed)))}
         if len(failing) < len(big):
             out |= failing
             for o in failing:

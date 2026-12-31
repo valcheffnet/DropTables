@@ -122,6 +122,15 @@ def merge_rules():
     item_liar["result"]["sources"][d]["mobs"]["8"]["buckets"]["1"]["items"].pop("100")
     db = build_data.build(honest + [item_liar])
     expect("an install that never sees a 50% drop is left out", d in db["mobs"]["8"]["from"], False)
+    # Most installs never see a rare item, so the median says 0 and one drop still has to fit.
+    lucky = submission(25, origin(9), {origin(9): {8: mob({1: bucket(50, 45, 45, {100: 22, 102: 1})})}})
+    db = build_data.build(honest + [lucky])
+    expect("one drop of a rare item keeps the install", origin(9) in db["mobs"]["8"]["from"], True)
+    expect("and the drop counts", db["mobs"]["8"]["buckets"]["1"]["items"]["102"]["drops"], 1)
+    unlikely = submission(26, origin(9), {origin(9): {8: mob({1: bucket(50, 45, 45, {100: 22, 102: 15})})}})
+    db = build_data.build(honest + [unlikely])
+    expect("an item in a third of its corpses that nobody else saw doesn't", origin(9) in db["mobs"]["8"]["from"],
+           False)
     big = [submission(30, origin(30), {origin(30): {9: mob({1: bucket(3000, 3000, 3000, {100: 300})})}})]
     db = build_data.build(big)
     expect("one install counts at most 300 kills", db["mobs"]["9"]["buckets"]["1"]["kills"], 300)

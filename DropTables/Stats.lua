@@ -96,14 +96,21 @@ local function plausible(seen, opened, p)
     return math.abs(p - center) <= half + 1e-9
 end
 
+-- The highest drop chance that half of the installs with this many corpses would still miss. A median of 0 says no more
+-- than that the chance is below it.
+local function missable(corpses)
+    return 1 - 0.5 ^ (1 / corpses)
+end
+
 local function dropShare(sum, key)
     local entry = sum.entries[key]
     return math.min(1, (entry and entry.drops or 0) / sum.opened)
 end
 
 -- The counts that make up one entry's chance. The player's own, the shared database and every small install always
--- go in, and big installs only when their share of drops fits the median of the big ones. If they're all too far
--- apart to tell which one is off, so that none fits, they all count.
+-- go in, and big installs only when their share of drops fits the median of the big ones. A share above the median also
+-- fits when it fits what the median install could have missed, so a single drop of a rare item isn't held against
+-- anyone. If they're all too far apart to tell which one is off, so that none fits, they all count.
 local function usedFor(key, always, small, big)
     local used = {}
     for _, sum in ipairs(always) do
@@ -118,14 +125,14 @@ local function usedFor(key, always, small, big)
         end
         return used
     end
-    local shares = {}
+    local shares, corpses = {}, {}
     for i, sum in ipairs(big) do
-        shares[i] = dropShare(sum, key)
+        shares[i], corpses[i] = dropShare(sum, key), sum.opened
     end
-    local middle = median(shares)
+    local middle, missed = median(shares), missable(median(corpses))
     local fitting = {}
     for i, sum in ipairs(big) do
-        if plausible(shares[i], sum.opened, middle) then
+        if plausible(shares[i], sum.opened, math.max(middle, math.min(shares[i], missed))) then
             table.insert(fitting, sum)
         end
     end
