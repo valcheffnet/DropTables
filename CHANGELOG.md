@@ -5,6 +5,7 @@
 ### Fixed
 
 - Rare drops from other players count from the first one. Before, when most players had never seen an item, one who got it could have that drop set aside as if it were made up, so rare drops looked rarer than they are.
+- When Forever Drop Tables Data is installed but turned off for your character, the message after login and /dt status now say that and where to turn it on. Before, they said it wasn't installed.
 
 ## [0.7.2] - 2026-11-29
 
