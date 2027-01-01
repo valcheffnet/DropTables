@@ -6,7 +6,7 @@
   "qty"
  ],
  "partial": true,
- "received": 1798714865,
+ "received": 1798800663,
  "result": {
   "exporter": "everloot",
   "part": 1,
@@ -149867,6 +149867,94 @@
       },
       "name": "Murloc"
      },
+     "2964": {
+      "buckets": {
+       "1": {
+        "items": {},
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {
+       "1412": {
+        "1313": 0.13,
+        "765": 0.043,
+        "766": 0.13,
+        "814": 0.043,
+        "815": 0.13,
+        "816": 0.217,
+        "817": 0.087,
+        "818": 0.13,
+        "869": 0.043,
+        "913": 0.043
+       }
+      },
+      "levels": [
+       9,
+       10
+      ],
+      "maps": {
+       "1412": 1
+      },
+      "name": "Windfury Sorceress"
+     },
+     "2965": {
+      "buckets": {
+       "1": {
+        "items": {
+         "2589": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 3,
+         "drops": 1,
+         "max": 3,
+         "min": 3
+        },
+        "opened": 1
+       }
+      },
+      "cells": {
+       "1412": {
+        "1312": 0.032,
+        "1314": 0.032,
+        "764": 0.065,
+        "765": 0.032,
+        "766": 0.032,
+        "815": 0.065,
+        "816": 0.161,
+        "817": 0.226,
+        "818": 0.097,
+        "866": 0.032,
+        "867": 0.065,
+        "868": 0.065,
+        "869": 0.032,
+        "910": 0.032,
+        "911": 0.032
+       }
+      },
+      "levels": [
+       10,
+       11
+      ],
+      "maps": {
+       "1412": 1
+      },
+      "name": "Windfury Matriarch"
+     },
      "3569": {
       "buckets": {
        "1": {
@@ -150549,6 +150637,40 @@
       },
       "name": "Bloodfury Storm Witch"
      },
+     "4028": {
+      "buckets": {
+       "1": {
+        "items": {},
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {
+       "1442": {
+        "782": 0.1,
+        "830": 0.1,
+        "831": 0.1,
+        "880": 0.4,
+        "881": 0.1,
+        "884": 0.2
+       }
+      },
+      "levels": [
+       25,
+       26
+      ],
+      "maps": {
+       "1442": 1
+      },
+      "name": "Charred Ancient"
+     },
      "4029": {
       "buckets": {
        "1": {
@@ -150592,26 +150714,26 @@
       "buckets": {
        "1": {
         "items": {},
-        "kills": 3,
-        "lootable": 3,
+        "kills": 4,
+        "lootable": 4,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 3
+        "opened": 4
        }
       },
       "cells": {
        "1442": {
-        "786": 0.375,
-        "787": 0.375,
-        "833": 0.375,
-        "834": 0.375,
-        "835": 0.375,
-        "885": 0.75,
-        "934": 0.375
+        "786": 0.5,
+        "787": 0.5,
+        "833": 0.5,
+        "834": 0.5,
+        "835": 0.5,
+        "885": 1.0,
+        "934": 0.5
        }
       },
       "levels": [
@@ -150619,7 +150741,7 @@
        27
       ],
       "maps": {
-       "1442": 3
+       "1442": 4
       },
       "name": "Fledgling Chimaera"
      },
@@ -150693,21 +150815,21 @@
       "buckets": {
        "1": {
         "items": {},
-        "kills": 1,
-        "lootable": 1,
+        "kills": 2,
+        "lootable": 2,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 1
+        "opened": 2
        }
       },
       "cells": {
        "1442": {
-        "883": 0.667,
-        "885": 0.333
+        "883": 1.333,
+        "885": 0.667
        }
       },
       "levels": [
@@ -150715,7 +150837,7 @@
        26
       ],
       "maps": {
-       "1442": 1
+       "1442": 2
       },
       "name": "Furious Stone Spirit"
      },
@@ -150723,23 +150845,23 @@
       "buckets": {
        "1": {
         "items": {},
-        "kills": 1,
-        "lootable": 1,
+        "kills": 3,
+        "lootable": 3,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 1
+        "opened": 3
        }
       },
       "cells": {
        "1442": {
-        "732": 0.333,
-        "733": 0.167,
-        "782": 0.333,
-        "882": 0.167
+        "732": 1.0,
+        "733": 0.5,
+        "782": 1.0,
+        "882": 0.5
        }
       },
       "levels": [
@@ -150747,7 +150869,7 @@
        25
       ],
       "maps": {
-       "1442": 1
+       "1442": 3
       },
       "name": "Burning Ravager"
      },
@@ -154816,20 +154938,20 @@
           "qty": 1
          }
         },
-        "kills": 2,
-        "lootable": 2,
+        "kills": 3,
+        "lootable": 3,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 2
+        "opened": 3
        }
       },
       "cells": {
        "1442": {
-        "885": 2.0
+        "885": 3.0
        }
       },
       "levels": [
@@ -154837,7 +154959,7 @@
        28
       ],
       "maps": {
-       "1442": 2
+       "1442": 3
       },
       "name": "Chimaera Matriarch"
      },
@@ -371279,7 +371401,7 @@
  },
  "source": {
   "copyright": "Everloot contributors, https://everloot.app",
-  "dataAsOf": "2026-12-31T11:01:05.171Z",
+  "dataAsOf": "2027-01-01T10:51:03.151Z",
   "license": "CC BY-SA 4.0",
   "name": "Everloot's public corpus, recorded by players on WoW Forever",
   "notice": "Data from Everloot (https://everloot.app), CC BY-SA 4.0. Drop Tables changed it: only the loot and\nskinning windows of creatures, without quest items, counted per install and turned into Drop Tables\ncounts, with names, levels and places from the NPC sightings.",
