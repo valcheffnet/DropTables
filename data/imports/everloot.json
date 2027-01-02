@@ -6,7 +6,7 @@
   "qty"
  ],
  "partial": true,
- "received": 1798800663,
+ "received": 1798887668,
  "result": {
   "exporter": "everloot",
   "part": 1,
@@ -6405,7 +6405,7 @@
       "cells": {},
       "levels": null,
       "maps": {},
-      "name": null
+      "name": "Tamra Stormpike"
      },
      "14279": {
       "buckets": {
@@ -12743,6 +12743,26 @@
       "maps": {},
       "name": "Deathless Marrow"
      },
+     "260235": {
+      "buckets": {
+       "1": {
+        "items": {},
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": "Trapclaw"
+     },
      "260243": {
       "buckets": {
        "1": {
@@ -13689,6 +13709,46 @@
       "levels": null,
       "maps": {},
       "name": "Marez Cowl"
+     },
+     "2791": {
+      "buckets": {
+       "1": {
+        "items": {
+         "4784": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         }
+        },
+        "kills": 2,
+        "lootable": 2,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 2
+       }
+      },
+      "cells": {
+       "1418": {
+        "1339": 0.286,
+        "1340": 0.286,
+        "1391": 0.714,
+        "1392": 0.571,
+        "1441": 0.143
+       }
+      },
+      "levels": [
+       42,
+       43
+      ],
+      "maps": {
+       "1418": 2
+      },
+      "name": "Enraged Rock Elemental"
      },
      "2924": {
       "buckets": {
@@ -23241,6 +23301,102 @@
       "maps": {},
       "name": "Verdan the Everliving"
      },
+     "5844": {
+      "buckets": {
+       "1": {
+        "items": {
+         "8110": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         }
+        },
+        "kills": 2,
+        "lootable": 2,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 2
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": "Dark Iron Slaver"
+     },
+     "5852": {
+      "buckets": {
+       "1": {
+        "items": {},
+        "kills": 3,
+        "lootable": 3,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 3
+       }
+      },
+      "cells": {
+       "1427": {
+        "1381": 3.0
+       }
+      },
+      "levels": [
+       48,
+       48
+      ],
+      "maps": {
+       "1427": 3
+      },
+      "name": "Inferno Elemental"
+     },
+     "5858": {
+      "buckets": {
+       "1": {
+        "items": {},
+        "kills": 6,
+        "lootable": 6,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 6
+       }
+      },
+      "cells": {
+       "1427": {
+        "586": 0.353,
+        "626": 0.353,
+        "635": 0.353,
+        "677": 1.059,
+        "684": 0.706,
+        "728": 0.353,
+        "733": 0.706,
+        "775": 0.353,
+        "778": 0.353,
+        "781": 0.706,
+        "782": 0.353,
+        "832": 0.353
+       }
+      },
+      "levels": [
+       47,
+       49
+      ],
+      "maps": {
+       "1427": 6
+      },
+      "name": "Searing Lava Spider"
+     },
      "6168": {
       "buckets": {
        "1": {
@@ -25008,6 +25164,26 @@
       "maps": {},
       "name": "Glutton"
      },
+     "8675": {
+      "buckets": {
+       "1": {
+        "items": {},
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": "Felbeast"
+     },
      "871": {
       "buckets": {
        "1": {
@@ -25093,6 +25269,26 @@
       "levels": null,
       "maps": {},
       "name": "Deviate Python"
+     },
+     "9318": {
+      "buckets": {
+       "1": {
+        "items": {},
+        "kills": 2,
+        "lootable": 2,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 2
+       }
+      },
+      "cells": {},
+      "levels": null,
+      "maps": {},
+      "name": "Incendosaur"
      },
      "938": {
       "buckets": {
@@ -136673,7 +136869,7 @@
       "cells": {},
       "levels": null,
       "maps": {},
-      "name": null
+      "name": "Holdout Warrior"
      },
      "6392": {
       "buckets": {
@@ -146614,6 +146810,53 @@
       },
       "name": "Greater Fleshripper"
      },
+     "1557": {
+      "buckets": {
+       "1": {
+        "items": {
+         "248693": {
+          "drops": 1,
+          "max": 1,
+          "min": 1,
+          "qty": 1
+         }
+        },
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {
+       "1434": {
+        "779": 0.061,
+        "780": 0.061,
+        "783": 0.121,
+        "829": 0.091,
+        "830": 0.152,
+        "831": 0.061,
+        "832": 0.121,
+        "833": 0.091,
+        "880": 0.061,
+        "881": 0.061,
+        "882": 0.061,
+        "883": 0.061
+       }
+      },
+      "levels": [
+       40,
+       41
+      ],
+      "maps": {
+       "1434": 1
+      },
+      "name": "Elder Mistvale Gorilla"
+     },
      "157": {
       "buckets": {
        "1": {
@@ -150442,32 +150685,32 @@
           "qty": 1
          }
         },
-        "kills": 3,
-        "lootable": 3,
+        "kills": 4,
+        "lootable": 4,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 3
+        "opened": 4
        }
       },
       "cells": {
        "1442": {
-        "731": 0.484,
-        "781": 0.29,
-        "830": 0.097,
-        "831": 0.097,
-        "879": 0.097,
-        "880": 0.581,
-        "881": 0.387,
-        "882": 0.097,
-        "921": 0.097,
-        "922": 0.387,
-        "923": 0.194,
-        "924": 0.097,
-        "925": 0.097
+        "731": 0.645,
+        "781": 0.387,
+        "830": 0.129,
+        "831": 0.129,
+        "879": 0.129,
+        "880": 0.774,
+        "881": 0.516,
+        "882": 0.129,
+        "921": 0.129,
+        "922": 0.516,
+        "923": 0.258,
+        "924": 0.129,
+        "925": 0.129
        }
       },
       "levels": [
@@ -150475,7 +150718,7 @@
        24
       ],
       "maps": {
-       "1442": 3
+       "1442": 4
       },
       "name": "Bloodfury Harpy"
      },
@@ -150483,29 +150726,29 @@
       "buckets": {
        "1": {
         "items": {},
-        "kills": 1,
-        "lootable": 1,
+        "kills": 2,
+        "lootable": 2,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 1
+        "opened": 2
        }
       },
       "cells": {
        "1442": {
-        "733": 0.043,
-        "734": 0.043,
-        "735": 0.043,
-        "783": 0.043,
-        "833": 0.087,
-        "883": 0.087,
-        "884": 0.174,
-        "885": 0.217,
-        "933": 0.217,
-        "934": 0.043
+        "733": 0.087,
+        "734": 0.087,
+        "735": 0.087,
+        "783": 0.087,
+        "833": 0.174,
+        "883": 0.174,
+        "884": 0.348,
+        "885": 0.435,
+        "933": 0.435,
+        "934": 0.087
        }
       },
       "levels": [
@@ -150513,7 +150756,7 @@
        26
       ],
       "maps": {
-       "1442": 1
+       "1442": 2
       },
       "name": "Bloodfury Slayer"
      },
@@ -150557,30 +150800,30 @@
       "buckets": {
        "1": {
         "items": {},
-        "kills": 4,
-        "lootable": 4,
+        "kills": 5,
+        "lootable": 5,
         "money": {
-         "copper": 65,
-         "drops": 1,
-         "max": 65,
+         "copper": 174,
+         "drops": 2,
+         "max": 109,
          "min": 65
         },
-        "opened": 4
+        "opened": 5
        }
       },
       "cells": {
        "1442": {
-        "781": 0.125,
-        "830": 0.25,
-        "831": 0.25,
-        "832": 0.25,
-        "833": 0.25,
-        "878": 0.125,
-        "879": 0.125,
-        "880": 0.625,
-        "881": 1.5,
-        "882": 0.375,
-        "883": 0.125
+        "781": 0.156,
+        "830": 0.312,
+        "831": 0.312,
+        "832": 0.312,
+        "833": 0.312,
+        "878": 0.156,
+        "879": 0.156,
+        "880": 0.781,
+        "881": 1.875,
+        "882": 0.469,
+        "883": 0.156
        }
       },
       "levels": [
@@ -150588,7 +150831,7 @@
        25
       ],
       "maps": {
-       "1442": 4
+       "1442": 5
       },
       "name": "Bloodfury Windcaller"
      },
@@ -150603,29 +150846,29 @@
           "qty": 1
          }
         },
-        "kills": 2,
-        "lootable": 2,
+        "kills": 3,
+        "lootable": 3,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 2
+        "opened": 3
        }
       },
       "cells": {
        "1442": {
-        "733": 0.167,
-        "734": 0.083,
-        "783": 0.333,
-        "784": 0.25,
-        "883": 0.25,
-        "884": 0.25,
-        "885": 0.167,
-        "932": 0.167,
-        "933": 0.25,
-        "934": 0.083
+        "733": 0.25,
+        "734": 0.125,
+        "783": 0.5,
+        "784": 0.375,
+        "883": 0.375,
+        "884": 0.375,
+        "885": 0.25,
+        "932": 0.25,
+        "933": 0.375,
+        "934": 0.125
        }
       },
       "levels": [
@@ -150633,7 +150876,7 @@
        27
       ],
       "maps": {
-       "1442": 2
+       "1442": 3
       },
       "name": "Bloodfury Storm Witch"
      },
@@ -150714,26 +150957,26 @@
       "buckets": {
        "1": {
         "items": {},
-        "kills": 4,
-        "lootable": 4,
+        "kills": 6,
+        "lootable": 6,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 4
+        "opened": 6
        }
       },
       "cells": {
        "1442": {
-        "786": 0.5,
-        "787": 0.5,
-        "833": 0.5,
-        "834": 0.5,
-        "835": 0.5,
-        "885": 1.0,
-        "934": 0.5
+        "786": 0.75,
+        "787": 0.75,
+        "833": 0.75,
+        "834": 0.75,
+        "835": 0.75,
+        "885": 1.5,
+        "934": 0.75
        }
       },
       "levels": [
@@ -150741,7 +150984,7 @@
        27
       ],
       "maps": {
-       "1442": 4
+       "1442": 6
       },
       "name": "Fledgling Chimaera"
      },
@@ -150749,23 +150992,23 @@
       "buckets": {
        "1": {
         "items": {},
-        "kills": 1,
-        "lootable": 1,
+        "kills": 2,
+        "lootable": 2,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 1
+        "opened": 2
        }
       },
       "cells": {
        "1442": {
-        "733": 0.167,
-        "782": 0.333,
-        "783": 0.333,
-        "882": 0.167
+        "733": 0.333,
+        "782": 0.667,
+        "783": 0.667,
+        "882": 0.333
        }
       },
       "levels": [
@@ -150773,7 +151016,7 @@
        25
       ],
       "maps": {
-       "1442": 1
+       "1442": 2
       },
       "name": "Young Chimaera"
      },
@@ -150815,21 +151058,21 @@
       "buckets": {
        "1": {
         "items": {},
-        "kills": 2,
-        "lootable": 2,
+        "kills": 3,
+        "lootable": 3,
         "money": {
          "copper": 0,
          "drops": 0,
          "max": null,
          "min": null
         },
-        "opened": 2
+        "opened": 3
        }
       },
       "cells": {
        "1442": {
-        "883": 1.333,
-        "885": 0.667
+        "883": 2.0,
+        "885": 1.0
        }
       },
       "levels": [
@@ -150837,7 +151080,7 @@
        26
       ],
       "maps": {
-       "1442": 2
+       "1442": 3
       },
       "name": "Furious Stone Spirit"
      },
@@ -151017,6 +151260,45 @@
        "1442": 2
       },
       "name": "Singed Basilisk"
+     },
+     "4044": {
+      "buckets": {
+       "1": {
+        "items": {},
+        "kills": 1,
+        "lootable": 1,
+        "money": {
+         "copper": 0,
+         "drops": 0,
+         "max": null,
+         "min": null
+        },
+        "opened": 1
+       }
+      },
+      "cells": {
+       "1442": {
+        "831": 0.091,
+        "876": 0.091,
+        "877": 0.091,
+        "878": 0.182,
+        "879": 0.091,
+        "880": 0.045,
+        "923": 0.182,
+        "924": 0.091,
+        "925": 0.045,
+        "926": 0.045,
+        "975": 0.045
+       }
+      },
+      "levels": [
+       23,
+       24
+      ],
+      "maps": {
+       "1442": 1
+      },
+      "name": "Blackened Basilisk"
      },
      "4051": {
       "buckets": {
@@ -155534,7 +155816,7 @@
       "cells": {},
       "levels": null,
       "maps": {},
-      "name": null
+      "name": "Holdout Warrior"
      },
      "641": {
       "buckets": {
@@ -371401,7 +371683,7 @@
  },
  "source": {
   "copyright": "Everloot contributors, https://everloot.app",
-  "dataAsOf": "2027-01-01T10:51:03.151Z",
+  "dataAsOf": "2027-01-02T11:01:08.272Z",
   "license": "CC BY-SA 4.0",
   "name": "Everloot's public corpus, recorded by players on WoW Forever",
   "notice": "Data from Everloot (https://everloot.app), CC BY-SA 4.0. Drop Tables changed it: only the loot and\nskinning windows of creatures, without quest items, counted per install and turned into Drop Tables\ncounts, with names, levels and places from the NPC sightings.",
